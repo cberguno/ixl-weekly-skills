@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T13:24:39+00:00",
+  "refreshed_at": "2026-12-10T13:25:44+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -17,6 +17,14 @@
         "mastery_observed_unclassified": 7,
         "mastery_labels": {
           "assigned": 5,
+          "recommended": 0,
+          "no_icon": 2
+        }
+      },
+      "Mia": {
+        "mastery_observed_unclassified": 2,
+        "mastery_labels": {
+          "assigned": 0,
           "recommended": 0,
           "no_icon": 2
         }
