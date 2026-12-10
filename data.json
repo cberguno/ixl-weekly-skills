@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T16:05:21+00:00",
+  "refreshed_at": "2026-12-10T16:06:08+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -10,23 +10,26 @@
         "mastery_labels": {
           "assigned": 8,
           "recommended": 0,
-          "no_icon": 3
+          "no_icon": 3,
+          "both": 0
         }
       },
       "Adriana": {
         "mastery_observed_unclassified": 7,
         "mastery_labels": {
           "assigned": 5,
-          "recommended": 2,
-          "no_icon": 0
+          "recommended": 3,
+          "no_icon": 0,
+          "both": 1
         }
       },
       "Ailyn": {
         "mastery_observed_unclassified": 7,
         "mastery_labels": {
           "assigned": 7,
-          "recommended": 0,
-          "no_icon": 0
+          "recommended": 1,
+          "no_icon": 0,
+          "both": 1
         }
       },
       "Alia": {
@@ -34,15 +37,17 @@
         "mastery_labels": {
           "assigned": 7,
           "recommended": 0,
-          "no_icon": 0
+          "no_icon": 0,
+          "both": 0
         }
       },
       "Anthony": {
         "mastery_observed_unclassified": 12,
         "mastery_labels": {
           "assigned": 12,
-          "recommended": 0,
-          "no_icon": 0
+          "recommended": 1,
+          "no_icon": 0,
+          "both": 1
         }
       },
       "Ariel": {
@@ -50,7 +55,62 @@
         "mastery_labels": {
           "assigned": 4,
           "recommended": 1,
-          "no_icon": 0
+          "no_icon": 0,
+          "both": 0
+        }
+      },
+      "David": {
+        "mastery_observed_unclassified": 17,
+        "mastery_labels": {
+          "assigned": 17,
+          "recommended": 1,
+          "no_icon": 0,
+          "both": 1
+        }
+      },
+      "Deyverson": {
+        "mastery_observed_unclassified": 21,
+        "mastery_labels": {
+          "assigned": 20,
+          "recommended": 2,
+          "no_icon": 0,
+          "both": 1
+        }
+      },
+      "Dulce": {
+        "mastery_observed_unclassified": 4,
+        "mastery_labels": {
+          "assigned": 3,
+          "recommended": 1,
+          "no_icon": 0,
+          "both": 0
+        }
+      },
+      "Genesis": {
+        "mastery_observed_unclassified": 14,
+        "mastery_labels": {
+          "assigned": 14,
+          "recommended": 2,
+          "no_icon": 0,
+          "both": 2
+        }
+      },
+      "Javier": {
+        "mastery_observed_unclassified": 16,
+        "mastery_labels": {
+          "assigned": 13,
+          "recommended": 1,
+          "no_icon": 2,
+          "both": 0
+        }
+      },
+      "Jorge": {
+        "mastery_observed_unclassified": 11,
+        "mastery_labels": {
+          "assigned": 9,
+          "recommended": 1,
+          "no_icon": 2,
+          "both": 1
         }
       }
     }
