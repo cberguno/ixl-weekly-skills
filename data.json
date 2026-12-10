@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T13:29:42+00:00",
+  "refreshed_at": "2026-12-10T13:29:59+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -123,6 +123,14 @@
           "assigned": 3,
           "recommended": 0,
           "no_icon": 1
+        }
+      },
+      "Samara": {
+        "mastery_observed_unclassified": 6,
+        "mastery_labels": {
+          "assigned": 6,
+          "recommended": 0,
+          "no_icon": 0
         }
       }
     }
