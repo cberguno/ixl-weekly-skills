@@ -535,5 +535,2020 @@
         "diagnostic_under_minute_sessions": 0
       }
     }
+  },
+  "payment_windows": {
+    "read_completed_at": "2026-12-10T20:22:11.860039+00:00",
+    "classes": {
+      "4C": {
+        "Aaron": [
+          {
+            "mastered": 7,
+            "labels": {
+              "assigned": 4,
+              "recommended": 0,
+              "no_icon": 3,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "6Y2",
+                "title": "Compare numbers up to one million",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              },
+              {
+                "code": "BSJ",
+                "title": "Acute, right, obtuse, straight, and reflex angles",
+                "approx": false
+              },
+              {
+                "code": "R5K",
+                "title": "Acute, right, obtuse, and straight angles",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 4,
+            "labels": {
+              "assigned": 4,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "UQV",
+                "title": "Angles of 90, 180, 270, and 360 degrees",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "9ZN",
+                "title": "Multiply a two-digit number by a multiple of ten II",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Adriana": [
+          {
+            "mastered": 5,
+            "labels": {
+              "assigned": 3,
+              "recommended": 3,
+              "no_icon": 0,
+              "both": 1,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "8F5",
+                "title": "Create picture graphs",
+                "approx": false
+              },
+              {
+                "code": "LBV",
+                "title": "Interpret tally charts",
+                "approx": false
+              },
+              {
+                "code": "VFV",
+                "title": "Understanding exponents",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 3,
+            "labels": {
+              "assigned": 2,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "VFV",
+                "title": "Understanding exponents",
+                "approx": false
+              },
+              {
+                "code": "UQV",
+                "title": "Angles of 90, 180, 270, and 360 degrees",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Ailyn": [
+          {
+            "mastered": 3,
+            "labels": {
+              "assigned": 3,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 1,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "XQ8",
+                "title": "Multiply a 2-digit number by a 2-digit number: complete the missing steps",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 4,
+            "labels": {
+              "assigned": 4,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "UQV",
+                "title": "Angles of 90, 180, 270, and 360 degrees",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Alia": [
+          {
+            "mastered": 5,
+            "labels": {
+              "assigned": 5,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "N72",
+                "title": "Angles as fractions of a circle",
+                "approx": false
+              },
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 2,
+            "labels": {
+              "assigned": 2,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "A5G",
+                "title": "Use a protractor to measure angles",
+                "approx": false
+              },
+              {
+                "code": "XTL",
+                "title": "Missing angles in circles",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Anthony": [
+          {
+            "mastered": 8,
+            "labels": {
+              "assigned": 8,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              },
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              },
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "A5G",
+                "title": "Use a protractor to measure angles",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 7,
+            "labels": {
+              "assigned": 7,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 1,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "DSU",
+                "title": "Identify parallel, perpendicular, and intersecting lines",
+                "approx": false
+              },
+              {
+                "code": "R9K",
+                "title": "Draw angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "UQV",
+                "title": "Angles of 90, 180, 270, and 360 degrees",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "KVR",
+                "title": "Convert between place values",
+                "approx": false
+              },
+              {
+                "code": "YJH",
+                "title": "Multiply a two-digit number by a multiple of ten",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Ariel": [
+          {
+            "mastered": 4,
+            "labels": {
+              "assigned": 3,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "K7F",
+                "title": "Read clocks and write times",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 3,
+            "labels": {
+              "assigned": 2,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "EN6",
+                "title": "Addition word problems - sums to 20",
+                "approx": false
+              },
+              {
+                "code": "N72",
+                "title": "Angles as fractions of a circle",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "David": [
+          {
+            "mastered": 8,
+            "labels": {
+              "assigned": 8,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "DSU",
+                "title": "Identify parallel, perpendicular, and intersecting lines",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "A5G",
+                "title": "Use a protractor to measure angles",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "R9K",
+                "title": "Draw angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 9,
+            "labels": {
+              "assigned": 9,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 1,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9ZN",
+                "title": "Multiply a two-digit number by a multiple of ten II",
+                "approx": false
+              },
+              {
+                "code": "XQ8",
+                "title": "Multiply a 2-digit number by a 2-digit number: complete the missing steps",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              },
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              },
+              {
+                "code": "KVR",
+                "title": "Convert between place values",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "N72",
+                "title": "Angles as fractions of a circle",
+                "approx": false
+              },
+              {
+                "code": "UQV",
+                "title": "Angles of 90, 180, 270, and 360 degrees",
+                "approx": false
+              },
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Deyverson": [
+          {
+            "mastered": 18,
+            "labels": {
+              "assigned": 17,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "Z2F",
+                "title": "Find measures of complementary, supplementary, and adjacent angles",
+                "approx": false
+              },
+              {
+                "code": "SQF",
+                "title": "Draw lines of symmetry",
+                "approx": false
+              },
+              {
+                "code": "RK8",
+                "title": "Measure angles on a circle",
+                "approx": false
+              },
+              {
+                "code": "KVR",
+                "title": "Convert between place values",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "DSU",
+                "title": "Identify parallel, perpendicular, and intersecting lines",
+                "approx": false
+              },
+              {
+                "code": "UQV",
+                "title": "Angles of 90, 180, 270, and 360 degrees",
+                "approx": false
+              },
+              {
+                "code": "N72",
+                "title": "Angles as fractions of a circle",
+                "approx": false
+              },
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "A5G",
+                "title": "Use a protractor to measure angles",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              },
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "R9K",
+                "title": "Draw angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "Y7Q",
+                "title": "Place value names",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 7,
+            "labels": {
+              "assigned": 7,
+              "recommended": 2,
+              "no_icon": 0,
+              "both": 2,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "XTL",
+                "title": "Missing angles in circles",
+                "approx": false
+              },
+              {
+                "code": "YJH",
+                "title": "Multiply a two-digit number by a multiple of ten",
+                "approx": false
+              },
+              {
+                "code": "5CZ",
+                "title": "Solve problems involving the area and perimeter of rectangles",
+                "approx": false
+              },
+              {
+                "code": "XQ8",
+                "title": "Multiply a 2-digit number by a 2-digit number: complete the missing steps",
+                "approx": false
+              },
+              {
+                "code": "G8Z",
+                "title": "Use strip diagrams to represent and solve multi-step word problems",
+                "approx": false
+              },
+              {
+                "code": "CRD",
+                "title": "Estimate sums, differences, products, and quotients: word problems",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Dulce": [
+          {
+            "mastered": 2,
+            "labels": {
+              "assigned": 2,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 2,
+            "labels": {
+              "assigned": 1,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "MGS",
+                "title": "Match unit fractions to models",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Genesis": [
+          {
+            "mastered": 10,
+            "labels": {
+              "assigned": 10,
+              "recommended": 2,
+              "no_icon": 0,
+              "both": 2,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              },
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "A5G",
+                "title": "Use a protractor to measure angles",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "R9K",
+                "title": "Draw angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 6,
+            "labels": {
+              "assigned": 6,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9ZN",
+                "title": "Multiply a two-digit number by a multiple of ten II",
+                "approx": false
+              },
+              {
+                "code": "YJH",
+                "title": "Multiply a two-digit number by a multiple of ten",
+                "approx": false
+              },
+              {
+                "code": "N72",
+                "title": "Angles as fractions of a circle",
+                "approx": false
+              },
+              {
+                "code": "UQV",
+                "title": "Angles of 90, 180, 270, and 360 degrees",
+                "approx": false
+              },
+              {
+                "code": "DSU",
+                "title": "Identify parallel, perpendicular, and intersecting lines",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Javier": [
+          {
+            "mastered": 12,
+            "labels": {
+              "assigned": 10,
+              "recommended": 1,
+              "no_icon": 1,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "7XG",
+                "title": "Draw and measure angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "YJH",
+                "title": "Multiply a two-digit number by a multiple of ten",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "R9K",
+                "title": "Draw angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "KVR",
+                "title": "Convert between place values",
+                "approx": false
+              },
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              },
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "MGS",
+                "title": "Match unit fractions to models",
+                "approx": false
+              },
+              {
+                "code": "A5G",
+                "title": "Use a protractor to measure angles",
+                "approx": false
+              },
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 12,
+            "labels": {
+              "assigned": 9,
+              "recommended": 1,
+              "no_icon": 2,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "ME9",
+                "title": "Subtract money up to $1: word problems",
+                "approx": false
+              },
+              {
+                "code": "GE8",
+                "title": "Divide larger numbers by 1-digit numbers",
+                "approx": false
+              },
+              {
+                "code": "MLC",
+                "title": "Multiply a 2-digit number by a 2-digit number",
+                "approx": false
+              },
+              {
+                "code": "URU",
+                "title": "Multiply 2-digit numbers by 2-digit numbers using the distributive property",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "GZG",
+                "title": "Multiply a 2-digit number by a 2-digit number: word problems",
+                "approx": false
+              },
+              {
+                "code": "W6T",
+                "title": "Classify quadrilaterals I",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "UQV",
+                "title": "Angles of 90, 180, 270, and 360 degrees",
+                "approx": false
+              },
+              {
+                "code": "8VQ",
+                "title": "Parallel, perpendicular, and intersecting lines",
+                "approx": false
+              },
+              {
+                "code": "9ZN",
+                "title": "Multiply a two-digit number by a multiple of ten II",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Jorge": [
+          {
+            "mastered": 6,
+            "labels": {
+              "assigned": 5,
+              "recommended": 0,
+              "no_icon": 1,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "KVR",
+                "title": "Convert between place values",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "RLY",
+                "title": "Which shape shows the fraction? - halves and fourths",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 6,
+            "labels": {
+              "assigned": 4,
+              "recommended": 1,
+              "no_icon": 2,
+              "both": 1,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "5FJ",
+                "title": "Match analog clocks and times: to the half hour",
+                "approx": false
+              },
+              {
+                "code": "UQV",
+                "title": "Angles of 90, 180, 270, and 360 degrees",
+                "approx": false
+              },
+              {
+                "code": "HB9",
+                "title": "Line symmetry",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Mario": [
+          {
+            "mastered": 7,
+            "labels": {
+              "assigned": 7,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "R9K",
+                "title": "Draw angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              },
+              {
+                "code": "A5G",
+                "title": "Use a protractor to measure angles",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 3,
+            "labels": {
+              "assigned": 3,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 1,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "YJH",
+                "title": "Multiply a two-digit number by a multiple of ten",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Mia": [
+          {
+            "mastered": 2,
+            "labels": {
+              "assigned": 0,
+              "recommended": 2,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "VSF",
+                "title": "Addition sentences for word problems - sums to 20",
+                "approx": false
+              },
+              {
+                "code": "N8D",
+                "title": "Classify, sort, and count",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          }
+        ],
+        "Richard": [
+          {
+            "mastered": 3,
+            "labels": {
+              "assigned": 2,
+              "recommended": 1,
+              "no_icon": 1,
+              "both": 1,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "8ZQ",
+                "title": "Compare numbers up to one billion",
+                "approx": false
+              },
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 1,
+            "labels": {
+              "assigned": 1,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Samara": [
+          {
+            "mastered": 5,
+            "labels": {
+              "assigned": 5,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 1,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "KVR",
+                "title": "Convert between place values",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "N72",
+                "title": "Angles as fractions of a circle",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 2,
+            "labels": {
+              "assigned": 2,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Wilber": [
+          {
+            "mastered": 7,
+            "labels": {
+              "assigned": 7,
+              "recommended": 1,
+              "no_icon": 0,
+              "both": 1,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "N72",
+                "title": "Angles as fractions of a circle",
+                "approx": false
+              },
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 2,
+            "labels": {
+              "assigned": 2,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "2TW",
+                "title": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+                "approx": false
+              }
+            ]
+          }
+        ]
+      },
+      "4B": {
+        "Yareli": [
+          {
+            "mastered": 2,
+            "labels": {
+              "assigned": 2,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              },
+              {
+                "code": "N72",
+                "title": "Angles as fractions of a circle",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          }
+        ],
+        "Andres Castillo": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 1,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 1,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "GDW",
+                "title": "Multiply 1-digit numbers by 2-digit numbers",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Cesar": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 6,
+            "labels": {
+              "assigned": 2,
+              "recommended": 0,
+              "no_icon": 4,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "JEJ",
+                "title": "Multiply a 1-digit number by a multiple of 10",
+                "approx": false
+              },
+              {
+                "code": "N72",
+                "title": "Angles as fractions of a circle",
+                "approx": false
+              },
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              },
+              {
+                "code": "52Y",
+                "title": "Place value models for decimal numbers",
+                "approx": false
+              },
+              {
+                "code": "UHZ",
+                "title": "Multiplication facts to 10",
+                "approx": false
+              },
+              {
+                "code": "M67",
+                "title": "Count coins and bills - up to $20 bill",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Scarlett": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 2,
+            "labels": {
+              "assigned": 2,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9ZN",
+                "title": "Multiply a two-digit number by a multiple of ten II",
+                "approx": false
+              },
+              {
+                "code": "YJH",
+                "title": "Multiply a two-digit number by a multiple of ten",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Christopher": [
+          {
+            "mastered": 1,
+            "labels": {
+              "assigned": 1,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 4,
+            "labels": {
+              "assigned": 1,
+              "recommended": 0,
+              "no_icon": 3,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "CSD",
+                "title": "Multiply by a multiple of ten",
+                "approx": false
+              },
+              {
+                "code": "GDW",
+                "title": "Multiply 1-digit numbers by 2-digit numbers",
+                "approx": false
+              },
+              {
+                "code": "MS6",
+                "title": "Multiply by a multiple of ten",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Cruz": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 1,
+            "labels": {
+              "assigned": 1,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Anyelin": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 1,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 1,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "GDW",
+                "title": "Multiply 1-digit numbers by 2-digit numbers",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Logan": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 10,
+            "labels": {
+              "assigned": 6,
+              "recommended": 0,
+              "no_icon": 4,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "UTK",
+                "title": "Divisibility rules",
+                "approx": false
+              },
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "UYR",
+                "title": "Parts of a circle",
+                "approx": false
+              },
+              {
+                "code": "2GD",
+                "title": "Lines, line segments, and rays",
+                "approx": false
+              },
+              {
+                "code": "R9K",
+                "title": "Draw angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "SDQ",
+                "title": "Identify parallel lines",
+                "approx": false
+              },
+              {
+                "code": "YLJ",
+                "title": "Parallel, perpendicular, and intersecting lines",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Arturo": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          }
+        ],
+        "Josiah": [
+          {
+            "mastered": 1,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 1,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "8VQ",
+                "title": "Parallel, perpendicular, and intersecting lines",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 2,
+            "labels": {
+              "assigned": 2,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9ZN",
+                "title": "Multiply a two-digit number by a multiple of ten II",
+                "approx": false
+              },
+              {
+                "code": "DSU",
+                "title": "Identify parallel, perpendicular, and intersecting lines",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Deyberson": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          }
+        ],
+        "Nicole": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 5,
+            "labels": {
+              "assigned": 5,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "PMT",
+                "title": "Identify perpendicular lines",
+                "approx": false
+              },
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "A5G",
+                "title": "Use a protractor to measure angles",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Joshua": [
+          {
+            "mastered": 1,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 1,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "8VQ",
+                "title": "Parallel, perpendicular, and intersecting lines",
+                "approx": false
+              }
+            ]
+          },
+          {
+            "mastered": 1,
+            "labels": {
+              "assigned": 1,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "9FD",
+                "title": "Identify lines of symmetry",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Melina": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 4,
+            "labels": {
+              "assigned": 2,
+              "recommended": 0,
+              "no_icon": 2,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "FW9",
+                "title": "Multiplication facts to 12",
+                "approx": false
+              },
+              {
+                "code": "UHZ",
+                "title": "Multiplication facts to 10",
+                "approx": false
+              },
+              {
+                "code": "9ZN",
+                "title": "Multiply a two-digit number by a multiple of ten II",
+                "approx": false
+              },
+              {
+                "code": "YJH",
+                "title": "Multiply a two-digit number by a multiple of ten",
+                "approx": false
+              }
+            ]
+          }
+        ],
+        "Allison": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          }
+        ],
+        "Luis": [
+          {
+            "mastered": 0,
+            "labels": {
+              "assigned": 0,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": []
+          },
+          {
+            "mastered": 6,
+            "labels": {
+              "assigned": 6,
+              "recommended": 0,
+              "no_icon": 0,
+              "both": 0,
+              "unread": 0
+            },
+            "skills": [
+              {
+                "code": "NCN",
+                "title": "Measure angles with a protractor",
+                "approx": false
+              },
+              {
+                "code": "W6Z",
+                "title": "Acute, right, and obtuse angles",
+                "approx": false
+              },
+              {
+                "code": "7QK",
+                "title": "Acute, obtuse, and right triangles",
+                "approx": false
+              },
+              {
+                "code": "LUJ",
+                "title": "Estimate angle measurements",
+                "approx": false
+              },
+              {
+                "code": "9MK",
+                "title": "Points, lines, line segments, rays, and angles",
+                "approx": false
+              },
+              {
+                "code": "A5G",
+                "title": "Use a protractor to measure angles",
+                "approx": false
+              }
+            ]
+          }
+        ]
+      }
+    }
   }
 }
