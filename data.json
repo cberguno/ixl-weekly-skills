@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T16:07:49+00:00",
+  "refreshed_at": "2026-12-10T18:49:41+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -23,11 +23,11 @@
         }
       },
       "Cesar": {
-        "mastery_observed_unclassified": 0,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
-          "assigned": 0,
+          "assigned": 2,
           "recommended": 0,
-          "no_icon": 0,
+          "no_icon": 3,
           "both": 0
         }
       },
@@ -41,11 +41,11 @@
         }
       },
       "Christopher": {
-        "mastery_observed_unclassified": 2,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
-          "assigned": 1,
+          "assigned": 2,
           "recommended": 0,
-          "no_icon": 1,
+          "no_icon": 3,
           "both": 0
         }
       },
@@ -59,20 +59,20 @@
         }
       },
       "Anyelin": {
-        "mastery_observed_unclassified": 0,
+        "mastery_observed_unclassified": 1,
         "mastery_labels": {
           "assigned": 0,
           "recommended": 0,
-          "no_icon": 0,
+          "no_icon": 1,
           "both": 0
         }
       },
       "Logan": {
-        "mastery_observed_unclassified": 4,
+        "mastery_observed_unclassified": 10,
         "mastery_labels": {
-          "assigned": 3,
+          "assigned": 6,
           "recommended": 0,
-          "no_icon": 1,
+          "no_icon": 4,
           "both": 0
         }
       },
@@ -104,29 +104,29 @@
         }
       },
       "Nicole": {
-        "mastery_observed_unclassified": 1,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
-          "assigned": 1,
+          "assigned": 5,
           "recommended": 0,
           "no_icon": 0,
           "both": 0
         }
       },
       "Joshua": {
-        "mastery_observed_unclassified": 1,
+        "mastery_observed_unclassified": 2,
         "mastery_labels": {
-          "assigned": 0,
+          "assigned": 1,
           "recommended": 0,
           "no_icon": 1,
           "both": 0
         }
       },
       "Melina": {
-        "mastery_observed_unclassified": 0,
+        "mastery_observed_unclassified": 4,
         "mastery_labels": {
-          "assigned": 0,
+          "assigned": 2,
           "recommended": 0,
-          "no_icon": 0,
+          "no_icon": 2,
           "both": 0
         }
       },
@@ -187,19 +187,19 @@
         }
       },
       "Anthony": {
-        "mastery_observed_unclassified": 12,
+        "mastery_observed_unclassified": 14,
         "mastery_labels": {
-          "assigned": 12,
+          "assigned": 14,
           "recommended": 1,
           "no_icon": 0,
           "both": 1
         }
       },
       "Ariel": {
-        "mastery_observed_unclassified": 5,
+        "mastery_observed_unclassified": 6,
         "mastery_labels": {
           "assigned": 4,
-          "recommended": 1,
+          "recommended": 2,
           "no_icon": 0,
           "both": 0
         }
@@ -214,12 +214,12 @@
         }
       },
       "Deyverson": {
-        "mastery_observed_unclassified": 21,
+        "mastery_observed_unclassified": 24,
         "mastery_labels": {
-          "assigned": 20,
-          "recommended": 2,
+          "assigned": 23,
+          "recommended": 3,
           "no_icon": 0,
-          "both": 1
+          "both": 2
         }
       },
       "Dulce": {
@@ -232,20 +232,20 @@
         }
       },
       "Genesis": {
-        "mastery_observed_unclassified": 14,
+        "mastery_observed_unclassified": 15,
         "mastery_labels": {
-          "assigned": 14,
+          "assigned": 15,
           "recommended": 2,
           "no_icon": 0,
           "both": 2
         }
       },
       "Javier": {
-        "mastery_observed_unclassified": 16,
+        "mastery_observed_unclassified": 20,
         "mastery_labels": {
-          "assigned": 13,
+          "assigned": 16,
           "recommended": 1,
-          "no_icon": 2,
+          "no_icon": 3,
           "both": 0
         }
       },
