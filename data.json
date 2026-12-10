@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T13:33:02+00:00",
+  "refreshed_at": "2026-12-10T13:33:20+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -66,6 +66,14 @@
           "assigned": 3,
           "recommended": 0,
           "no_icon": 1
+        }
+      },
+      "Arturo": {
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0
         }
       }
     },
