@@ -1,9 +1,18 @@
 {
-  "refreshed_at": "2026-12-10T13:30:20+00:00",
+  "refreshed_at": "2026-12-10T13:30:38+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
-    "4B": {},
+    "4B": {
+      "Yareli": {
+        "mastery_observed_unclassified": 2,
+        "mastery_labels": {
+          "assigned": 2,
+          "recommended": 0,
+          "no_icon": 0
+        }
+      }
+    },
     "4C": {
       "Aaron": {
         "mastery_observed_unclassified": 10,
