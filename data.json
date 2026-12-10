@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T13:31:41+00:00",
+  "refreshed_at": "2026-12-10T13:31:58+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -21,6 +21,14 @@
         }
       },
       "Cesar": {
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0
+        }
+      },
+      "Scarlett": {
         "mastery_observed_unclassified": 0,
         "mastery_labels": {
           "assigned": 0,
