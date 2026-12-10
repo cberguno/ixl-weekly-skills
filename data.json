@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T13:34:49+00:00",
+  "refreshed_at": "2026-12-10T13:35:20+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -109,6 +109,14 @@
         }
       },
       "Melina": {
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0
+        }
+      },
+      "Allison": {
         "mastery_observed_unclassified": 0,
         "mastery_labels": {
           "assigned": 0,
