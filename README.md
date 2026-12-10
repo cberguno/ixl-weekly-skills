@@ -1,0 +1,2 @@
+# IXL Weekly Skills
+Public classroom display. Data is not connected; dashes indicate unavailable, not zero. data.json requires refreshed_at, start, end, and classes keyed by class and display name, values mastered, questions, time. Populate only from a verified, complete IXL refresh. Session attribution by start; flag boundary-crossing sessions as approximate. Friday 3 PM America/Chicago to next Friday 3 PM. No scheduled refresh has been implemented.
