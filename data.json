@@ -1,143 +1,14 @@
 {
-  "refreshed_at": "2026-12-10T13:35:36+00:00",
+  "refreshed_at": "2026-12-10T16:05:21+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
-    "4B": {
-      "Yareli": {
-        "mastery_observed_unclassified": 2,
-        "mastery_labels": {
-          "assigned": 2,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Andres Castillo": {
-        "mastery_observed_unclassified": 1,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 1
-        }
-      },
-      "Cesar": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Scarlett": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Christopher": {
-        "mastery_observed_unclassified": 2,
-        "mastery_labels": {
-          "assigned": 1,
-          "recommended": 0,
-          "no_icon": 1
-        }
-      },
-      "Cruz": {
-        "mastery_observed_unclassified": 1,
-        "mastery_labels": {
-          "assigned": 1,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Anyelin": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Logan": {
-        "mastery_observed_unclassified": 4,
-        "mastery_labels": {
-          "assigned": 3,
-          "recommended": 0,
-          "no_icon": 1
-        }
-      },
-      "Arturo": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Josiah": {
-        "mastery_observed_unclassified": 3,
-        "mastery_labels": {
-          "assigned": 2,
-          "recommended": 0,
-          "no_icon": 1
-        }
-      },
-      "Deyberson": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Nicole": {
-        "mastery_observed_unclassified": 1,
-        "mastery_labels": {
-          "assigned": 1,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Joshua": {
-        "mastery_observed_unclassified": 1,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 1
-        }
-      },
-      "Melina": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Allison": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Luis": {
-        "mastery_observed_unclassified": 6,
-        "mastery_labels": {
-          "assigned": 6,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      }
-    },
+    "4B": {},
     "4C": {
       "Aaron": {
-        "mastery_observed_unclassified": 10,
+        "mastery_observed_unclassified": 11,
         "mastery_labels": {
-          "assigned": 7,
+          "assigned": 8,
           "recommended": 0,
           "no_icon": 3
         }
@@ -146,22 +17,14 @@
         "mastery_observed_unclassified": 7,
         "mastery_labels": {
           "assigned": 5,
-          "recommended": 0,
-          "no_icon": 2
-        }
-      },
-      "Mia": {
-        "mastery_observed_unclassified": 2,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "no_icon": 2
+          "recommended": 2,
+          "no_icon": 0
         }
       },
       "Ailyn": {
-        "mastery_observed_unclassified": 6,
+        "mastery_observed_unclassified": 7,
         "mastery_labels": {
-          "assigned": 6,
+          "assigned": 7,
           "recommended": 0,
           "no_icon": 0
         }
@@ -175,9 +38,9 @@
         }
       },
       "Anthony": {
-        "mastery_observed_unclassified": 11,
+        "mastery_observed_unclassified": 12,
         "mastery_labels": {
-          "assigned": 11,
+          "assigned": 12,
           "recommended": 0,
           "no_icon": 0
         }
@@ -186,87 +49,7 @@
         "mastery_observed_unclassified": 5,
         "mastery_labels": {
           "assigned": 4,
-          "recommended": 0,
-          "no_icon": 1
-        }
-      },
-      "David": {
-        "mastery_observed_unclassified": 17,
-        "mastery_labels": {
-          "assigned": 17,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Deyverson": {
-        "mastery_observed_unclassified": 19,
-        "mastery_labels": {
-          "assigned": 18,
-          "recommended": 0,
-          "no_icon": 1
-        }
-      },
-      "Dulce": {
-        "mastery_observed_unclassified": 3,
-        "mastery_labels": {
-          "assigned": 3,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Genesis": {
-        "mastery_observed_unclassified": 13,
-        "mastery_labels": {
-          "assigned": 13,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Javier": {
-        "mastery_observed_unclassified": 16,
-        "mastery_labels": {
-          "assigned": 13,
-          "recommended": 0,
-          "no_icon": 3
-        }
-      },
-      "Jorge": {
-        "mastery_observed_unclassified": 10,
-        "mastery_labels": {
-          "assigned": 8,
-          "recommended": 0,
-          "no_icon": 2
-        }
-      },
-      "Mario": {
-        "mastery_observed_unclassified": 8,
-        "mastery_labels": {
-          "assigned": 8,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Richard": {
-        "mastery_observed_unclassified": 4,
-        "mastery_labels": {
-          "assigned": 3,
-          "recommended": 0,
-          "no_icon": 1
-        }
-      },
-      "Samara": {
-        "mastery_observed_unclassified": 6,
-        "mastery_labels": {
-          "assigned": 6,
-          "recommended": 0,
-          "no_icon": 0
-        }
-      },
-      "Wilber": {
-        "mastery_observed_unclassified": 8,
-        "mastery_labels": {
-          "assigned": 8,
-          "recommended": 0,
+          "recommended": 1,
           "no_icon": 0
         }
       }
