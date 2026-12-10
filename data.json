@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T16:06:08+00:00",
+  "refreshed_at": "2026-12-10T16:06:39+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -110,6 +110,51 @@
           "assigned": 9,
           "recommended": 1,
           "no_icon": 2,
+          "both": 1
+        }
+      },
+      "Mario": {
+        "mastery_observed_unclassified": 8,
+        "mastery_labels": {
+          "assigned": 8,
+          "recommended": 0,
+          "no_icon": 0,
+          "both": 0
+        }
+      },
+      "Mia": {
+        "mastery_observed_unclassified": 2,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 2,
+          "no_icon": 0,
+          "both": 0
+        }
+      },
+      "Richard": {
+        "mastery_observed_unclassified": 4,
+        "mastery_labels": {
+          "assigned": 3,
+          "recommended": 1,
+          "no_icon": 1,
+          "both": 1
+        }
+      },
+      "Samara": {
+        "mastery_observed_unclassified": 6,
+        "mastery_labels": {
+          "assigned": 6,
+          "recommended": 1,
+          "no_icon": 0,
+          "both": 1
+        }
+      },
+      "Wilber": {
+        "mastery_observed_unclassified": 8,
+        "mastery_labels": {
+          "assigned": 8,
+          "recommended": 1,
+          "no_icon": 0,
           "both": 1
         }
       }
