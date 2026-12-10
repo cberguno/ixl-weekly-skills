@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T13:27:52+00:00",
+  "refreshed_at": "2026-12-10T13:28:09+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -75,6 +75,14 @@
           "assigned": 18,
           "recommended": 0,
           "no_icon": 1
+        }
+      },
+      "Dulce": {
+        "mastery_observed_unclassified": 3,
+        "mastery_labels": {
+          "assigned": 3,
+          "recommended": 0,
+          "no_icon": 0
         }
       }
     }
