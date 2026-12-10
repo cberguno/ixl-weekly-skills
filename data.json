@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T13:33:20+00:00",
+  "refreshed_at": "2026-12-10T13:33:38+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -74,6 +74,14 @@
           "assigned": 0,
           "recommended": 0,
           "no_icon": 0
+        }
+      },
+      "Josiah": {
+        "mastery_observed_unclassified": 3,
+        "mastery_labels": {
+          "assigned": 2,
+          "recommended": 0,
+          "no_icon": 1
         }
       }
     },
