@@ -10,7 +10,13 @@
         "under1": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 2
+        "mastery_observed_unclassified": 2,
+        "mastery_labels": {
+          "assigned": 2,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Andres C.": {
         "questions": 28,
@@ -18,7 +24,13 @@
         "under1": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 1
+        "mastery_observed_unclassified": 1,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 1,
+          "unread": 0
+        }
       },
       "Cesar": {
         "questions": 0,
@@ -26,7 +38,13 @@
         "under1": 0,
         "diagnostic_questions": 27,
         "diagnostic_minutes": 20,
-        "mastery_observed_unclassified": 0
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Scarlett": {
         "questions": 3,
@@ -34,7 +52,13 @@
         "under1": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 0
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Christopher": {
         "questions": 81,
@@ -42,7 +66,13 @@
         "under1": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 2
+        "mastery_observed_unclassified": 2,
+        "mastery_labels": {
+          "assigned": 1,
+          "recommended": 0,
+          "no_icon": 1,
+          "unread": 0
+        }
       },
       "Cruz": {
         "questions": 43,
@@ -50,7 +80,13 @@
         "under1": 1,
         "diagnostic_questions": 14,
         "diagnostic_minutes": 14,
-        "mastery_observed_unclassified": 1
+        "mastery_observed_unclassified": 1,
+        "mastery_labels": {
+          "assigned": 1,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Anyelin": {
         "questions": 10,
@@ -58,7 +94,13 @@
         "under1": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 0
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Logan": {
         "questions": 124,
@@ -66,7 +108,13 @@
         "under1": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 4
+        "mastery_observed_unclassified": 4,
+        "mastery_labels": {
+          "assigned": 3,
+          "recommended": 0,
+          "no_icon": 1,
+          "unread": 0
+        }
       },
       "Arturo": {
         "questions": 1,
@@ -74,7 +122,13 @@
         "under1": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 0
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Josiah": {
         "questions": 192,
@@ -82,7 +136,13 @@
         "under1": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 3
+        "mastery_observed_unclassified": 3,
+        "mastery_labels": {
+          "assigned": 2,
+          "recommended": 0,
+          "no_icon": 1,
+          "unread": 0
+        }
       },
       "Deyberson": {
         "questions": 0,
@@ -90,7 +150,13 @@
         "under1": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 0
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Nicole": {
         "questions": 38,
@@ -98,7 +164,13 @@
         "under1": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 1
+        "mastery_observed_unclassified": 1,
+        "mastery_labels": {
+          "assigned": 1,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Joshua": {
         "questions": 29,
@@ -106,7 +178,13 @@
         "under1": 0,
         "diagnostic_questions": 6,
         "diagnostic_minutes": 3,
-        "mastery_observed_unclassified": 1
+        "mastery_observed_unclassified": 1,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 1,
+          "unread": 0
+        }
       },
       "Melina": {
         "questions": 27,
@@ -114,7 +192,13 @@
         "under1": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 0
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Allison": {
         "questions": 3,
@@ -122,7 +206,13 @@
         "under1": 0,
         "diagnostic_questions": 23,
         "diagnostic_minutes": 8,
-        "mastery_observed_unclassified": 0
+        "mastery_observed_unclassified": 0,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Luis": {
         "questions": 154,
@@ -130,7 +220,13 @@
         "under1": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 6
+        "mastery_observed_unclassified": 6,
+        "mastery_labels": {
+          "assigned": 6,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       }
     },
     "4C": {
@@ -140,7 +236,13 @@
         "under1": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 10
+        "mastery_observed_unclassified": 10,
+        "mastery_labels": {
+          "assigned": 7,
+          "recommended": 0,
+          "no_icon": 3,
+          "unread": 0
+        }
       },
       "Adriana": {
         "questions": 293,
@@ -148,7 +250,13 @@
         "under1": 14,
         "diagnostic_questions": 17,
         "diagnostic_minutes": 8,
-        "mastery_observed_unclassified": 7
+        "mastery_observed_unclassified": 7,
+        "mastery_labels": {
+          "assigned": 5,
+          "recommended": 0,
+          "no_icon": 2,
+          "unread": 0
+        }
       },
       "Ailyn": {
         "questions": 218,
@@ -156,7 +264,13 @@
         "under1": 2,
         "diagnostic_questions": 10,
         "diagnostic_minutes": 4,
-        "mastery_observed_unclassified": 6
+        "mastery_observed_unclassified": 6,
+        "mastery_labels": {
+          "assigned": 6,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Alia": {
         "questions": 187,
@@ -164,7 +278,13 @@
         "under1": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 7
+        "mastery_observed_unclassified": 7,
+        "mastery_labels": {
+          "assigned": 7,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Anthony": {
         "questions": 514,
@@ -172,7 +292,13 @@
         "under1": 2,
         "diagnostic_questions": 8,
         "diagnostic_minutes": 5,
-        "mastery_observed_unclassified": 11
+        "mastery_observed_unclassified": 11,
+        "mastery_labels": {
+          "assigned": 11,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Ariel": {
         "questions": 274,
@@ -180,7 +306,13 @@
         "under1": 8,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 5
+        "mastery_observed_unclassified": 5,
+        "mastery_labels": {
+          "assigned": 4,
+          "recommended": 0,
+          "no_icon": 1,
+          "unread": 0
+        }
       },
       "David": {
         "questions": 463,
@@ -188,7 +320,13 @@
         "under1": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 17
+        "mastery_observed_unclassified": 17,
+        "mastery_labels": {
+          "assigned": 17,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Deyverson": {
         "questions": 489,
@@ -196,7 +334,13 @@
         "under1": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 19
+        "mastery_observed_unclassified": 19,
+        "mastery_labels": {
+          "assigned": 18,
+          "recommended": 0,
+          "no_icon": 1,
+          "unread": 0
+        }
       },
       "Dulce": {
         "questions": 138,
@@ -204,7 +348,13 @@
         "under1": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 3
+        "mastery_observed_unclassified": 3,
+        "mastery_labels": {
+          "assigned": 3,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Genesis": {
         "questions": 426,
@@ -212,7 +362,13 @@
         "under1": 3,
         "diagnostic_questions": 1,
         "diagnostic_minutes": 1,
-        "mastery_observed_unclassified": 13
+        "mastery_observed_unclassified": 13,
+        "mastery_labels": {
+          "assigned": 13,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Javier": {
         "questions": 573,
@@ -220,7 +376,13 @@
         "under1": 13,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 16
+        "mastery_observed_unclassified": 16,
+        "mastery_labels": {
+          "assigned": 13,
+          "recommended": 0,
+          "no_icon": 3,
+          "unread": 0
+        }
       },
       "Jorge": {
         "questions": 331,
@@ -228,7 +390,13 @@
         "under1": 8,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 10
+        "mastery_observed_unclassified": 10,
+        "mastery_labels": {
+          "assigned": 8,
+          "recommended": 0,
+          "no_icon": 2,
+          "unread": 0
+        }
       },
       "Mario": {
         "questions": 322,
@@ -236,7 +404,13 @@
         "under1": 4,
         "diagnostic_questions": 10,
         "diagnostic_minutes": 4,
-        "mastery_observed_unclassified": 8
+        "mastery_observed_unclassified": 8,
+        "mastery_labels": {
+          "assigned": 8,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Mia": {
         "questions": 166,
@@ -244,7 +418,13 @@
         "under1": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 2
+        "mastery_observed_unclassified": 2,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "no_icon": 2,
+          "unread": 0
+        }
       },
       "Richard": {
         "questions": 189,
@@ -252,7 +432,13 @@
         "under1": 5,
         "diagnostic_questions": 9,
         "diagnostic_minutes": 2,
-        "mastery_observed_unclassified": 4
+        "mastery_observed_unclassified": 4,
+        "mastery_labels": {
+          "assigned": 3,
+          "recommended": 0,
+          "no_icon": 1,
+          "unread": 0
+        }
       },
       "Samara": {
         "questions": 259,
@@ -260,7 +446,13 @@
         "under1": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 6
+        "mastery_observed_unclassified": 6,
+        "mastery_labels": {
+          "assigned": 6,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       },
       "Wilber": {
         "questions": 415,
@@ -268,8 +460,15 @@
         "under1": 10,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
-        "mastery_observed_unclassified": 8
+        "mastery_observed_unclassified": 8,
+        "mastery_labels": {
+          "assigned": 8,
+          "recommended": 0,
+          "no_icon": 0,
+          "unread": 0
+        }
       }
     }
-  }
+  },
+  "labels_read_at": "2026-12-10T04:53:00Z"
 }
