@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-10T20:12:29+00:00",
+  "refreshed_at": "2026-12-11T13:11:14.510784+00:00",
   "start": "December 4, 2026 3:00 p.m.",
   "end": "December 11, 2026 3:00 p.m.",
   "classes": {
@@ -29,11 +29,11 @@
           "both": 1,
           "unread": 0
         },
-        "practice_questions": 337,
+        "practice_questions": 338,
         "practice_minutes": 227,
-        "practice_under_minute_sessions": 14,
-        "diagnostic_questions": 17,
-        "diagnostic_minutes": 8,
+        "practice_under_minute_sessions": 15,
+        "diagnostic_questions": 29,
+        "diagnostic_minutes": 11,
         "diagnostic_under_minute_sessions": 0
       },
       "Ailyn": {
@@ -101,33 +101,33 @@
         "diagnostic_under_minute_sessions": 0
       },
       "David": {
-        "mastery_observed_unclassified": 17,
+        "mastery_observed_unclassified": 19,
         "mastery_labels": {
-          "assigned": 17,
+          "assigned": 19,
           "recommended": 1,
           "no_icon": 0,
           "both": 1,
           "unread": 0
         },
-        "practice_questions": 464,
-        "practice_minutes": 94,
-        "practice_under_minute_sessions": 3,
+        "practice_questions": 502,
+        "practice_minutes": 105,
+        "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0
       },
       "Deyverson": {
-        "mastery_observed_unclassified": 25,
+        "mastery_observed_unclassified": 27,
         "mastery_labels": {
-          "assigned": 24,
+          "assigned": 26,
           "recommended": 3,
           "no_icon": 0,
           "both": 2,
           "unread": 0
         },
-        "practice_questions": 625,
-        "practice_minutes": 239,
-        "practice_under_minute_sessions": 4,
+        "practice_questions": 665,
+        "practice_minutes": 259,
+        "practice_under_minute_sessions": 5,
         "diagnostic_questions": 10,
         "diagnostic_minutes": 11,
         "diagnostic_under_minute_sessions": 0
@@ -157,9 +157,9 @@
           "both": 2,
           "unread": 0
         },
-        "practice_questions": 505,
-        "practice_minutes": 232,
-        "practice_under_minute_sessions": 6,
+        "practice_questions": 674,
+        "practice_minutes": 304,
+        "practice_under_minute_sessions": 7,
         "diagnostic_questions": 1,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 1
@@ -423,16 +423,16 @@
         "diagnostic_under_minute_sessions": 0
       },
       "Josiah": {
-        "mastery_observed_unclassified": 3,
+        "mastery_observed_unclassified": 4,
         "mastery_labels": {
-          "assigned": 2,
+          "assigned": 3,
           "recommended": 0,
           "no_icon": 1,
           "both": 0,
           "unread": 0
         },
-        "practice_questions": 192,
-        "practice_minutes": 97,
+        "practice_questions": 212,
+        "practice_minutes": 110,
         "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -519,16 +519,16 @@
         "diagnostic_under_minute_sessions": 0
       },
       "Luis": {
-        "mastery_observed_unclassified": 6,
+        "mastery_observed_unclassified": 10,
         "mastery_labels": {
-          "assigned": 6,
+          "assigned": 10,
           "recommended": 0,
           "no_icon": 0,
           "both": 0,
           "unread": 0
         },
-        "practice_questions": 154,
-        "practice_minutes": 21,
+        "practice_questions": 252,
+        "practice_minutes": 31,
         "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
