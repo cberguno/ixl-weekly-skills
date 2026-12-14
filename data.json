@@ -1,21 +1,21 @@
 {
-  "refreshed_at": "2026-12-13T20:07:52.452614+00:00",
+  "refreshed_at": "2026-12-14T13:12:51.742807+00:00",
   "start": "December 11, 2026 3:00 p.m.",
   "end": "December 18, 2026 3:00 p.m.",
   "classes": {
     "4C": {
       "Aaron": {
-        "mastery_observed_unclassified": 0,
+        "mastery_observed_unclassified": 4,
         "mastery_labels": {
-          "assigned": 0,
+          "assigned": 2,
           "recommended": 0,
-          "no_icon": 0,
+          "no_icon": 2,
           "both": 0,
           "unread": 0
         },
-        "practice_questions": 0,
-        "practice_minutes": 0,
-        "practice_under_minute_sessions": 0,
+        "practice_questions": 98,
+        "practice_minutes": 5,
+        "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0
