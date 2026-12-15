@@ -4408,5 +4408,529 @@
       "Mia": 6,
       "Dulce": 5
     }
+  },
+  "teacher_unmastered": {
+    "Aaron": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade",
+        "score": "(25)"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Adriana": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade",
+        "score": "(47)"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Ailyn": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade",
+        "score": "(10)"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Alia": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Anthony": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade",
+        "score": "(9)"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade",
+        "score": "(10)"
+      }
+    ],
+    "Ariel": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "David": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Deyverson": [],
+    "Dulce": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade",
+        "score": "(90)"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Genesis": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade",
+        "score": "(10)"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Javier": [],
+    "Jorge": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade",
+        "score": "(45)"
+      }
+    ],
+    "Mario": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Mia": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade",
+        "score": "(9)"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade",
+        "score": "(47)"
+      }
+    ],
+    "Richard": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade",
+        "score": "(26)"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Samara": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade",
+        "score": "(94)"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Wilber": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade",
+        "score": "(70)"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade",
+        "score": "(28)"
+      }
+    ],
+    "Yareli": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Andres Castillo": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Cesar": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Scarlett": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Christopher": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Cruz": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Anyelin": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Logan": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Arturo": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Josiah": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Deyberson": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Nicole": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Joshua": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Melina": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Allison": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ],
+    "Luis": [
+      {
+        "name": "Find equivalent fractions using multiplication",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Identify the equivalent fraction",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: two models",
+        "grade": "Fourth grade"
+      },
+      {
+        "name": "Find equivalent fractions using area models: one model",
+        "grade": "Fourth grade"
+      }
+    ]
   }
 }
