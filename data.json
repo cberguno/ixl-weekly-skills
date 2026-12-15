@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-15T20:06:36Z",
+  "refreshed_at": "2026-12-15T20:29:00Z",
   "start": "Friday Dec 11, 2026, 4:00 p.m. (approximate)",
-  "end": "December 15, 2026, sequential snapshot through approximately 2:06 p.m.",
+  "end": "December 15, 2026, sequential snapshot through approximately 2:29 p.m.",
   "classes": {
     "4B": {
       "Yareli": {
@@ -13,8 +13,8 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 2,
-        "practice_minutes": 2,
+        "practice_questions": 4,
+        "practice_minutes": 10,
         "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -28,22 +28,22 @@
         "unmarked_skills": []
       },
       "Andres Castillo": {
-        "mastery_observed_unclassified": 2,
+        "mastery_observed_unclassified": 3,
         "mastery_labels": {
-          "assigned": 1,
+          "assigned": 2,
           "recommended": 0,
           "both": 0,
           "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 81,
-        "practice_minutes": 56,
-        "practice_under_minute_sessions": 0,
+        "practice_questions": 113,
+        "practice_minutes": 64,
+        "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 1,
+          "S": 2,
           "F": 0,
           "SF": 0,
           "U": 1
@@ -96,16 +96,16 @@
         ]
       },
       "Scarlett": {
-        "mastery_observed_unclassified": 1,
+        "mastery_observed_unclassified": 2,
         "mastery_labels": {
           "assigned": 1,
           "recommended": 0,
           "both": 0,
-          "no_icon": 0,
+          "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 44,
-        "practice_minutes": 48,
+        "practice_questions": 58,
+        "practice_minutes": 63,
         "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -114,9 +114,15 @@
           "S": 1,
           "F": 0,
           "SF": 0,
-          "U": 0
+          "U": 1
         },
-        "unmarked_skills": []
+        "unmarked_skills": [
+          {
+            "code": "WBM",
+            "name": "Review: Multiply a 2-digit number by a 2-digit number",
+            "grade": "4th"
+          }
+        ]
       },
       "Christopher": {
         "mastery_observed_unclassified": 4,
@@ -173,9 +179,9 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 277,
-        "practice_minutes": 58,
-        "practice_under_minute_sessions": 0,
+        "practice_questions": 301,
+        "practice_minutes": 74,
+        "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -188,16 +194,16 @@
         "unmarked_skills": []
       },
       "Logan": {
-        "mastery_observed_unclassified": 7,
+        "mastery_observed_unclassified": 8,
         "mastery_labels": {
           "assigned": 6,
           "recommended": 0,
           "both": 0,
-          "no_icon": 1,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 270,
-        "practice_minutes": 67,
+        "practice_questions": 309,
+        "practice_minutes": 73,
         "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -206,9 +212,14 @@
           "S": 6,
           "F": 0,
           "SF": 0,
-          "U": 1
+          "U": 2
         },
         "unmarked_skills": [
+          {
+            "code": "XAE",
+            "name": "Identify rectangles",
+            "grade": "5th (QQ.4)"
+          },
           {
             "code": "59D",
             "name": "Measuring angles: review",
@@ -294,8 +305,8 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 34,
-        "practice_minutes": 19,
+        "practice_questions": 45,
+        "practice_minutes": 24,
         "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -309,16 +320,16 @@
         "unmarked_skills": []
       },
       "Melina": {
-        "mastery_observed_unclassified": 1,
+        "mastery_observed_unclassified": 2,
         "mastery_labels": {
           "assigned": 1,
           "recommended": 0,
           "both": 0,
-          "no_icon": 0,
+          "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 50,
-        "practice_minutes": 50,
+        "practice_questions": 56,
+        "practice_minutes": 52,
         "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -327,9 +338,15 @@
           "S": 1,
           "F": 0,
           "SF": 0,
-          "U": 0
+          "U": 1
         },
-        "unmarked_skills": []
+        "unmarked_skills": [
+          {
+            "code": "EHT",
+            "name": "Subtract numbers up to three digits",
+            "grade": "3rd (H.6)"
+          }
+        ]
       },
       "Allison": {
         "mastery_observed_unclassified": 2,
@@ -340,8 +357,8 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 106,
-        "practice_minutes": 11,
+        "practice_questions": 126,
+        "practice_minutes": 16,
         "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -392,8 +409,8 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 120,
-        "practice_minutes": 25,
+        "practice_questions": 128,
+        "practice_minutes": 30,
         "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
