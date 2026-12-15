@@ -3182,5 +3182,1042 @@
         "after": 0
       }
     ]
+  },
+  "monthly_skills": {
+    "start": "December 1, 2026",
+    "through": "December 15, 2026, 12:43 p.m. Central",
+    "classes": {
+      "4C": {
+        "Deyverson": {
+          "mastery_observed_unclassified": 49,
+          "session_marker_counts": {
+            "S": 34,
+            "F": 2,
+            "U": 11,
+            "SF": 2
+          },
+          "practice_questions": 1224,
+          "practice_minutes": 433,
+          "unmarked_skills": [
+            {
+              "code": "GSJ",
+              "name": "Measure angles with a protractor",
+              "grade": "5th"
+            },
+            {
+              "code": "7ZP",
+              "name": "Benchmark percents with strip models: multiples of 10, 20, 25, 33, and 50",
+              "grade": "5th"
+            },
+            {
+              "code": "NCM",
+              "name": "Identify trapezoids",
+              "grade": "8th (Q.3)"
+            },
+            {
+              "code": "NSE",
+              "name": "Identify and classify polygons",
+              "grade": "8th (Q.1)"
+            },
+            {
+              "code": "3D5",
+              "name": "Properties of polygons",
+              "grade": "5th"
+            },
+            {
+              "code": "DK2",
+              "name": "Identify trapezoids",
+              "grade": "6th (EE.4)"
+            },
+            {
+              "code": "RGV",
+              "name": "Graph and compare fractions on number lines",
+              "grade": "5th (K.1)"
+            },
+            {
+              "code": "AJV",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "5th (QQ.1)"
+            },
+            {
+              "code": "ZBD",
+              "name": "Coordinate planes as maps",
+              "grade": "5th (LL.8)"
+            },
+            {
+              "code": "MKA",
+              "name": "Equivalent fractions",
+              "grade": "5th (J.2)"
+            },
+            {
+              "code": "NTR",
+              "name": "Objects on a coordinate plane",
+              "grade": "5th (LL.2)"
+            }
+          ]
+        },
+        "Javier": {
+          "mastery_observed_unclassified": 42,
+          "session_marker_counts": {
+            "S": 24,
+            "F": 4,
+            "U": 14,
+            "SF": 0
+          },
+          "practice_questions": 1443,
+          "practice_minutes": 472,
+          "unmarked_skills": [
+            {
+              "code": "8K7",
+              "name": "Multiply 2-digit numbers by 2-digit numbers using area models",
+              "grade": "4th (K.7)"
+            },
+            {
+              "code": "DW9",
+              "name": "Identify equations",
+              "grade": "3rd (EE.1)"
+            },
+            {
+              "code": "R5K",
+              "name": "Acute, right, obtuse, and straight angles",
+              "grade": "4th (NN.1)"
+            },
+            {
+              "code": "BSJ",
+              "name": "Acute, right, obtuse, straight, and reflex angles",
+              "grade": "4th (NN.2)"
+            },
+            {
+              "code": "NTR",
+              "name": "Objects on a coordinate plane",
+              "grade": "5th (LL.2)"
+            },
+            {
+              "code": "5P2",
+              "name": "Use a rule to complete a number pattern",
+              "grade": "4th (R.1)"
+            },
+            {
+              "code": "HZX",
+              "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
+              "grade": "4th (J.7)"
+            },
+            {
+              "code": "5ZU",
+              "name": "Comparing: with addition and subtraction",
+              "grade": "3rd"
+            },
+            {
+              "code": "E83",
+              "name": "Add two numbers up to three digits",
+              "grade": "3rd (G.6)"
+            },
+            {
+              "code": "W6T",
+              "name": "Classify quadrilaterals I",
+              "grade": "7th"
+            },
+            {
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "4th (MM.2)"
+            },
+            {
+              "code": "7XG",
+              "name": "Draw and measure angles with a protractor",
+              "grade": "4th"
+            },
+            {
+              "code": "HTH",
+              "name": "Measure and classify angles",
+              "grade": "6th (DD.2)"
+            },
+            {
+              "code": "HLW",
+              "name": "Perimeter of polygons",
+              "grade": "4th (JJ.1)"
+            }
+          ]
+        },
+        "David": {
+          "mastery_observed_unclassified": 38,
+          "session_marker_counts": {
+            "S": 22,
+            "F": 4,
+            "U": 11,
+            "SF": 1
+          },
+          "practice_questions": 959,
+          "practice_minutes": 242,
+          "unmarked_skills": [
+            {
+              "code": "XHG",
+              "name": "Decompose fractions into unit fractions",
+              "grade": "4th (W.2)"
+            },
+            {
+              "code": "AAP",
+              "name": "Find the mean",
+              "grade": "5th (OO.2)"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "4th"
+            },
+            {
+              "code": "TUH",
+              "name": "Elapsed time",
+              "grade": "4th (FF.4)"
+            },
+            {
+              "code": "ZEU",
+              "name": "Add decimal numbers",
+              "grade": "4th (DD.3)"
+            },
+            {
+              "code": "YXT",
+              "name": "Measure angles with a protractor I",
+              "grade": "4th"
+            },
+            {
+              "code": "GCG",
+              "name": "Elapsed time",
+              "grade": "3rd"
+            },
+            {
+              "code": "59D",
+              "name": "Measuring angles: review",
+              "grade": "4th"
+            },
+            {
+              "code": "29F",
+              "name": "Create picture graphs",
+              "grade": "5th"
+            },
+            {
+              "code": "NRF",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "4th"
+            },
+            {
+              "code": "5ZQ",
+              "name": "Read clocks and write times",
+              "grade": "3rd (UU.3)"
+            }
+          ]
+        },
+        "Anthony": {
+          "mastery_observed_unclassified": 34,
+          "session_marker_counts": {
+            "S": 16,
+            "F": 4,
+            "U": 13,
+            "SF": 1
+          },
+          "practice_questions": 1575,
+          "practice_minutes": 666,
+          "unmarked_skills": [
+            {
+              "code": "J93",
+              "name": "Area of figures on grids",
+              "grade": "3rd"
+            },
+            {
+              "code": "2RR",
+              "name": "Classify quadrilaterals",
+              "grade": "5th"
+            },
+            {
+              "code": "AJB",
+              "name": "Identify parallelograms",
+              "grade": "5th (QQ.2)"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "4th"
+            },
+            {
+              "code": "7XG",
+              "name": "Draw and measure angles with a protractor",
+              "grade": "4th"
+            },
+            {
+              "code": "JHE",
+              "name": "Make halves, thirds, fourths, sixths, and eighths",
+              "grade": "3rd (FF.4)"
+            },
+            {
+              "code": "XA9",
+              "name": "Draw lines of symmetry in polygons",
+              "grade": "4th"
+            },
+            {
+              "code": "UM2",
+              "name": "Identify parallelograms, rhombuses, and rectangles",
+              "grade": "5th"
+            },
+            {
+              "code": "EKK",
+              "name": "Tile a rectangle and find the area",
+              "grade": "3rd (OO.5)"
+            },
+            {
+              "code": "XAE",
+              "name": "Identify rectangles",
+              "grade": "5th (QQ.4)"
+            },
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines",
+              "grade": "4th"
+            },
+            {
+              "code": "A6V",
+              "name": "Classify quadrilaterals",
+              "grade": "4th (PP.7)"
+            },
+            {
+              "code": "HLW",
+              "name": "Perimeter of polygons",
+              "grade": "4th (JJ.1)"
+            }
+          ]
+        },
+        "Jorge": {
+          "mastery_observed_unclassified": 29,
+          "session_marker_counts": {
+            "S": 10,
+            "F": 1,
+            "U": 16,
+            "SF": 2
+          },
+          "practice_questions": 1000,
+          "practice_minutes": 188,
+          "unmarked_skills": [
+            {
+              "code": "KYH",
+              "name": "Match analog clocks and times: to five minutes",
+              "grade": "1st"
+            },
+            {
+              "code": "BBR",
+              "name": "Match fraction words to models: denominators up to 10",
+              "grade": "3rd"
+            },
+            {
+              "code": "7TR",
+              "name": "Names of quadrilaterals",
+              "grade": "5th"
+            },
+            {
+              "code": "8XD",
+              "name": "Match fractions in word form to models",
+              "grade": "3rd"
+            },
+            {
+              "code": "MJ2",
+              "name": "Compare fractions using models",
+              "grade": "3rd (MM.1)"
+            },
+            {
+              "code": "CZ2",
+              "name": "Identify a half, a fourth, and an eighth",
+              "grade": "2nd (LL.17)"
+            },
+            {
+              "code": "LVT",
+              "name": "Match unit fractions in word form to models",
+              "grade": "3rd"
+            },
+            {
+              "code": "JHE",
+              "name": "Make halves, thirds, fourths, sixths, and eighths",
+              "grade": "3rd (FF.4)"
+            },
+            {
+              "code": "UM2",
+              "name": "Identify parallelograms, rhombuses, and rectangles",
+              "grade": "5th"
+            },
+            {
+              "code": "8PL",
+              "name": "Prime and composite numbers",
+              "grade": "5th (F.3)"
+            },
+            {
+              "code": "63H",
+              "name": "Read clocks and write times: to the hour",
+              "grade": "1st"
+            },
+            {
+              "code": "5FJ",
+              "name": "Match analog clocks and times: to the half hour",
+              "grade": "1st (FF.5)"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "4th"
+            },
+            {
+              "code": "RLY",
+              "name": "Which shape shows the fraction? - halves and fourths",
+              "grade": "2nd"
+            },
+            {
+              "code": "SA9",
+              "name": "Identify halves, fourths, and eighths",
+              "grade": "2nd (LL.7)"
+            },
+            {
+              "code": "V5Q",
+              "name": "Identify fourths",
+              "grade": "2nd (LL.4)"
+            }
+          ]
+        },
+        "Aaron": {
+          "mastery_observed_unclassified": 25,
+          "session_marker_counts": {
+            "S": 10,
+            "F": 4,
+            "U": 11,
+            "SF": 0
+          },
+          "practice_questions": 1588,
+          "practice_minutes": 281,
+          "unmarked_skills": [
+            {
+              "code": "BSJ",
+              "name": "Acute, right, obtuse, straight, and reflex angles",
+              "grade": "4th (NN.2)"
+            },
+            {
+              "code": "R5K",
+              "name": "Acute, right, obtuse, and straight angles",
+              "grade": "4th (NN.1)"
+            },
+            {
+              "code": "94E",
+              "name": "Order numbers up to one million",
+              "grade": "4th (B.4)"
+            },
+            {
+              "code": "6Y2",
+              "name": "Compare numbers up to one million",
+              "grade": "4th (B.1)"
+            },
+            {
+              "code": "L6A",
+              "name": "Which figure is being described?",
+              "grade": "4th"
+            },
+            {
+              "code": "8HS",
+              "name": "Understanding powers of ten",
+              "grade": "5th (C.1)"
+            },
+            {
+              "code": "MLG",
+              "name": "Order numbers up to one billion",
+              "grade": "5th"
+            },
+            {
+              "code": "RWK",
+              "name": "Writing numbers up to one billion: convert between words and digits",
+              "grade": "4th (A.9)"
+            },
+            {
+              "code": "8ZQ",
+              "name": "Compare numbers up to one billion",
+              "grade": "4th (B.2)"
+            },
+            {
+              "code": "U59",
+              "name": "Classify triangles",
+              "grade": "4th (OO.3)"
+            },
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines",
+              "grade": "4th"
+            }
+          ]
+        },
+        "Genesis": {
+          "mastery_observed_unclassified": 25,
+          "session_marker_counts": {
+            "S": 18,
+            "F": 3,
+            "U": 1,
+            "SF": 3
+          },
+          "practice_questions": 1277,
+          "practice_minutes": 500,
+          "unmarked_skills": [
+            {
+              "code": "7XG",
+              "name": "Draw and measure angles with a protractor",
+              "grade": "4th"
+            }
+          ]
+        },
+        "Mario": {
+          "mastery_observed_unclassified": 25,
+          "session_marker_counts": {
+            "S": 14,
+            "F": 1,
+            "U": 9,
+            "SF": 1
+          },
+          "practice_questions": 877,
+          "practice_minutes": 351,
+          "unmarked_skills": [
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines",
+              "grade": "4th"
+            },
+            {
+              "code": "GY5",
+              "name": "Estimate angle measurements",
+              "grade": "6th (DD.3)"
+            },
+            {
+              "code": "TY6",
+              "name": "Purchases up to $50 - do you have enough money",
+              "grade": "3rd"
+            },
+            {
+              "code": "T7L",
+              "name": "Purchases - do you have enough money - up to $10",
+              "grade": "3rd (ZZ.3)"
+            },
+            {
+              "code": "JL7",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "4th"
+            },
+            {
+              "code": "59D",
+              "name": "Measuring angles: review",
+              "grade": "4th"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "4th"
+            },
+            {
+              "code": "7XG",
+              "name": "Draw and measure angles with a protractor",
+              "grade": "4th"
+            },
+            {
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "4th (MM.2)"
+            }
+          ]
+        },
+        "Wilber": {
+          "mastery_observed_unclassified": 21,
+          "session_marker_counts": {
+            "S": 10,
+            "F": 6,
+            "U": 4,
+            "SF": 1
+          },
+          "practice_questions": 1228,
+          "practice_minutes": 269,
+          "unmarked_skills": [
+            {
+              "code": "U59",
+              "name": "Classify triangles",
+              "grade": "4th (OO.3)"
+            },
+            {
+              "code": "CV2",
+              "name": "Match analog and digital clocks",
+              "grade": "K (XX.2)"
+            },
+            {
+              "code": "TRV",
+              "name": "Match analog clocks and times",
+              "grade": "K (XX.1)"
+            },
+            {
+              "code": "GDT",
+              "name": "Compare size, weight, and capacity",
+              "grade": "PK (T.6)"
+            }
+          ]
+        },
+        "Ailyn": {
+          "mastery_observed_unclassified": 13,
+          "session_marker_counts": {
+            "S": 10,
+            "F": 1,
+            "U": 1,
+            "SF": 1
+          },
+          "practice_questions": 595,
+          "practice_minutes": 254,
+          "unmarked_skills": [
+            {
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "4th (MM.2)"
+            }
+          ]
+        },
+        "Samara": {
+          "mastery_observed_unclassified": 13,
+          "session_marker_counts": {
+            "S": 7,
+            "F": 4,
+            "U": 0,
+            "SF": 2
+          },
+          "practice_questions": 704,
+          "practice_minutes": 274,
+          "unmarked_skills": []
+        },
+        "Ariel": {
+          "mastery_observed_unclassified": 12,
+          "session_marker_counts": {
+            "S": 8,
+            "F": 4,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 732,
+          "practice_minutes": 229,
+          "unmarked_skills": []
+        },
+        "Dulce": {
+          "mastery_observed_unclassified": 12,
+          "session_marker_counts": {
+            "S": 7,
+            "F": 3,
+            "U": 2,
+            "SF": 0
+          },
+          "practice_questions": 515,
+          "practice_minutes": 178,
+          "unmarked_skills": [
+            {
+              "code": "GHE",
+              "name": "Wide and narrow",
+              "grade": "1st (EE.4)"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "4th"
+            }
+          ]
+        },
+        "Adriana": {
+          "mastery_observed_unclassified": 11,
+          "session_marker_counts": {
+            "S": 5,
+            "F": 3,
+            "U": 2,
+            "SF": 1
+          },
+          "practice_questions": 495,
+          "practice_minutes": 276,
+          "unmarked_skills": [
+            {
+              "code": "HV8",
+              "name": "Count on frames - up to 3",
+              "grade": "K (B.5)"
+            },
+            {
+              "code": "EKK",
+              "name": "Tile a rectangle and find the area",
+              "grade": "3rd (OO.5)"
+            }
+          ]
+        },
+        "Alia": {
+          "mastery_observed_unclassified": 11,
+          "session_marker_counts": {
+            "S": 10,
+            "F": 1,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 267,
+          "practice_minutes": 105,
+          "unmarked_skills": []
+        },
+        "Mia": {
+          "mastery_observed_unclassified": 7,
+          "session_marker_counts": {
+            "S": 3,
+            "F": 4,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 606,
+          "practice_minutes": 193,
+          "unmarked_skills": []
+        },
+        "Richard": {
+          "mastery_observed_unclassified": 6,
+          "session_marker_counts": {
+            "S": 3,
+            "F": 0,
+            "U": 2,
+            "SF": 1
+          },
+          "practice_questions": 286,
+          "practice_minutes": 185,
+          "unmarked_skills": [
+            {
+              "code": "8ZQ",
+              "name": "Compare numbers up to one billion",
+              "grade": "4th (B.2)"
+            },
+            {
+              "code": "6Y2",
+              "name": "Compare numbers up to one million",
+              "grade": "4th (B.1)"
+            }
+          ]
+        }
+      },
+      "4B": {
+        "Logan": {
+          "mastery_observed_unclassified": 17,
+          "session_marker_counts": {
+            "S": 9,
+            "F": 0,
+            "U": 8,
+            "SF": 0
+          },
+          "practice_questions": 556,
+          "practice_minutes": 123,
+          "unmarked_skills": [
+            {
+              "code": "59D",
+              "name": "Measuring angles: review",
+              "grade": "4th"
+            },
+            {
+              "code": "VQV",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "6th"
+            },
+            {
+              "code": "7XG",
+              "name": "Draw and measure angles with a protractor",
+              "grade": "4th"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "4th"
+            },
+            {
+              "code": "UTK",
+              "name": "Divisibility rules",
+              "grade": "4th (F.1)"
+            },
+            {
+              "code": "UYR",
+              "name": "Parts of a circle",
+              "grade": "6th"
+            },
+            {
+              "code": "2GD",
+              "name": "Lines, line segments, and rays",
+              "grade": "6th (DD.1)"
+            },
+            {
+              "code": "YLJ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "5th"
+            }
+          ]
+        },
+        "Luis": {
+          "mastery_observed_unclassified": 14,
+          "session_marker_counts": {
+            "S": 14,
+            "F": 0,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 401,
+          "practice_minutes": 91,
+          "unmarked_skills": []
+        },
+        "Christopher": {
+          "mastery_observed_unclassified": 11,
+          "session_marker_counts": {
+            "S": 8,
+            "F": 0,
+            "U": 3,
+            "SF": 0
+          },
+          "practice_questions": 578,
+          "practice_minutes": 108,
+          "unmarked_skills": [
+            {
+              "code": "CSD",
+              "name": "Multiply by a multiple of ten",
+              "grade": "4th"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "4th (J.9)"
+            },
+            {
+              "code": "MS6",
+              "name": "Multiply by a multiple of ten",
+              "grade": "3rd (U.2)"
+            }
+          ]
+        },
+        "Cesar": {
+          "mastery_observed_unclassified": 10,
+          "session_marker_counts": {
+            "S": 2,
+            "F": 2,
+            "U": 6,
+            "SF": 0
+          },
+          "practice_questions": 597,
+          "practice_minutes": 119,
+          "unmarked_skills": [
+            {
+              "code": "FPM",
+              "name": "Which metric unit is appropriate?",
+              "grade": "4th (HH.1)"
+            },
+            {
+              "code": "UHZ",
+              "name": "Multiplication facts to 10",
+              "grade": "4th (G.1)"
+            },
+            {
+              "code": "YFU",
+              "name": "Division facts to 10",
+              "grade": "4th (H.1)"
+            },
+            {
+              "code": "JEJ",
+              "name": "Multiply a 1-digit number by a multiple of 10",
+              "grade": "5th"
+            },
+            {
+              "code": "52Y",
+              "name": "Place value models for decimal numbers",
+              "grade": "4th (CC.1)"
+            },
+            {
+              "code": "M67",
+              "name": "Count coins and bills - up to $20 bill",
+              "grade": "4th (Q.1)"
+            }
+          ]
+        },
+        "Joshua": {
+          "mastery_observed_unclassified": 8,
+          "session_marker_counts": {
+            "S": 7,
+            "F": 0,
+            "U": 1,
+            "SF": 0
+          },
+          "practice_questions": 342,
+          "practice_minutes": 43,
+          "unmarked_skills": [
+            {
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "4th (MM.2)"
+            }
+          ]
+        },
+        "Nicole": {
+          "mastery_observed_unclassified": 8,
+          "session_marker_counts": {
+            "S": 8,
+            "F": 0,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 409,
+          "practice_minutes": 62,
+          "unmarked_skills": []
+        },
+        "Anyelin": {
+          "mastery_observed_unclassified": 7,
+          "session_marker_counts": {
+            "S": 5,
+            "F": 0,
+            "U": 2,
+            "SF": 0
+          },
+          "practice_questions": 401,
+          "practice_minutes": 158,
+          "unmarked_skills": [
+            {
+              "code": "MS6",
+              "name": "Multiply by a multiple of ten",
+              "grade": "3rd (U.2)"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "4th (J.9)"
+            }
+          ]
+        },
+        "Arturo": {
+          "mastery_observed_unclassified": 6,
+          "session_marker_counts": {
+            "S": 6,
+            "F": 0,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 290,
+          "practice_minutes": 64,
+          "unmarked_skills": []
+        },
+        "Josiah": {
+          "mastery_observed_unclassified": 6,
+          "session_marker_counts": {
+            "S": 5,
+            "F": 0,
+            "U": 1,
+            "SF": 0
+          },
+          "practice_questions": 305,
+          "practice_minutes": 173,
+          "unmarked_skills": [
+            {
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "4th (MM.2)"
+            }
+          ]
+        },
+        "Cruz": {
+          "mastery_observed_unclassified": 4,
+          "session_marker_counts": {
+            "S": 4,
+            "F": 0,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 310,
+          "practice_minutes": 57,
+          "unmarked_skills": []
+        },
+        "Melina": {
+          "mastery_observed_unclassified": 4,
+          "session_marker_counts": {
+            "S": 2,
+            "F": 0,
+            "U": 2,
+            "SF": 0
+          },
+          "practice_questions": 139,
+          "practice_minutes": 72,
+          "unmarked_skills": [
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "4th (G.3)"
+            },
+            {
+              "code": "UHZ",
+              "name": "Multiplication facts to 10",
+              "grade": "4th (G.1)"
+            }
+          ]
+        },
+        "Andres Castillo": {
+          "mastery_observed_unclassified": 3,
+          "session_marker_counts": {
+            "S": 1,
+            "F": 0,
+            "U": 2,
+            "SF": 0
+          },
+          "practice_questions": 100,
+          "practice_minutes": 76,
+          "unmarked_skills": [
+            {
+              "code": "HLW",
+              "name": "Perimeter of polygons",
+              "grade": "4th (JJ.1)"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "4th (J.9)"
+            }
+          ]
+        },
+        "Allison": {
+          "mastery_observed_unclassified": 2,
+          "session_marker_counts": {
+            "S": 2,
+            "F": 0,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 166,
+          "practice_minutes": 64,
+          "unmarked_skills": []
+        },
+        "Scarlett": {
+          "mastery_observed_unclassified": 2,
+          "session_marker_counts": {
+            "S": 2,
+            "F": 0,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 68,
+          "practice_minutes": 80,
+          "unmarked_skills": []
+        },
+        "Yareli": {
+          "mastery_observed_unclassified": 2,
+          "session_marker_counts": {
+            "S": 2,
+            "F": 0,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 71,
+          "practice_minutes": 9,
+          "unmarked_skills": []
+        },
+        "Deyberson": {
+          "mastery_observed_unclassified": 0,
+          "session_marker_counts": {
+            "S": 0,
+            "F": 0,
+            "U": 0,
+            "SF": 0
+          },
+          "practice_questions": 0,
+          "practice_minutes": 0,
+          "unmarked_skills": []
+        }
+      }
+    }
   }
 }
