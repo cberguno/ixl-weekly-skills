@@ -24,7 +24,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Andres Castillo": {
         "mastery_observed_unclassified": 1,
@@ -46,7 +47,14 @@
           "F": 0,
           "U": 1,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "HLW",
+            "name": "Perimeter of polygons",
+            "grade": "4th (JJ.1)"
+          }
+        ]
       },
       "Cesar": {
         "mastery_observed_unclassified": 7,
@@ -68,7 +76,24 @@
           "F": 2,
           "U": 3,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "FPM",
+            "name": "Which metric unit is appropriate?",
+            "grade": "4th (HH.1)"
+          },
+          {
+            "code": "UHZ",
+            "name": "Multiplication facts to 10",
+            "grade": "4th (G.1)"
+          },
+          {
+            "code": "YFU",
+            "name": "Division facts to 10",
+            "grade": "4th (H.1)"
+          }
+        ]
       },
       "Scarlett": {
         "mastery_observed_unclassified": 0,
@@ -90,7 +115,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Christopher": {
         "mastery_observed_unclassified": 4,
@@ -112,7 +138,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Cruz": {
         "mastery_observed_unclassified": 2,
@@ -134,7 +161,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Anyelin": {
         "mastery_observed_unclassified": 5,
@@ -156,7 +184,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Logan": {
         "mastery_observed_unclassified": 3,
@@ -178,7 +207,14 @@
           "F": 0,
           "U": 1,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "59D",
+            "name": "Measuring angles: review",
+            "grade": "4th"
+          }
+        ]
       },
       "Arturo": {
         "mastery_observed_unclassified": 6,
@@ -200,7 +236,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Josiah": {
         "mastery_observed_unclassified": 3,
@@ -222,7 +259,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Nicole": {
         "mastery_observed_unclassified": 1,
@@ -244,7 +282,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Joshua": {
         "mastery_observed_unclassified": 0,
@@ -266,7 +305,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Melina": {
         "mastery_observed_unclassified": 0,
@@ -288,7 +328,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Allison": {
         "mastery_observed_unclassified": 2,
@@ -310,7 +351,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Luis": {
         "mastery_observed_unclassified": 4,
@@ -332,7 +374,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Deyberson": {
         "mastery_observed_unclassified": 0,
@@ -378,7 +421,29 @@
           "F": 0,
           "U": 4,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "BSJ",
+            "name": "Acute, right, obtuse, straight, and reflex angles",
+            "grade": "4th (NN.2)"
+          },
+          {
+            "code": "R5K",
+            "name": "Acute, right, obtuse, and straight angles",
+            "grade": "4th (NN.1)"
+          },
+          {
+            "code": "94E",
+            "name": "Order numbers up to one million",
+            "grade": "4th (B.4)"
+          },
+          {
+            "code": "6Y2",
+            "name": "Compare numbers up to one million",
+            "grade": "4th (B.1)"
+          }
+        ]
       },
       "Adriana": {
         "mastery_observed_unclassified": 1,
@@ -400,7 +465,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Ailyn": {
         "mastery_observed_unclassified": 1,
@@ -422,7 +488,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Alia": {
         "mastery_observed_unclassified": 3,
@@ -444,7 +511,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Anthony": {
         "mastery_observed_unclassified": 10,
@@ -466,7 +534,49 @@
           "F": 0,
           "U": 8,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "J93",
+            "name": "Area of figures on grids",
+            "grade": "3rd"
+          },
+          {
+            "code": "2RR",
+            "name": "Classify quadrilaterals",
+            "grade": "5th"
+          },
+          {
+            "code": "AJB",
+            "name": "Identify parallelograms",
+            "grade": "5th (QQ.2)"
+          },
+          {
+            "code": "HB9",
+            "name": "Line symmetry",
+            "grade": "4th"
+          },
+          {
+            "code": "7XG",
+            "name": "Draw and measure angles with a protractor",
+            "grade": "4th"
+          },
+          {
+            "code": "JHE",
+            "name": "Make halves, thirds, fourths, sixths, and eighths",
+            "grade": "3rd (FF.4)"
+          },
+          {
+            "code": "XA9",
+            "name": "Draw lines of symmetry in polygons",
+            "grade": "4th"
+          },
+          {
+            "code": "UM2",
+            "name": "Identify parallelograms, rhombuses, and rectangles",
+            "grade": "5th"
+          }
+        ]
       },
       "Ariel": {
         "mastery_observed_unclassified": 0,
@@ -488,7 +598,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "David": {
         "mastery_observed_unclassified": 8,
@@ -510,7 +621,34 @@
           "F": 1,
           "U": 5,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "XHG",
+            "name": "Decompose fractions into unit fractions",
+            "grade": "4th (W.2)"
+          },
+          {
+            "code": "AAP",
+            "name": "Find the mean",
+            "grade": "5th (OO.2)"
+          },
+          {
+            "code": "HB9",
+            "name": "Line symmetry",
+            "grade": "4th"
+          },
+          {
+            "code": "TUH",
+            "name": "Elapsed time",
+            "grade": "4th (FF.4)"
+          },
+          {
+            "code": "ZEU",
+            "name": "Add decimal numbers",
+            "grade": "4th (DD.3)"
+          }
+        ]
       },
       "Deyverson": {
         "mastery_observed_unclassified": 8,
@@ -532,7 +670,19 @@
           "F": 0,
           "U": 2,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "GSJ",
+            "name": "Measure angles with a protractor",
+            "grade": "5th"
+          },
+          {
+            "code": "7ZP",
+            "name": "Benchmark percents with strip models: multiples of 10, 20, 25, 33, and 50",
+            "grade": "5th"
+          }
+        ]
       },
       "Dulce": {
         "mastery_observed_unclassified": 4,
@@ -554,7 +704,19 @@
           "F": 0,
           "U": 2,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "GHE",
+            "name": "Wide and narrow",
+            "grade": "1st (EE.4)"
+          },
+          {
+            "code": "HB9",
+            "name": "Line symmetry",
+            "grade": "4th"
+          }
+        ]
       },
       "Genesis": {
         "mastery_observed_unclassified": 5,
@@ -576,7 +738,8 @@
           "F": 1,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Javier": {
         "mastery_observed_unclassified": 7,
@@ -598,7 +761,24 @@
           "F": 0,
           "U": 3,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "8K7",
+            "name": "Multiply 2-digit numbers by 2-digit numbers using area models",
+            "grade": "4th (K.7)"
+          },
+          {
+            "code": "DW9",
+            "name": "Identify equations",
+            "grade": "3rd (EE.1)"
+          },
+          {
+            "code": "R5K",
+            "name": "Acute, right, obtuse, and straight angles",
+            "grade": "4th (NN.1)"
+          }
+        ]
       },
       "Jorge": {
         "mastery_observed_unclassified": 2,
@@ -620,7 +800,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Mario": {
         "mastery_observed_unclassified": 2,
@@ -642,7 +823,19 @@
           "F": 0,
           "U": 2,
           "SF": 0
-        }
+        },
+        "unmarked_skills": [
+          {
+            "code": "TRN",
+            "name": "Parallel and intersecting lines",
+            "grade": "4th"
+          },
+          {
+            "code": "GY5",
+            "name": "Estimate angle measurements",
+            "grade": "6th (DD.3)"
+          }
+        ]
       },
       "Mia": {
         "mastery_observed_unclassified": 1,
@@ -664,7 +857,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Richard": {
         "mastery_observed_unclassified": 1,
@@ -686,7 +880,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Samara": {
         "mastery_observed_unclassified": 0,
@@ -708,7 +903,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       },
       "Wilber": {
         "mastery_observed_unclassified": 0,
@@ -730,7 +926,8 @@
           "F": 0,
           "U": 0,
           "SF": 0
-        }
+        },
+        "unmarked_skills": []
       }
     }
   },
