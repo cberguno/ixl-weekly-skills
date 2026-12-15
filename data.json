@@ -2951,235 +2951,346 @@
     "through": "December 15, 2026, 12:43 p.m. Central",
     "students": [
       {
-        "name": "Deyverson",
+        "name": "Genesis",
         "class": "4C",
-        "mastery": 49,
-        "minutes": 433,
-        "after": 66
-      },
-      {
-        "name": "Javier",
-        "class": "4C",
-        "mastery": 42,
-        "minutes": 472,
-        "after": 23
-      },
-      {
-        "name": "David",
-        "class": "4C",
-        "mastery": 38,
-        "minutes": 242,
-        "after": 66
+        "mastery": 25,
+        "minutes": 500,
+        "after": 196,
+        "outside_displayed": 215,
+        "outside_under_minute": 2,
+        "outside_diagnostic_sessions": []
       },
       {
         "name": "Anthony",
         "class": "4C",
         "mastery": 34,
         "minutes": 666,
-        "after": 214
-      },
-      {
-        "name": "Jorge",
-        "class": "4C",
-        "mastery": 29,
-        "minutes": 188,
-        "after": 0
-      },
-      {
-        "name": "Aaron",
-        "class": "4C",
-        "mastery": 25,
-        "minutes": 281,
-        "after": 18
-      },
-      {
-        "name": "Genesis",
-        "class": "4C",
-        "mastery": 25,
-        "minutes": 500,
-        "after": 196
-      },
-      {
-        "name": "Mario",
-        "class": "4C",
-        "mastery": 25,
-        "minutes": 351,
-        "after": 0
-      },
-      {
-        "name": "Wilber",
-        "class": "4C",
-        "mastery": 21,
-        "minutes": 269,
-        "after": 0
-      },
-      {
-        "name": "Logan",
-        "class": "4B",
-        "mastery": 17,
-        "minutes": 123,
-        "after": 39
-      },
-      {
-        "name": "Luis",
-        "class": "4B",
-        "mastery": 14,
-        "minutes": 91,
-        "after": 73
-      },
-      {
-        "name": "Ailyn",
-        "class": "4C",
-        "mastery": 13,
-        "minutes": 254,
-        "after": 11
-      },
-      {
-        "name": "Samara",
-        "class": "4C",
-        "mastery": 13,
-        "minutes": 274,
-        "after": 0
-      },
-      {
-        "name": "Ariel",
-        "class": "4C",
-        "mastery": 12,
-        "minutes": 229,
-        "after": 0
-      },
-      {
-        "name": "Dulce",
-        "class": "4C",
-        "mastery": 12,
-        "minutes": 178,
-        "after": 25
-      },
-      {
-        "name": "Adriana",
-        "class": "4C",
-        "mastery": 11,
-        "minutes": 276,
-        "after": 78
-      },
-      {
-        "name": "Alia",
-        "class": "4C",
-        "mastery": 11,
-        "minutes": 105,
-        "after": 30
-      },
-      {
-        "name": "Christopher",
-        "class": "4B",
-        "mastery": 11,
-        "minutes": 108,
-        "after": 0
-      },
-      {
-        "name": "Cesar",
-        "class": "4B",
-        "mastery": 10,
-        "minutes": 119,
-        "after": 0
-      },
-      {
-        "name": "Joshua",
-        "class": "4B",
-        "mastery": 8,
-        "minutes": 43,
-        "after": 0
-      },
-      {
-        "name": "Nicole",
-        "class": "4B",
-        "mastery": 8,
-        "minutes": 62,
-        "after": 0
-      },
-      {
-        "name": "Anyelin",
-        "class": "4B",
-        "mastery": 7,
-        "minutes": 158,
-        "after": 10
-      },
-      {
-        "name": "Mia",
-        "class": "4C",
-        "mastery": 7,
-        "minutes": 193,
-        "after": 0
-      },
-      {
-        "name": "Arturo",
-        "class": "4B",
-        "mastery": 6,
-        "minutes": 64,
-        "after": 0
+        "after": 214,
+        "outside_displayed": 214,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
       },
       {
         "name": "Josiah",
         "class": "4B",
         "mastery": 6,
         "minutes": 173,
-        "after": 110
+        "after": 110,
+        "outside_displayed": 110,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Adriana",
+        "class": "4C",
+        "mastery": 11,
+        "minutes": 276,
+        "after": 78,
+        "outside_displayed": 78,
+        "outside_under_minute": 5,
+        "outside_diagnostic_sessions": [
+          "THURSDAY, DECEMBER 10, 2026 | 7:00 - 7:05 PM"
+        ]
+      },
+      {
+        "name": "Luis",
+        "class": "4B",
+        "mastery": 14,
+        "minutes": 91,
+        "after": 73,
+        "outside_displayed": 73,
+        "outside_under_minute": 1,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Deyverson",
+        "class": "4C",
+        "mastery": 49,
+        "minutes": 433,
+        "after": 66,
+        "outside_displayed": 70,
+        "outside_under_minute": 3,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "David",
+        "class": "4C",
+        "mastery": 38,
+        "minutes": 242,
+        "after": 66,
+        "outside_displayed": 66,
+        "outside_under_minute": 3,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Javier",
+        "class": "4C",
+        "mastery": 42,
+        "minutes": 472,
+        "after": 23,
+        "outside_displayed": 42,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
       },
       {
         "name": "Richard",
         "class": "4C",
         "mastery": 6,
         "minutes": 185,
-        "after": 36
+        "after": 36,
+        "outside_displayed": 40,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
       },
       {
-        "name": "Cruz",
+        "name": "Logan",
         "class": "4B",
-        "mastery": 4,
-        "minutes": 57,
-        "after": 0
+        "mastery": 17,
+        "minutes": 123,
+        "after": 39,
+        "outside_displayed": 39,
+        "outside_under_minute": 1,
+        "outside_diagnostic_sessions": []
       },
       {
-        "name": "Melina",
-        "class": "4B",
-        "mastery": 4,
-        "minutes": 72,
-        "after": 0
+        "name": "Alia",
+        "class": "4C",
+        "mastery": 11,
+        "minutes": 105,
+        "after": 30,
+        "outside_displayed": 30,
+        "outside_under_minute": 2,
+        "outside_diagnostic_sessions": []
       },
       {
-        "name": "Andres Castillo",
-        "class": "4B",
-        "mastery": 3,
-        "minutes": 76,
-        "after": 0
+        "name": "Dulce",
+        "class": "4C",
+        "mastery": 12,
+        "minutes": 178,
+        "after": 25,
+        "outside_displayed": 25,
+        "outside_under_minute": 1,
+        "outside_diagnostic_sessions": []
       },
       {
-        "name": "Allison",
-        "class": "4B",
-        "mastery": 2,
-        "minutes": 64,
-        "after": 0
+        "name": "Mario",
+        "class": "4C",
+        "mastery": 25,
+        "minutes": 351,
+        "after": 0,
+        "outside_displayed": 24,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": [
+          "SATURDAY, DECEMBER 5, 2026 | 11:46 - 11:51 AM"
+        ]
       },
       {
-        "name": "Scarlett",
+        "name": "Aaron",
+        "class": "4C",
+        "mastery": 25,
+        "minutes": 281,
+        "after": 18,
+        "outside_displayed": 18,
+        "outside_under_minute": 1,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Ariel",
+        "class": "4C",
+        "mastery": 12,
+        "minutes": 229,
+        "after": 0,
+        "outside_displayed": 18,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Ailyn",
+        "class": "4C",
+        "mastery": 13,
+        "minutes": 254,
+        "after": 11,
+        "outside_displayed": 11,
+        "outside_under_minute": 1,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Anyelin",
         "class": "4B",
-        "mastery": 2,
-        "minutes": 80,
-        "after": 0
+        "mastery": 7,
+        "minutes": 158,
+        "after": 10,
+        "outside_displayed": 10,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
       },
       {
         "name": "Yareli",
         "class": "4B",
         "mastery": 2,
         "minutes": 9,
-        "after": 7
+        "after": 7,
+        "outside_displayed": 7,
+        "outside_under_minute": 3,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Wilber",
+        "class": "4C",
+        "mastery": 21,
+        "minutes": 269,
+        "after": 0,
+        "outside_displayed": 6,
+        "outside_under_minute": 2,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Andres Castillo",
+        "class": "4B",
+        "mastery": 3,
+        "minutes": 76,
+        "after": 0,
+        "outside_displayed": 3,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Jorge",
+        "class": "4C",
+        "mastery": 29,
+        "minutes": 188,
+        "after": 0,
+        "outside_displayed": 3,
+        "outside_under_minute": 2,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Joshua",
+        "class": "4B",
+        "mastery": 8,
+        "minutes": 43,
+        "after": 0,
+        "outside_displayed": 2,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": [
+          "SATURDAY, DECEMBER 5, 2026 | 11:47 - 11:50 AM"
+        ]
+      },
+      {
+        "name": "Allison",
+        "class": "4B",
+        "mastery": 2,
+        "minutes": 64,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": [
+          "SATURDAY, DECEMBER 5, 2026 | 11:45 - 11:54 AM"
+        ]
+      },
+      {
+        "name": "Arturo",
+        "class": "4B",
+        "mastery": 6,
+        "minutes": 64,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Cesar",
+        "class": "4B",
+        "mastery": 10,
+        "minutes": 119,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": [
+          "SATURDAY, DECEMBER 5, 2026 | 11:27 - 11:49 AM"
+        ]
+      },
+      {
+        "name": "Christopher",
+        "class": "4B",
+        "mastery": 11,
+        "minutes": 108,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Cruz",
+        "class": "4B",
+        "mastery": 4,
+        "minutes": 57,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": [
+          "SATURDAY, DECEMBER 5, 2026 | 11:20 - 11:43 AM"
+        ]
       },
       {
         "name": "Deyberson",
         "class": "4B",
         "mastery": 0,
         "minutes": 0,
-        "after": 0
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Melina",
+        "class": "4B",
+        "mastery": 4,
+        "minutes": 72,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Mia",
+        "class": "4C",
+        "mastery": 7,
+        "minutes": 193,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Nicole",
+        "class": "4B",
+        "mastery": 8,
+        "minutes": 62,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Samara",
+        "class": "4C",
+        "mastery": 13,
+        "minutes": 274,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
+      },
+      {
+        "name": "Scarlett",
+        "class": "4B",
+        "mastery": 2,
+        "minutes": 80,
+        "after": 0,
+        "outside_displayed": 0,
+        "outside_under_minute": 0,
+        "outside_diagnostic_sessions": []
       }
     ]
   },
