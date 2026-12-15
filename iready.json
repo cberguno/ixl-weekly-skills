@@ -3,8 +3,12 @@
   "classes": {
     "4B": {
       "Allison": {
-        "daily": {},
-        "passed": {}
+        "daily": {
+          "2026-12-15": 1
+        },
+        "passed": {
+          "2026-12-15": 1
+        }
       },
       "Andres Castillo": {
         "daily": {
@@ -51,8 +55,12 @@
         }
       },
       "Deyberson": {
-        "daily": {},
-        "passed": {}
+        "daily": {
+          "2026-12-15": 1
+        },
+        "passed": {
+          "2026-12-15": 1
+        }
       },
       "Joshua": {
         "daily": {
@@ -294,5 +302,6 @@
   },
   "unmatched": [],
   "note": "Date-only completions; same lesson retries on the same day count once. Friday cutoffs are approximate.",
-  "read_at_4B": "2026-12-15T14:30:53-06:00"
+  "read_at_4B": "2026-12-15T14:40:35-06:00",
+  "read_at_4C": "2026-12-15T14:40:35-06:00"
 }
