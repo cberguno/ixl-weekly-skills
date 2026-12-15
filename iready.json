@@ -8,10 +8,12 @@
       },
       "Andres Castillo": {
         "daily": {
-          "2026-12-14": 1
+          "2026-12-14": 1,
+          "2026-12-15": 1
         },
         "passed": {
-          "2026-12-14": 1
+          "2026-12-14": 1,
+          "2026-12-15": 1
         }
       },
       "Anyelin": {
@@ -41,31 +43,43 @@
         }
       },
       "Cruz": {
-        "daily": {},
-        "passed": {}
+        "daily": {
+          "2026-12-15": 1
+        },
+        "passed": {
+          "2026-12-15": 1
+        }
       },
       "Deyberson": {
         "daily": {},
         "passed": {}
       },
       "Joshua": {
-        "daily": {},
-        "passed": {}
+        "daily": {
+          "2026-12-15": 1
+        },
+        "passed": {
+          "2026-12-15": 1
+        }
       },
       "Josiah": {
         "daily": {
-          "2026-12-14": 1
+          "2026-12-14": 1,
+          "2026-12-15": 1
         },
         "passed": {
-          "2026-12-14": 1
+          "2026-12-14": 1,
+          "2026-12-15": 1
         }
       },
       "Logan": {
         "daily": {
-          "2026-12-14": 1
+          "2026-12-14": 1,
+          "2026-12-15": 1
         },
         "passed": {
-          "2026-12-14": 1
+          "2026-12-14": 1,
+          "2026-12-15": 1
         }
       },
       "Luis": {
@@ -77,23 +91,37 @@
         }
       },
       "Melina": {
-        "daily": {},
-        "passed": {}
+        "daily": {
+          "2026-12-15": 1
+        },
+        "passed": {
+          "2026-12-15": 1
+        }
       },
       "Nicole": {
-        "daily": {},
-        "passed": {}
+        "daily": {
+          "2026-12-15": 1
+        },
+        "passed": {
+          "2026-12-15": 1
+        }
       },
       "Scarlett": {
-        "daily": {},
-        "passed": {}
+        "daily": {
+          "2026-12-15": 1
+        },
+        "passed": {
+          "2026-12-15": 1
+        }
       },
       "Yareli": {
         "daily": {
-          "2026-12-14": 1
+          "2026-12-14": 1,
+          "2026-12-15": 1
         },
         "passed": {
-          "2026-12-14": 1
+          "2026-12-14": 1,
+          "2026-12-15": 1
         }
       }
     },
@@ -265,5 +293,6 @@
     }
   },
   "unmatched": [],
-  "note": "Date-only completions; same lesson retries on the same day count once. Friday cutoffs are approximate."
+  "note": "Date-only completions; same lesson retries on the same day count once. Friday cutoffs are approximate.",
+  "read_at_4B": "2026-12-15T14:30:53-06:00"
 }
