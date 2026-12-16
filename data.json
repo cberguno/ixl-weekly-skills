@@ -3082,33 +3082,33 @@
     "page_updated_at": "2026-12-10T20:27:43.586703+00:00"
   },
   "december_analysis": {
-    "through": "December 15, 2026, 12:43 p.m. Central",
+    "through": "December 16, 2026, sequential reads 9:16–9:21 a.m. Central",
     "students": [
       {
         "name": "Genesis",
         "class": "4C",
-        "mastery": 25,
-        "minutes": 500,
-        "after": 196,
-        "outside_displayed": 215,
+        "mastery": 32,
+        "minutes": 576,
+        "after": 227,
+        "outside_displayed": 227,
         "outside_under_minute": 2,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Anthony",
         "class": "4C",
-        "mastery": 34,
-        "minutes": 666,
-        "after": 214,
-        "outside_displayed": 214,
-        "outside_under_minute": 0,
+        "mastery": 42,
+        "minutes": 808,
+        "after": 302,
+        "outside_displayed": 302,
+        "outside_under_minute": 2,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Josiah",
         "class": "4B",
-        "mastery": 6,
-        "minutes": 173,
+        "mastery": 8,
+        "minutes": 198,
         "after": 110,
         "outside_displayed": 110,
         "outside_under_minute": 0,
@@ -3117,51 +3117,51 @@
       {
         "name": "Adriana",
         "class": "4C",
-        "mastery": 11,
-        "minutes": 276,
+        "mastery": 17,
+        "minutes": 347,
         "after": 78,
         "outside_displayed": 78,
         "outside_under_minute": 5,
         "outside_diagnostic_sessions": [
-          "THURSDAY, DECEMBER 10, 2026 | 7:00 - 7:05 PM"
+          "Thursday, December 10, 2026 | 7:00 - 7:05 PM"
         ]
       },
       {
         "name": "Luis",
         "class": "4B",
-        "mastery": 14,
-        "minutes": 91,
-        "after": 73,
-        "outside_displayed": 73,
+        "mastery": 17,
+        "minutes": 135,
+        "after": 104,
+        "outside_displayed": 104,
         "outside_under_minute": 1,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Deyverson",
         "class": "4C",
-        "mastery": 49,
-        "minutes": 433,
-        "after": 66,
-        "outside_displayed": 70,
+        "mastery": 55,
+        "minutes": 465,
+        "after": 78,
+        "outside_displayed": 78,
         "outside_under_minute": 3,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "David",
         "class": "4C",
-        "mastery": 38,
-        "minutes": 242,
-        "after": 66,
-        "outside_displayed": 66,
-        "outside_under_minute": 3,
+        "mastery": 47,
+        "minutes": 285,
+        "after": 79,
+        "outside_displayed": 79,
+        "outside_under_minute": 4,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Javier",
         "class": "4C",
-        "mastery": 42,
-        "minutes": 472,
-        "after": 23,
+        "mastery": 48,
+        "minutes": 527,
+        "after": 42,
         "outside_displayed": 42,
         "outside_under_minute": 0,
         "outside_diagnostic_sessions": []
@@ -3169,9 +3169,9 @@
       {
         "name": "Richard",
         "class": "4C",
-        "mastery": 6,
-        "minutes": 185,
-        "after": 36,
+        "mastery": 11,
+        "minutes": 237,
+        "after": 40,
         "outside_displayed": 40,
         "outside_under_minute": 0,
         "outside_diagnostic_sessions": []
@@ -3179,8 +3179,8 @@
       {
         "name": "Logan",
         "class": "4B",
-        "mastery": 17,
-        "minutes": 123,
+        "mastery": 22,
+        "minutes": 157,
         "after": 39,
         "outside_displayed": 39,
         "outside_under_minute": 1,
@@ -3189,40 +3189,40 @@
       {
         "name": "Alia",
         "class": "4C",
-        "mastery": 11,
-        "minutes": 105,
-        "after": 30,
-        "outside_displayed": 30,
+        "mastery": 14,
+        "minutes": 128,
+        "after": 42,
+        "outside_displayed": 42,
         "outside_under_minute": 2,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Dulce",
         "class": "4C",
-        "mastery": 12,
-        "minutes": 178,
-        "after": 25,
-        "outside_displayed": 25,
-        "outside_under_minute": 1,
+        "mastery": 16,
+        "minutes": 255,
+        "after": 28,
+        "outside_displayed": 28,
+        "outside_under_minute": 2,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Mario",
         "class": "4C",
-        "mastery": 25,
-        "minutes": 351,
-        "after": 0,
+        "mastery": 33,
+        "minutes": 424,
+        "after": 24,
         "outside_displayed": 24,
         "outside_under_minute": 0,
         "outside_diagnostic_sessions": [
-          "SATURDAY, DECEMBER 5, 2026 | 11:46 - 11:51 AM"
+          "Saturday, December 5, 2026 | 11:46 - 11:51 AM"
         ]
       },
       {
         "name": "Aaron",
         "class": "4C",
-        "mastery": 25,
-        "minutes": 281,
+        "mastery": 28,
+        "minutes": 346,
         "after": 18,
         "outside_displayed": 18,
         "outside_under_minute": 1,
@@ -3231,28 +3231,28 @@
       {
         "name": "Ariel",
         "class": "4C",
-        "mastery": 12,
-        "minutes": 229,
-        "after": 0,
-        "outside_displayed": 18,
-        "outside_under_minute": 0,
+        "mastery": 18,
+        "minutes": 312,
+        "after": 39,
+        "outside_displayed": 39,
+        "outside_under_minute": 2,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Ailyn",
         "class": "4C",
-        "mastery": 13,
-        "minutes": 254,
-        "after": 11,
-        "outside_displayed": 11,
+        "mastery": 19,
+        "minutes": 321,
+        "after": 12,
+        "outside_displayed": 12,
         "outside_under_minute": 1,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Anyelin",
         "class": "4B",
-        "mastery": 7,
-        "minutes": 158,
+        "mastery": 9,
+        "minutes": 205,
         "after": 10,
         "outside_displayed": 10,
         "outside_under_minute": 0,
@@ -3261,19 +3261,19 @@
       {
         "name": "Yareli",
         "class": "4B",
-        "mastery": 2,
-        "minutes": 9,
-        "after": 7,
-        "outside_displayed": 7,
+        "mastery": 6,
+        "minutes": 95,
+        "after": 40,
+        "outside_displayed": 40,
         "outside_under_minute": 3,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Wilber",
         "class": "4C",
-        "mastery": 21,
-        "minutes": 269,
-        "after": 0,
+        "mastery": 26,
+        "minutes": 318,
+        "after": 6,
         "outside_displayed": 6,
         "outside_under_minute": 2,
         "outside_diagnostic_sessions": []
@@ -3281,9 +3281,9 @@
       {
         "name": "Andres Castillo",
         "class": "4B",
-        "mastery": 3,
-        "minutes": 76,
-        "after": 0,
+        "mastery": 6,
+        "minutes": 94,
+        "after": 3,
         "outside_displayed": 3,
         "outside_under_minute": 0,
         "outside_diagnostic_sessions": []
@@ -3291,9 +3291,9 @@
       {
         "name": "Jorge",
         "class": "4C",
-        "mastery": 29,
-        "minutes": 188,
-        "after": 0,
+        "mastery": 35,
+        "minutes": 227,
+        "after": 3,
         "outside_displayed": 3,
         "outside_under_minute": 2,
         "outside_diagnostic_sessions": []
@@ -3301,32 +3301,32 @@
       {
         "name": "Joshua",
         "class": "4B",
-        "mastery": 8,
-        "minutes": 43,
-        "after": 0,
+        "mastery": 11,
+        "minutes": 60,
+        "after": 2,
         "outside_displayed": 2,
-        "outside_under_minute": 0,
+        "outside_under_minute": 1,
         "outside_diagnostic_sessions": [
-          "SATURDAY, DECEMBER 5, 2026 | 11:47 - 11:50 AM"
+          "Saturday, December 5, 2026 | 11:47 - 11:50 AM"
         ]
       },
       {
         "name": "Allison",
         "class": "4B",
-        "mastery": 2,
-        "minutes": 64,
+        "mastery": 4,
+        "minutes": 82,
         "after": 0,
         "outside_displayed": 0,
         "outside_under_minute": 0,
         "outside_diagnostic_sessions": [
-          "SATURDAY, DECEMBER 5, 2026 | 11:45 - 11:54 AM"
+          "Saturday, December 5, 2026 | 11:45 - 11:54 AM"
         ]
       },
       {
         "name": "Arturo",
         "class": "4B",
-        "mastery": 6,
-        "minutes": 64,
+        "mastery": 7,
+        "minutes": 75,
         "after": 0,
         "outside_displayed": 0,
         "outside_under_minute": 0,
@@ -3336,12 +3336,12 @@
         "name": "Cesar",
         "class": "4B",
         "mastery": 10,
-        "minutes": 119,
+        "minutes": 132,
         "after": 0,
         "outside_displayed": 0,
         "outside_under_minute": 0,
         "outside_diagnostic_sessions": [
-          "SATURDAY, DECEMBER 5, 2026 | 11:27 - 11:49 AM"
+          "Saturday, December 5, 2026 | 11:27 - 11:49 AM"
         ]
       },
       {
@@ -3357,20 +3357,20 @@
       {
         "name": "Cruz",
         "class": "4B",
-        "mastery": 4,
-        "minutes": 57,
+        "mastery": 5,
+        "minutes": 73,
         "after": 0,
         "outside_displayed": 0,
         "outside_under_minute": 0,
         "outside_diagnostic_sessions": [
-          "SATURDAY, DECEMBER 5, 2026 | 11:20 - 11:43 AM"
+          "Saturday, December 5, 2026 | 11:20 - 11:43 AM"
         ]
       },
       {
         "name": "Deyberson",
         "class": "4B",
         "mastery": 0,
-        "minutes": 0,
+        "minutes": 56,
         "after": 0,
         "outside_displayed": 0,
         "outside_under_minute": 0,
@@ -3379,8 +3379,8 @@
       {
         "name": "Melina",
         "class": "4B",
-        "mastery": 4,
-        "minutes": 72,
+        "mastery": 7,
+        "minutes": 131,
         "after": 0,
         "outside_displayed": 0,
         "outside_under_minute": 0,
@@ -3389,18 +3389,18 @@
       {
         "name": "Mia",
         "class": "4C",
-        "mastery": 7,
-        "minutes": 193,
-        "after": 0,
-        "outside_displayed": 0,
+        "mastery": 16,
+        "minutes": 280,
+        "after": 7,
+        "outside_displayed": 7,
         "outside_under_minute": 0,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Nicole",
         "class": "4B",
-        "mastery": 8,
-        "minutes": 62,
+        "mastery": 9,
+        "minutes": 71,
         "after": 0,
         "outside_displayed": 0,
         "outside_under_minute": 0,
@@ -3409,18 +3409,18 @@
       {
         "name": "Samara",
         "class": "4C",
-        "mastery": 13,
-        "minutes": 274,
-        "after": 0,
-        "outside_displayed": 0,
-        "outside_under_minute": 0,
+        "mastery": 20,
+        "minutes": 375,
+        "after": 28,
+        "outside_displayed": 28,
+        "outside_under_minute": 1,
         "outside_diagnostic_sessions": []
       },
       {
         "name": "Scarlett",
         "class": "4B",
-        "mastery": 2,
-        "minutes": 80,
+        "mastery": 5,
+        "minutes": 140,
         "after": 0,
         "outside_displayed": 0,
         "outside_under_minute": 0,
@@ -3430,19 +3430,19 @@
   },
   "monthly_skills": {
     "start": "December 1, 2026",
-    "through": "December 15, 2026, 12:43 p.m. Central",
+    "through": "December 16, 2026, sequential reads 9:16–9:21 a.m. Central",
     "classes": {
       "4C": {
         "Deyverson": {
-          "mastery_observed_unclassified": 49,
+          "mastery_observed_unclassified": 55,
           "session_marker_counts": {
-            "S": 34,
+            "S": 40,
             "F": 2,
             "U": 11,
             "SF": 2
           },
-          "practice_questions": 1224,
-          "practice_minutes": 433,
+          "practice_questions": 1398,
+          "practice_minutes": 465,
           "unmarked_skills": [
             {
               "code": "GSJ",
@@ -3502,15 +3502,15 @@
           ]
         },
         "Javier": {
-          "mastery_observed_unclassified": 42,
+          "mastery_observed_unclassified": 48,
           "session_marker_counts": {
-            "S": 24,
+            "S": 30,
             "F": 4,
             "U": 14,
             "SF": 0
           },
-          "practice_questions": 1443,
-          "practice_minutes": 472,
+          "practice_questions": 1590,
+          "practice_minutes": 527,
           "unmarked_skills": [
             {
               "code": "8K7",
@@ -3585,15 +3585,15 @@
           ]
         },
         "David": {
-          "mastery_observed_unclassified": 38,
+          "mastery_observed_unclassified": 47,
           "session_marker_counts": {
-            "S": 22,
+            "S": 31,
             "F": 4,
             "U": 11,
             "SF": 1
           },
-          "practice_questions": 959,
-          "practice_minutes": 242,
+          "practice_questions": 1186,
+          "practice_minutes": 285,
           "unmarked_skills": [
             {
               "code": "XHG",
@@ -3653,16 +3653,21 @@
           ]
         },
         "Anthony": {
-          "mastery_observed_unclassified": 34,
+          "mastery_observed_unclassified": 42,
           "session_marker_counts": {
-            "S": 16,
-            "F": 4,
-            "U": 13,
+            "S": 19,
+            "F": 8,
+            "U": 14,
             "SF": 1
           },
-          "practice_questions": 1575,
-          "practice_minutes": 666,
+          "practice_questions": 1807,
+          "practice_minutes": 808,
           "unmarked_skills": [
+            {
+              "code": "T7L",
+              "name": "Purchases - do you have enough money - up to $10",
+              "grade": "3rd (ZZ.3)"
+            },
             {
               "code": "J93",
               "name": "Area of figures on grids",
@@ -3731,15 +3736,15 @@
           ]
         },
         "Jorge": {
-          "mastery_observed_unclassified": 29,
+          "mastery_observed_unclassified": 35,
           "session_marker_counts": {
-            "S": 10,
+            "S": 16,
             "F": 1,
             "U": 16,
             "SF": 2
           },
-          "practice_questions": 1000,
-          "practice_minutes": 188,
+          "practice_questions": 1170,
+          "practice_minutes": 227,
           "unmarked_skills": [
             {
               "code": "KYH",
@@ -3824,15 +3829,15 @@
           ]
         },
         "Aaron": {
-          "mastery_observed_unclassified": 25,
+          "mastery_observed_unclassified": 28,
           "session_marker_counts": {
-            "S": 10,
+            "S": 13,
             "F": 4,
             "U": 11,
             "SF": 0
           },
-          "practice_questions": 1588,
-          "practice_minutes": 281,
+          "practice_questions": 1706,
+          "practice_minutes": 346,
           "unmarked_skills": [
             {
               "code": "BSJ",
@@ -3892,15 +3897,15 @@
           ]
         },
         "Genesis": {
-          "mastery_observed_unclassified": 25,
+          "mastery_observed_unclassified": 32,
           "session_marker_counts": {
-            "S": 18,
-            "F": 3,
+            "S": 24,
+            "F": 4,
             "U": 1,
             "SF": 3
           },
-          "practice_questions": 1277,
-          "practice_minutes": 500,
+          "practice_questions": 1524,
+          "practice_minutes": 576,
           "unmarked_skills": [
             {
               "code": "7XG",
@@ -3910,16 +3915,21 @@
           ]
         },
         "Mario": {
-          "mastery_observed_unclassified": 25,
+          "mastery_observed_unclassified": 33,
           "session_marker_counts": {
-            "S": 14,
+            "S": 21,
             "F": 1,
-            "U": 9,
+            "U": 10,
             "SF": 1
           },
-          "practice_questions": 877,
-          "practice_minutes": 351,
+          "practice_questions": 1156,
+          "practice_minutes": 424,
           "unmarked_skills": [
+            {
+              "code": "QKG",
+              "name": "Inequalities with money",
+              "grade": "3rd (ZZ.7)"
+            },
             {
               "code": "TRN",
               "name": "Parallel and intersecting lines",
@@ -3968,16 +3978,21 @@
           ]
         },
         "Wilber": {
-          "mastery_observed_unclassified": 21,
+          "mastery_observed_unclassified": 26,
           "session_marker_counts": {
-            "S": 10,
+            "S": 14,
             "F": 6,
-            "U": 4,
+            "U": 5,
             "SF": 1
           },
-          "practice_questions": 1228,
-          "practice_minutes": 269,
+          "practice_questions": 1417,
+          "practice_minutes": 318,
           "unmarked_skills": [
+            {
+              "code": "CPK",
+              "name": "Match unit fractions to models",
+              "grade": "3rd (FF.11)"
+            },
             {
               "code": "U59",
               "name": "Classify triangles",
@@ -4001,16 +4016,26 @@
           ]
         },
         "Ailyn": {
-          "mastery_observed_unclassified": 13,
+          "mastery_observed_unclassified": 19,
           "session_marker_counts": {
-            "S": 10,
+            "S": 14,
             "F": 1,
-            "U": 1,
+            "U": 3,
             "SF": 1
           },
-          "practice_questions": 595,
-          "practice_minutes": 254,
+          "practice_questions": 831,
+          "practice_minutes": 321,
           "unmarked_skills": [
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "4th (QQ.1)"
+            },
+            {
+              "code": "GY5",
+              "name": "Estimate angle measurements",
+              "grade": "6th (DD.3)"
+            },
             {
               "code": "8VQ",
               "name": "Parallel, perpendicular, and intersecting lines",
@@ -4019,39 +4044,39 @@
           ]
         },
         "Samara": {
-          "mastery_observed_unclassified": 13,
+          "mastery_observed_unclassified": 20,
           "session_marker_counts": {
-            "S": 7,
+            "S": 14,
             "F": 4,
             "U": 0,
             "SF": 2
           },
-          "practice_questions": 704,
-          "practice_minutes": 274,
+          "practice_questions": 913,
+          "practice_minutes": 375,
           "unmarked_skills": []
         },
         "Ariel": {
-          "mastery_observed_unclassified": 12,
+          "mastery_observed_unclassified": 18,
           "session_marker_counts": {
-            "S": 8,
-            "F": 4,
+            "S": 12,
+            "F": 6,
             "U": 0,
             "SF": 0
           },
-          "practice_questions": 732,
-          "practice_minutes": 229,
+          "practice_questions": 1045,
+          "practice_minutes": 312,
           "unmarked_skills": []
         },
         "Dulce": {
-          "mastery_observed_unclassified": 12,
+          "mastery_observed_unclassified": 16,
           "session_marker_counts": {
-            "S": 7,
+            "S": 11,
             "F": 3,
             "U": 2,
             "SF": 0
           },
-          "practice_questions": 515,
-          "practice_minutes": 178,
+          "practice_questions": 612,
+          "practice_minutes": 255,
           "unmarked_skills": [
             {
               "code": "GHE",
@@ -4066,16 +4091,21 @@
           ]
         },
         "Adriana": {
-          "mastery_observed_unclassified": 11,
+          "mastery_observed_unclassified": 17,
           "session_marker_counts": {
-            "S": 5,
+            "S": 10,
             "F": 3,
-            "U": 2,
+            "U": 3,
             "SF": 1
           },
-          "practice_questions": 495,
-          "practice_minutes": 276,
+          "practice_questions": 660,
+          "practice_minutes": 347,
           "unmarked_skills": [
+            {
+              "code": "RG2",
+              "name": "Add two multi-digit numbers",
+              "grade": "4th (D.3)"
+            },
             {
               "code": "HV8",
               "name": "Count on frames - up to 3",
@@ -4089,39 +4119,39 @@
           ]
         },
         "Alia": {
-          "mastery_observed_unclassified": 11,
+          "mastery_observed_unclassified": 14,
           "session_marker_counts": {
-            "S": 10,
+            "S": 13,
             "F": 1,
             "U": 0,
             "SF": 0
           },
-          "practice_questions": 267,
-          "practice_minutes": 105,
+          "practice_questions": 366,
+          "practice_minutes": 128,
           "unmarked_skills": []
         },
         "Mia": {
-          "mastery_observed_unclassified": 7,
+          "mastery_observed_unclassified": 16,
           "session_marker_counts": {
-            "S": 3,
-            "F": 4,
+            "S": 7,
+            "F": 8,
             "U": 0,
-            "SF": 0
+            "SF": 1
           },
-          "practice_questions": 606,
-          "practice_minutes": 193,
+          "practice_questions": 950,
+          "practice_minutes": 280,
           "unmarked_skills": []
         },
         "Richard": {
-          "mastery_observed_unclassified": 6,
+          "mastery_observed_unclassified": 11,
           "session_marker_counts": {
-            "S": 3,
+            "S": 8,
             "F": 0,
             "U": 2,
             "SF": 1
           },
-          "practice_questions": 286,
-          "practice_minutes": 185,
+          "practice_questions": 467,
+          "practice_minutes": 237,
           "unmarked_skills": [
             {
               "code": "8ZQ",
@@ -4138,16 +4168,26 @@
       },
       "4B": {
         "Logan": {
-          "mastery_observed_unclassified": 17,
+          "mastery_observed_unclassified": 22,
           "session_marker_counts": {
-            "S": 9,
+            "S": 12,
             "F": 0,
-            "U": 8,
+            "U": 10,
             "SF": 0
           },
-          "practice_questions": 556,
-          "practice_minutes": 123,
+          "practice_questions": 737,
+          "practice_minutes": 157,
           "unmarked_skills": [
+            {
+              "code": "XAE",
+              "name": "Identify rectangles",
+              "grade": "5th (QQ.4)"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "4th"
+            },
             {
               "code": "59D",
               "name": "Measuring angles: review",
@@ -4191,16 +4231,22 @@
           ]
         },
         "Luis": {
-          "mastery_observed_unclassified": 14,
+          "mastery_observed_unclassified": 17,
           "session_marker_counts": {
-            "S": 14,
+            "S": 16,
             "F": 0,
-            "U": 0,
+            "U": 1,
             "SF": 0
           },
-          "practice_questions": 401,
-          "practice_minutes": 91,
-          "unmarked_skills": []
+          "practice_questions": 489,
+          "practice_minutes": 135,
+          "unmarked_skills": [
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines",
+              "grade": "4th"
+            }
+          ]
         },
         "Christopher": {
           "mastery_observed_unclassified": 11,
@@ -4238,8 +4284,8 @@
             "U": 6,
             "SF": 0
           },
-          "practice_questions": 597,
-          "practice_minutes": 119,
+          "practice_questions": 618,
+          "practice_minutes": 132,
           "unmarked_skills": [
             {
               "code": "FPM",
@@ -4274,16 +4320,26 @@
           ]
         },
         "Joshua": {
-          "mastery_observed_unclassified": 8,
+          "mastery_observed_unclassified": 11,
           "session_marker_counts": {
-            "S": 7,
+            "S": 8,
             "F": 0,
-            "U": 1,
+            "U": 3,
             "SF": 0
           },
-          "practice_questions": 342,
-          "practice_minutes": 43,
+          "practice_questions": 427,
+          "practice_minutes": 60,
           "unmarked_skills": [
+            {
+              "code": "JL7",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "4th"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "4th (NN.9)"
+            },
             {
               "code": "8VQ",
               "name": "Parallel, perpendicular, and intersecting lines",
@@ -4292,28 +4348,38 @@
           ]
         },
         "Nicole": {
-          "mastery_observed_unclassified": 8,
+          "mastery_observed_unclassified": 9,
           "session_marker_counts": {
-            "S": 8,
+            "S": 9,
             "F": 0,
             "U": 0,
             "SF": 0
           },
-          "practice_questions": 409,
-          "practice_minutes": 62,
+          "practice_questions": 445,
+          "practice_minutes": 71,
           "unmarked_skills": []
         },
         "Anyelin": {
-          "mastery_observed_unclassified": 7,
+          "mastery_observed_unclassified": 9,
           "session_marker_counts": {
             "S": 5,
             "F": 0,
-            "U": 2,
+            "U": 4,
             "SF": 0
           },
-          "practice_questions": 401,
-          "practice_minutes": 158,
+          "practice_questions": 495,
+          "practice_minutes": 205,
           "unmarked_skills": [
+            {
+              "code": "RG2",
+              "name": "Add two multi-digit numbers",
+              "grade": "4th (D.3)"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "4th"
+            },
             {
               "code": "MS6",
               "name": "Multiply by a multiple of ten",
@@ -4327,28 +4393,33 @@
           ]
         },
         "Arturo": {
-          "mastery_observed_unclassified": 6,
+          "mastery_observed_unclassified": 7,
           "session_marker_counts": {
-            "S": 6,
+            "S": 7,
             "F": 0,
             "U": 0,
             "SF": 0
           },
-          "practice_questions": 290,
-          "practice_minutes": 64,
+          "practice_questions": 334,
+          "practice_minutes": 75,
           "unmarked_skills": []
         },
         "Josiah": {
-          "mastery_observed_unclassified": 6,
+          "mastery_observed_unclassified": 8,
           "session_marker_counts": {
-            "S": 5,
+            "S": 6,
             "F": 0,
-            "U": 1,
+            "U": 2,
             "SF": 0
           },
-          "practice_questions": 305,
-          "practice_minutes": 173,
+          "practice_questions": 365,
+          "practice_minutes": 198,
           "unmarked_skills": [
+            {
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "4th (PP.1)"
+            },
             {
               "code": "8VQ",
               "name": "Parallel, perpendicular, and intersecting lines",
@@ -4357,28 +4428,43 @@
           ]
         },
         "Cruz": {
-          "mastery_observed_unclassified": 4,
+          "mastery_observed_unclassified": 5,
           "session_marker_counts": {
             "S": 4,
-            "F": 0,
+            "F": 1,
             "U": 0,
             "SF": 0
           },
-          "practice_questions": 310,
-          "practice_minutes": 57,
+          "practice_questions": 449,
+          "practice_minutes": 73,
           "unmarked_skills": []
         },
         "Melina": {
-          "mastery_observed_unclassified": 4,
+          "mastery_observed_unclassified": 7,
           "session_marker_counts": {
             "S": 2,
             "F": 0,
-            "U": 2,
+            "U": 5,
             "SF": 0
           },
-          "practice_questions": 139,
-          "practice_minutes": 72,
+          "practice_questions": 222,
+          "practice_minutes": 131,
           "unmarked_skills": [
+            {
+              "code": "CNC",
+              "name": "Add, subtract, multiply, and divide",
+              "grade": "4th (I.3)"
+            },
+            {
+              "code": "EHT",
+              "name": "Subtract numbers up to three digits",
+              "grade": "3rd (H.6)"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "4th (K.10)"
+            },
             {
               "code": "FW9",
               "name": "Multiplication facts to 12",
@@ -4392,16 +4478,21 @@
           ]
         },
         "Andres Castillo": {
-          "mastery_observed_unclassified": 3,
+          "mastery_observed_unclassified": 6,
           "session_marker_counts": {
-            "S": 1,
+            "S": 3,
             "F": 0,
-            "U": 2,
+            "U": 3,
             "SF": 0
           },
-          "practice_questions": 100,
-          "practice_minutes": 76,
+          "practice_questions": 194,
+          "practice_minutes": 94,
           "unmarked_skills": [
+            {
+              "code": "S7Y",
+              "name": "Compare area and perimeter of rectangles and squares",
+              "grade": "4th (LL.1)"
+            },
             {
               "code": "HLW",
               "name": "Perimeter of polygons",
@@ -4415,40 +4506,67 @@
           ]
         },
         "Allison": {
-          "mastery_observed_unclassified": 2,
+          "mastery_observed_unclassified": 4,
           "session_marker_counts": {
             "S": 2,
-            "F": 0,
+            "F": 2,
             "U": 0,
             "SF": 0
           },
-          "practice_questions": 166,
-          "practice_minutes": 64,
+          "practice_questions": 249,
+          "practice_minutes": 82,
           "unmarked_skills": []
         },
         "Scarlett": {
-          "mastery_observed_unclassified": 2,
+          "mastery_observed_unclassified": 5,
           "session_marker_counts": {
             "S": 2,
             "F": 0,
-            "U": 0,
+            "U": 3,
             "SF": 0
           },
-          "practice_questions": 68,
-          "practice_minutes": 80,
-          "unmarked_skills": []
+          "practice_questions": 168,
+          "practice_minutes": 140,
+          "unmarked_skills": [
+            {
+              "code": "R95",
+              "name": "Division facts to 12",
+              "grade": "4th (H.4)"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "4th (K.10)"
+            },
+            {
+              "code": "WBM",
+              "name": "Review: Multiply a 2-digit number by a 2-digit number",
+              "grade": "4th"
+            }
+          ]
         },
         "Yareli": {
-          "mastery_observed_unclassified": 2,
+          "mastery_observed_unclassified": 6,
           "session_marker_counts": {
-            "S": 2,
+            "S": 4,
             "F": 0,
-            "U": 0,
+            "U": 2,
             "SF": 0
           },
-          "practice_questions": 71,
-          "practice_minutes": 9,
-          "unmarked_skills": []
+          "practice_questions": 353,
+          "practice_minutes": 95,
+          "unmarked_skills": [
+            {
+              "code": "WCE",
+              "name": "Volume of irregular figures made of unit cubes",
+              "grade": "5th (UU.1)"
+            },
+            {
+              "code": "LMJ",
+              "name": "Volume of rectangular prisms made of unit cubes I",
+              "grade": "5th"
+            }
+          ]
         },
         "Deyberson": {
           "mastery_observed_unclassified": 0,
@@ -4458,8 +4576,8 @@
             "U": 0,
             "SF": 0
           },
-          "practice_questions": 0,
-          "practice_minutes": 0,
+          "practice_questions": 254,
+          "practice_minutes": 56,
           "unmarked_skills": []
         }
       }
