@@ -5211,5 +5211,490 @@
         "grade": "Fourth grade"
       }
     ]
+  },
+  "homework": {
+    "windowStart": "December 15, 11:13 a.m.",
+    "windowEnd": "December 16, 11:13 a.m.",
+    "readRange": "December 16, 11:13–11:14 a.m. Central",
+    "classes": {
+      "4B": {
+        "Allison": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Andres Castillo": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Anyelin": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Arturo": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Cesar": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Christopher": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Cruz": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Deyberson": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Joshua": {
+          "minutes": 0,
+          "under": 1,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "mastered": false
+            }
+          ],
+          "excluded": []
+        },
+        "Josiah": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": [
+            "Tuesday, December 15, 2026 | 3:29 - 3:57 PM"
+          ]
+        },
+        "Logan": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Luis": {
+          "minutes": 31,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "mastered": true
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "mastered": true
+            }
+          ],
+          "excluded": []
+        },
+        "Melina": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Nicole": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Scarlett": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Yareli": {
+          "minutes": 33,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "mastered": true
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "mastered": true
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "mastered": false
+            },
+            {
+              "code": "WCE",
+              "name": "Volume of irregular figures made of unit cubes",
+              "mastered": true
+            }
+          ],
+          "excluded": []
+        }
+      },
+      "4C": {
+        "Aaron": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Adriana": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Ailyn": {
+          "minutes": 1,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "mastered": false
+            }
+          ],
+          "excluded": []
+        },
+        "Alia": {
+          "minutes": 12,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "mastered": true
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "mastered": true
+            }
+          ],
+          "excluded": []
+        },
+        "Anthony": {
+          "minutes": 88,
+          "under": 2,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "SUJ",
+              "name": "Multiplication facts up to 10: sorting",
+              "mastered": true
+            },
+            {
+              "code": "48Z",
+              "name": "Interpret bar graphs",
+              "mastered": false
+            },
+            {
+              "code": "Y5D",
+              "name": "Interpret scaled picture graphs",
+              "mastered": true
+            },
+            {
+              "code": "RK2",
+              "name": "Compare and convert metric units of volume",
+              "mastered": false
+            },
+            {
+              "code": "H5J",
+              "name": "Create line plots",
+              "mastered": true
+            },
+            {
+              "code": "C66",
+              "name": "Identify rhombuses",
+              "mastered": true
+            },
+            {
+              "code": "T7L",
+              "name": "Purchases - do you have enough money - up to $10",
+              "mastered": true
+            }
+          ],
+          "excluded": []
+        },
+        "Ariel": {
+          "minutes": 21,
+          "under": 2,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "mastered": true
+            },
+            {
+              "code": "5ZQ",
+              "name": "Read clocks and write times",
+              "mastered": false
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "mastered": false
+            },
+            {
+              "code": "EJV",
+              "name": "A.M. or P.M.",
+              "mastered": false
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "mastered": false
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "mastered": false
+            }
+          ],
+          "excluded": []
+        },
+        "David": {
+          "minutes": 13,
+          "under": 1,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "mastered": false
+            },
+            {
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "mastered": true
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "mastered": true
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "mastered": true
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "mastered": true
+            }
+          ],
+          "excluded": []
+        },
+        "Deyverson": {
+          "minutes": 8,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "mastered": true
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "mastered": true
+            }
+          ],
+          "excluded": []
+        },
+        "Dulce": {
+          "minutes": 3,
+          "under": 1,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "mastered": false
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "mastered": false
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "mastered": true
+            }
+          ],
+          "excluded": []
+        },
+        "Genesis": {
+          "minutes": 12,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "mastered": true
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "mastered": true
+            }
+          ],
+          "excluded": []
+        },
+        "Javier": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Jorge": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Mario": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Richard": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Samara": {
+          "minutes": 28,
+          "under": 1,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "mastered": true
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "mastered": false
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "mastered": true
+            }
+          ],
+          "excluded": []
+        },
+        "Wilber": {
+          "minutes": 0,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [],
+          "excluded": []
+        },
+        "Mia": {
+          "minutes": 7,
+          "under": 0,
+          "diagnosticMinutes": 0,
+          "diagnosticUnder": 0,
+          "skills": [
+            {
+              "code": "YHL",
+              "name": "Match fractions to models",
+              "mastered": false
+            }
+          ],
+          "excluded": []
+        }
+      }
+    }
   }
 }
