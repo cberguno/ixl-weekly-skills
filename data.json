@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-16T16:12:18.900Z",
-  "start": "Friday Dec 11, 2026, 3:00 p.m. (approximate)",
-  "end": "December 16, 2026, sequential IXL snapshot through 10:12 a.m. Central",
+  "refreshed_at": "2026-12-16T20:14:00Z",
+  "start": "Friday Dec 11, 2026, 3:00 p.m. (approximate; IXL displayed time zone unverified)",
+  "end": "December 16, 2026, sequential IXL snapshot through 2:14 p.m. Central",
   "classes": {
     "4B": {
       "Allison": {
@@ -29,17 +29,17 @@
         "unread_skills": []
       },
       "Andres Castillo": {
-        "mastery_observed_unclassified": 4,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
           "assigned": 2,
           "recommended": 0,
           "both": 0,
-          "no_icon": 2,
+          "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 145,
-        "practice_minutes": 66,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 242,
+        "practice_minutes": 86,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -47,9 +47,14 @@
           "S": 2,
           "F": 0,
           "SF": 0,
-          "U": 2
+          "U": 3
         },
         "unmarked_skills": [
+          {
+            "code": "XLR",
+            "name": "Multiply a two-digit number by a multiple of ten",
+            "grade": "No icon"
+          },
           {
             "code": "S7Y",
             "name": "Compare area and perimeter of rectangles and squares",
@@ -123,27 +128,32 @@
         "unread_skills": []
       },
       "Cesar": {
-        "mastery_observed_unclassified": 7,
+        "mastery_observed_unclassified": 9,
         "mastery_labels": {
           "assigned": 2,
-          "recommended": 2,
+          "recommended": 3,
           "both": 0,
-          "no_icon": 3,
+          "no_icon": 4,
           "unread": 0
         },
-        "practice_questions": 305,
-        "practice_minutes": 62,
-        "practice_under_minute_sessions": 5,
+        "practice_questions": 357,
+        "practice_minutes": 65,
+        "practice_under_minute_sessions": 8,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
           "S": 2,
-          "F": 2,
+          "F": 3,
           "SF": 0,
-          "U": 3
+          "U": 4
         },
         "unmarked_skills": [
+          {
+            "code": "5C6",
+            "name": "Add one-digit numbers - sums to 20",
+            "grade": "No icon"
+          },
           {
             "code": "FPM",
             "name": "Which metric unit is appropriate?",
@@ -171,9 +181,9 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 216,
-        "practice_minutes": 24,
-        "practice_under_minute_sessions": 7,
+        "practice_questions": 235,
+        "practice_minutes": 31,
+        "practice_under_minute_sessions": 8,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -187,22 +197,22 @@
         "unread_skills": []
       },
       "Cruz": {
-        "mastery_observed_unclassified": 3,
+        "mastery_observed_unclassified": 4,
         "mastery_labels": {
-          "assigned": 2,
+          "assigned": 3,
           "recommended": 1,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 364,
-        "practice_minutes": 48,
-        "practice_under_minute_sessions": 0,
+        "practice_questions": 450,
+        "practice_minutes": 67,
+        "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 2,
+          "S": 3,
           "F": 1,
           "SF": 0,
           "U": 0
@@ -219,9 +229,9 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 254,
-        "practice_minutes": 56,
-        "practice_under_minute_sessions": 2,
+        "practice_questions": 325,
+        "practice_minutes": 74,
+        "practice_under_minute_sessions": 7,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -235,17 +245,17 @@
         "unread_skills": []
       },
       "Joshua": {
-        "mastery_observed_unclassified": 3,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
           "assigned": 2,
           "recommended": 0,
           "both": 0,
-          "no_icon": 1,
+          "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 119,
-        "practice_minutes": 36,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 172,
+        "practice_minutes": 47,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -253,34 +263,44 @@
           "S": 2,
           "F": 0,
           "SF": 0,
-          "U": 1
+          "U": 3
         },
         "unmarked_skills": [
           {
+            "code": "TRN",
+            "name": "Parallel and intersecting lines",
+            "grade": "No icon"
+          },
+          {
             "code": "JL7",
             "name": "Parallel, perpendicular, and intersecting lines",
+            "grade": "No icon"
+          },
+          {
+            "code": "LUJ",
+            "name": "Estimate angle measurements",
             "grade": "No icon"
           }
         ],
         "unread_skills": []
       },
       "Josiah": {
-        "mastery_observed_unclassified": 5,
+        "mastery_observed_unclassified": 7,
         "mastery_labels": {
-          "assigned": 4,
+          "assigned": 6,
           "recommended": 0,
           "both": 0,
           "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 147,
-        "practice_minutes": 70,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 268,
+        "practice_minutes": 91,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 4,
+          "S": 6,
           "F": 0,
           "SF": 0,
           "U": 1
@@ -295,22 +315,22 @@
         "unread_skills": []
       },
       "Logan": {
-        "mastery_observed_unclassified": 8,
+        "mastery_observed_unclassified": 11,
         "mastery_labels": {
-          "assigned": 6,
+          "assigned": 9,
           "recommended": 0,
           "both": 0,
           "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 309,
-        "practice_minutes": 73,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 419,
+        "practice_minutes": 99,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 6,
+          "S": 9,
           "F": 0,
           "SF": 0,
           "U": 2
@@ -338,9 +358,9 @@
           "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 237,
-        "practice_minutes": 104,
-        "practice_under_minute_sessions": 2,
+        "practice_questions": 246,
+        "practice_minutes": 109,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -360,22 +380,22 @@
         "unread_skills": []
       },
       "Melina": {
-        "mastery_observed_unclassified": 3,
+        "mastery_observed_unclassified": 4,
         "mastery_labels": {
-          "assigned": 1,
+          "assigned": 2,
           "recommended": 0,
           "both": 0,
           "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 101,
-        "practice_minutes": 84,
+        "practice_questions": 125,
+        "practice_minutes": 89,
         "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 1,
+          "S": 2,
           "F": 0,
           "SF": 0,
           "U": 2
@@ -395,22 +415,22 @@
         "unread_skills": []
       },
       "Nicole": {
-        "mastery_observed_unclassified": 2,
+        "mastery_observed_unclassified": 3,
         "mastery_labels": {
-          "assigned": 2,
+          "assigned": 3,
           "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 129,
-        "practice_minutes": 30,
+        "practice_questions": 163,
+        "practice_minutes": 34,
         "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 2,
+          "S": 3,
           "F": 0,
           "SF": 0,
           "U": 0
@@ -419,27 +439,32 @@
         "unread_skills": []
       },
       "Scarlett": {
-        "mastery_observed_unclassified": 3,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
-          "assigned": 1,
+          "assigned": 2,
           "recommended": 0,
           "both": 0,
-          "no_icon": 2,
+          "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 117,
-        "practice_minutes": 86,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 172,
+        "practice_minutes": 113,
+        "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 1,
+          "S": 2,
           "F": 0,
           "SF": 0,
-          "U": 2
+          "U": 3
         },
         "unmarked_skills": [
+          {
+            "code": "CNC",
+            "name": "Add, subtract, multiply, and divide",
+            "grade": "No icon"
+          },
           {
             "code": "R95",
             "name": "Division facts to 12",
@@ -462,8 +487,8 @@
           "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 284,
-        "practice_minutes": 88,
+        "practice_questions": 319,
+        "practice_minutes": 99,
         "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -544,9 +569,9 @@
           "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 284,
+        "practice_questions": 287,
         "practice_minutes": 104,
-        "practice_under_minute_sessions": 1,
+        "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -566,22 +591,22 @@
         "unread_skills": []
       },
       "Ailyn": {
-        "mastery_observed_unclassified": 8,
+        "mastery_observed_unclassified": 12,
         "mastery_labels": {
-          "assigned": 6,
+          "assigned": 10,
           "recommended": 0,
           "both": 0,
           "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 311,
-        "practice_minutes": 121,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 426,
+        "practice_minutes": 137,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 10,
         "diagnostic_minutes": 5,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 6,
+          "S": 10,
           "F": 0,
           "SF": 0,
           "U": 2
@@ -601,22 +626,22 @@
         "unread_skills": []
       },
       "Alia": {
-        "mastery_observed_unclassified": 6,
+        "mastery_observed_unclassified": 9,
         "mastery_labels": {
-          "assigned": 6,
+          "assigned": 9,
           "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 146,
-        "practice_minutes": 38,
-        "practice_under_minute_sessions": 2,
+        "practice_questions": 236,
+        "practice_minutes": 50,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 6,
+          "S": 9,
           "F": 0,
           "SF": 0,
           "U": 0
@@ -625,22 +650,22 @@
         "unread_skills": []
       },
       "Anthony": {
-        "mastery_observed_unclassified": 21,
+        "mastery_observed_unclassified": 23,
         "mastery_labels": {
-          "assigned": 8,
+          "assigned": 10,
           "recommended": 4,
           "both": 0,
           "no_icon": 9,
           "unread": 0
         },
-        "practice_questions": 789,
-        "practice_minutes": 285,
-        "practice_under_minute_sessions": 9,
+        "practice_questions": 872,
+        "practice_minutes": 297,
+        "practice_under_minute_sessions": 10,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 8,
+          "S": 10,
           "F": 4,
           "SF": 0,
           "U": 9
@@ -703,8 +728,8 @@
           "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 482,
-        "practice_minutes": 128,
+        "practice_questions": 529,
+        "practice_minutes": 151,
         "practice_under_minute_sessions": 10,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -725,22 +750,22 @@
         "unread_skills": []
       },
       "David": {
-        "mastery_observed_unclassified": 17,
+        "mastery_observed_unclassified": 18,
         "mastery_labels": {
-          "assigned": 11,
+          "assigned": 12,
           "recommended": 1,
           "both": 0,
           "no_icon": 5,
           "unread": 0
         },
-        "practice_questions": 396,
-        "practice_minutes": 81,
+        "practice_questions": 469,
+        "practice_minutes": 100,
         "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 11,
+          "S": 12,
           "F": 1,
           "SF": 0,
           "U": 5
@@ -775,27 +800,32 @@
         "unread_skills": []
       },
       "Deyverson": {
-        "mastery_observed_unclassified": 15,
+        "mastery_observed_unclassified": 18,
         "mastery_labels": {
-          "assigned": 12,
+          "assigned": 14,
           "recommended": 0,
           "both": 0,
-          "no_icon": 3,
+          "no_icon": 4,
           "unread": 0
         },
-        "practice_questions": 373,
-        "practice_minutes": 69,
-        "practice_under_minute_sessions": 0,
+        "practice_questions": 469,
+        "practice_minutes": 81,
+        "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 12,
+          "S": 14,
           "F": 0,
           "SF": 0,
-          "U": 3
+          "U": 4
         },
         "unmarked_skills": [
+          {
+            "code": "AWM",
+            "name": "Name angles",
+            "grade": "No icon"
+          },
           {
             "code": "JHE",
             "name": "Make halves, thirds, fourths, sixths, and eighths",
@@ -823,8 +853,8 @@
           "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 320,
-        "practice_minutes": 135,
+        "practice_questions": 331,
+        "practice_minutes": 136,
         "practice_under_minute_sessions": 3,
         "diagnostic_questions": 37,
         "diagnostic_minutes": 15,
@@ -850,22 +880,22 @@
         "unread_skills": []
       },
       "Genesis": {
-        "mastery_observed_unclassified": 12,
+        "mastery_observed_unclassified": 13,
         "mastery_labels": {
-          "assigned": 10,
+          "assigned": 11,
           "recommended": 2,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 588,
-        "practice_minutes": 191,
-        "practice_under_minute_sessions": 5,
+        "practice_questions": 656,
+        "practice_minutes": 198,
+        "practice_under_minute_sessions": 8,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 10,
+          "S": 11,
           "F": 2,
           "SF": 0,
           "U": 0
@@ -874,22 +904,22 @@
         "unread_skills": []
       },
       "Javier": {
-        "mastery_observed_unclassified": 13,
+        "mastery_observed_unclassified": 16,
         "mastery_labels": {
-          "assigned": 11,
+          "assigned": 14,
           "recommended": 0,
           "both": 0,
           "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 324,
-        "practice_minutes": 111,
-        "practice_under_minute_sessions": 2,
+        "practice_questions": 431,
+        "practice_minutes": 145,
+        "practice_under_minute_sessions": 4,
         "diagnostic_questions": 10,
         "diagnostic_minutes": 6,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 11,
+          "S": 14,
           "F": 0,
           "SF": 0,
           "U": 2
@@ -909,23 +939,23 @@
         "unread_skills": []
       },
       "Jorge": {
-        "mastery_observed_unclassified": 11,
+        "mastery_observed_unclassified": 12,
         "mastery_labels": {
           "assigned": 8,
-          "recommended": 0,
+          "recommended": 1,
           "both": 0,
           "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 424,
-        "practice_minutes": 81,
+        "practice_questions": 476,
+        "practice_minutes": 90,
         "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
           "S": 8,
-          "F": 0,
+          "F": 1,
           "SF": 0,
           "U": 3
         },
@@ -949,22 +979,22 @@
         "unread_skills": []
       },
       "Mario": {
-        "mastery_observed_unclassified": 12,
+        "mastery_observed_unclassified": 13,
         "mastery_labels": {
-          "assigned": 9,
+          "assigned": 10,
           "recommended": 0,
           "both": 0,
           "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 443,
-        "practice_minutes": 124,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 492,
+        "practice_minutes": 143,
+        "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 9,
+          "S": 10,
           "F": 0,
           "SF": 0,
           "U": 3
@@ -989,22 +1019,22 @@
         "unread_skills": []
       },
       "Richard": {
-        "mastery_observed_unclassified": 6,
+        "mastery_observed_unclassified": 7,
         "mastery_labels": {
-          "assigned": 6,
+          "assigned": 7,
           "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 226,
-        "practice_minutes": 87,
+        "practice_questions": 250,
+        "practice_minutes": 89,
         "practice_under_minute_sessions": 5,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 6,
+          "S": 7,
           "F": 0,
           "SF": 0,
           "U": 0
@@ -1013,22 +1043,22 @@
         "unread_skills": []
       },
       "Samara": {
-        "mastery_observed_unclassified": 9,
+        "mastery_observed_unclassified": 10,
         "mastery_labels": {
-          "assigned": 9,
+          "assigned": 10,
           "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 258,
-        "practice_minutes": 128,
-        "practice_under_minute_sessions": 2,
+        "practice_questions": 332,
+        "practice_minutes": 142,
+        "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 9,
+          "S": 10,
           "F": 0,
           "SF": 0,
           "U": 0
@@ -1037,22 +1067,22 @@
         "unread_skills": []
       },
       "Wilber": {
-        "mastery_observed_unclassified": 5,
+        "mastery_observed_unclassified": 6,
         "mastery_labels": {
-          "assigned": 4,
+          "assigned": 5,
           "recommended": 0,
           "both": 0,
           "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 250,
-        "practice_minutes": 74,
+        "practice_questions": 267,
+        "practice_minutes": 80,
         "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 4,
+          "S": 5,
           "F": 0,
           "SF": 0,
           "U": 1
@@ -1067,22 +1097,22 @@
         "unread_skills": []
       },
       "Mia": {
-        "mastery_observed_unclassified": 11,
+        "mastery_observed_unclassified": 12,
         "mastery_labels": {
-          "assigned": 5,
+          "assigned": 6,
           "recommended": 4,
           "both": 2,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 496,
-        "practice_minutes": 129,
+        "practice_questions": 527,
+        "practice_minutes": 134,
         "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 5,
+          "S": 6,
           "F": 4,
           "SF": 2,
           "U": 0
