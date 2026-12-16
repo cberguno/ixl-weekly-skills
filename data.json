@@ -3457,7 +3457,7 @@
   },
   "monthly_skills": {
     "start": "December 1, 2026",
-    "through": "December 16, 2026: partial refresh 2:04–2:06 p.m. Central; remaining students 9:16–9:21 a.m.",
+    "through": "December 16, 2026: sequential reads 2:04–2:08 p.m. Central",
     "classes": {
       "4C": {
         "Deyverson": {
@@ -3539,9 +3539,9 @@
           ]
         },
         "Javier": {
-          "mastery_observed_unclassified": 48,
+          "mastery_observed_unclassified": 51,
           "session_marker_counts": {
-            "S": 30,
+            "S": 33,
             "F": 4,
             "U": 14,
             "SF": 0
@@ -3773,16 +3773,31 @@
           ]
         },
         "Jorge": {
-          "mastery_observed_unclassified": 35,
+          "mastery_observed_unclassified": 39,
           "session_marker_counts": {
             "S": 16,
-            "F": 1,
-            "U": 16,
+            "F": 2,
+            "U": 19,
             "SF": 2
           },
           "practice_questions": 1170,
           "practice_minutes": 227,
           "unmarked_skills": [
+            {
+              "code": "KUU",
+              "name": "Identify rhombuses",
+              "grade": "4th (PP.6)"
+            },
+            {
+              "code": "XAE",
+              "name": "Identify rectangles",
+              "grade": "5th (QQ.4)"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "4th (PP.3)"
+            },
             {
               "code": "KYH",
               "name": "Match analog clocks and times: to five minutes",
@@ -3934,9 +3949,9 @@
           ]
         },
         "Genesis": {
-          "mastery_observed_unclassified": 32,
+          "mastery_observed_unclassified": 33,
           "session_marker_counts": {
-            "S": 24,
+            "S": 25,
             "F": 4,
             "U": 1,
             "SF": 3
@@ -3952,9 +3967,9 @@
           ]
         },
         "Mario": {
-          "mastery_observed_unclassified": 33,
+          "mastery_observed_unclassified": 36,
           "session_marker_counts": {
-            "S": 21,
+            "S": 24,
             "F": 1,
             "U": 10,
             "SF": 1
@@ -4015,9 +4030,9 @@
           ]
         },
         "Wilber": {
-          "mastery_observed_unclassified": 26,
+          "mastery_observed_unclassified": 27,
           "session_marker_counts": {
-            "S": 14,
+            "S": 15,
             "F": 6,
             "U": 5,
             "SF": 1
@@ -4081,9 +4096,9 @@
           ]
         },
         "Samara": {
-          "mastery_observed_unclassified": 20,
+          "mastery_observed_unclassified": 23,
           "session_marker_counts": {
-            "S": 14,
+            "S": 17,
             "F": 4,
             "U": 0,
             "SF": 2
@@ -4174,21 +4189,21 @@
           "unmarked_skills": []
         },
         "Mia": {
-          "mastery_observed_unclassified": 16,
+          "mastery_observed_unclassified": 18,
           "session_marker_counts": {
-            "S": 7,
+            "S": 8,
             "F": 8,
             "U": 0,
-            "SF": 1
+            "SF": 2
           },
           "practice_questions": 950,
           "practice_minutes": 280,
           "unmarked_skills": []
         },
         "Richard": {
-          "mastery_observed_unclassified": 11,
+          "mastery_observed_unclassified": 12,
           "session_marker_counts": {
-            "S": 8,
+            "S": 9,
             "F": 0,
             "U": 2,
             "SF": 1
