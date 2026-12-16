@@ -3457,20 +3457,30 @@
   },
   "monthly_skills": {
     "start": "December 1, 2026",
-    "through": "December 16, 2026, sequential reads 9:16–9:21 a.m. Central",
+    "through": "December 16, 2026: partial refresh 2:04–2:06 p.m. Central; remaining students 9:16–9:21 a.m.",
     "classes": {
       "4C": {
         "Deyverson": {
-          "mastery_observed_unclassified": 55,
+          "mastery_observed_unclassified": 59,
           "session_marker_counts": {
-            "S": 40,
+            "S": 42,
             "F": 2,
-            "U": 11,
+            "U": 13,
             "SF": 2
           },
           "practice_questions": 1398,
           "practice_minutes": 465,
           "unmarked_skills": [
+            {
+              "code": "AWM",
+              "name": "Name angles",
+              "grade": "4th"
+            },
+            {
+              "code": "JHE",
+              "name": "Make halves, thirds, fourths, sixths, and eighths",
+              "grade": "3rd (FF.4)"
+            },
             {
               "code": "GSJ",
               "name": "Measure angles with a protractor",
@@ -3612,9 +3622,9 @@
           ]
         },
         "David": {
-          "mastery_observed_unclassified": 47,
+          "mastery_observed_unclassified": 48,
           "session_marker_counts": {
-            "S": 31,
+            "S": 32,
             "F": 4,
             "U": 11,
             "SF": 1
@@ -3680,9 +3690,9 @@
           ]
         },
         "Anthony": {
-          "mastery_observed_unclassified": 42,
+          "mastery_observed_unclassified": 47,
           "session_marker_counts": {
-            "S": 19,
+            "S": 24,
             "F": 8,
             "U": 14,
             "SF": 1
@@ -3856,9 +3866,9 @@
           ]
         },
         "Aaron": {
-          "mastery_observed_unclassified": 28,
+          "mastery_observed_unclassified": 31,
           "session_marker_counts": {
-            "S": 13,
+            "S": 16,
             "F": 4,
             "U": 11,
             "SF": 0
@@ -4043,9 +4053,9 @@
           ]
         },
         "Ailyn": {
-          "mastery_observed_unclassified": 19,
+          "mastery_observed_unclassified": 24,
           "session_marker_counts": {
-            "S": 14,
+            "S": 19,
             "F": 1,
             "U": 3,
             "SF": 1
@@ -4083,21 +4093,27 @@
           "unmarked_skills": []
         },
         "Ariel": {
-          "mastery_observed_unclassified": 18,
+          "mastery_observed_unclassified": 20,
           "session_marker_counts": {
-            "S": 12,
+            "S": 13,
             "F": 6,
-            "U": 0,
+            "U": 1,
             "SF": 0
           },
           "practice_questions": 1045,
           "practice_minutes": 312,
-          "unmarked_skills": []
+          "unmarked_skills": [
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "4th"
+            }
+          ]
         },
         "Dulce": {
-          "mastery_observed_unclassified": 16,
+          "mastery_observed_unclassified": 17,
           "session_marker_counts": {
-            "S": 11,
+            "S": 12,
             "F": 3,
             "U": 2,
             "SF": 0
@@ -4118,9 +4134,9 @@
           ]
         },
         "Adriana": {
-          "mastery_observed_unclassified": 17,
+          "mastery_observed_unclassified": 19,
           "session_marker_counts": {
-            "S": 10,
+            "S": 12,
             "F": 3,
             "U": 3,
             "SF": 1
@@ -4146,9 +4162,9 @@
           ]
         },
         "Alia": {
-          "mastery_observed_unclassified": 14,
+          "mastery_observed_unclassified": 17,
           "session_marker_counts": {
-            "S": 13,
+            "S": 16,
             "F": 1,
             "U": 0,
             "SF": 0
@@ -4195,9 +4211,9 @@
       },
       "4B": {
         "Logan": {
-          "mastery_observed_unclassified": 22,
+          "mastery_observed_unclassified": 25,
           "session_marker_counts": {
-            "S": 12,
+            "S": 15,
             "F": 0,
             "U": 10,
             "SF": 0
@@ -4375,9 +4391,9 @@
           ]
         },
         "Nicole": {
-          "mastery_observed_unclassified": 9,
+          "mastery_observed_unclassified": 10,
           "session_marker_counts": {
-            "S": 9,
+            "S": 10,
             "F": 0,
             "U": 0,
             "SF": 0
@@ -4432,9 +4448,9 @@
           "unmarked_skills": []
         },
         "Josiah": {
-          "mastery_observed_unclassified": 8,
+          "mastery_observed_unclassified": 9,
           "session_marker_counts": {
-            "S": 6,
+            "S": 7,
             "F": 0,
             "U": 2,
             "SF": 0
@@ -4455,9 +4471,9 @@
           ]
         },
         "Cruz": {
-          "mastery_observed_unclassified": 5,
+          "mastery_observed_unclassified": 6,
           "session_marker_counts": {
-            "S": 4,
+            "S": 5,
             "F": 1,
             "U": 0,
             "SF": 0
@@ -4505,16 +4521,21 @@
           ]
         },
         "Andres Castillo": {
-          "mastery_observed_unclassified": 6,
+          "mastery_observed_unclassified": 7,
           "session_marker_counts": {
             "S": 3,
             "F": 0,
-            "U": 3,
+            "U": 4,
             "SF": 0
           },
           "practice_questions": 194,
           "practice_minutes": 94,
           "unmarked_skills": [
+            {
+              "code": "XLR",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "4th"
+            },
             {
               "code": "S7Y",
               "name": "Compare area and perimeter of rectangles and squares",
