@@ -1,31 +1,32 @@
 {
-  "refreshed_at": "2026-12-15T20:42:00Z",
-  "start": "Friday Dec 11, 2026, 4:00 p.m. (approximate)",
-  "end": "December 15, 2026, sequential snapshot approximately 2:40\u20132:42 p.m.",
+  "refreshed_at": "2026-12-16T13:13:26Z",
+  "start": "Friday Dec 11, 2026, 3:00 p.m. (approximate)",
+  "end": "December 16, 2026, sequential IXL snapshot through 7:13 a.m. Central",
   "classes": {
     "4B": {
-      "Yareli": {
-        "mastery_observed_unclassified": 0,
+      "Allison": {
+        "mastery_observed_unclassified": 4,
         "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
+          "assigned": 2,
+          "recommended": 2,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 28,
-        "practice_minutes": 21,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 189,
+        "practice_minutes": 29,
+        "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 0,
-          "F": 0,
+          "S": 2,
+          "F": 2,
           "SF": 0,
           "U": 0
         },
-        "unmarked_skills": []
+        "unmarked_skills": [],
+        "unread_skills": []
       },
       "Andres Castillo": {
         "mastery_observed_unclassified": 4,
@@ -52,14 +53,74 @@
           {
             "code": "S7Y",
             "name": "Compare area and perimeter of rectangles and squares",
-            "grade": "4th (LL.1)"
+            "grade": "No icon"
           },
           {
             "code": "HLW",
             "name": "Perimeter of polygons",
-            "grade": "4th (JJ.1)"
+            "grade": "No icon"
           }
-        ]
+        ],
+        "unread_skills": []
+      },
+      "Anyelin": {
+        "mastery_observed_unclassified": 7,
+        "mastery_labels": {
+          "assigned": 5,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 2,
+          "unread": 0
+        },
+        "practice_questions": 371,
+        "practice_minutes": 105,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 5,
+          "F": 0,
+          "SF": 0,
+          "U": 2
+        },
+        "unmarked_skills": [
+          {
+            "code": "RG2",
+            "name": "Add two multi-digit numbers",
+            "grade": "No icon"
+          },
+          {
+            "code": "9ZN",
+            "name": "Multiply a two-digit number by a multiple of ten II",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
+      },
+      "Arturo": {
+        "mastery_observed_unclassified": 7,
+        "mastery_labels": {
+          "assigned": 7,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 0,
+          "unread": 0
+        },
+        "practice_questions": 269,
+        "practice_minutes": 43,
+        "practice_under_minute_sessions": 1,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 7,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": []
       },
       "Cesar": {
         "mastery_observed_unclassified": 7,
@@ -86,48 +147,20 @@
           {
             "code": "FPM",
             "name": "Which metric unit is appropriate?",
-            "grade": "4th (HH.1)"
+            "grade": "No icon"
           },
           {
             "code": "UHZ",
             "name": "Multiplication facts to 10",
-            "grade": "4th (G.1)"
+            "grade": "No icon"
           },
           {
             "code": "YFU",
             "name": "Division facts to 10",
-            "grade": "4th (H.1)"
+            "grade": "No icon"
           }
-        ]
-      },
-      "Scarlett": {
-        "mastery_observed_unclassified": 2,
-        "mastery_labels": {
-          "assigned": 1,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 1,
-          "unread": 0
-        },
-        "practice_questions": 77,
-        "practice_minutes": 72,
-        "practice_under_minute_sessions": 0,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 1,
-          "F": 0,
-          "SF": 0,
-          "U": 1
-        },
-        "unmarked_skills": [
-          {
-            "code": "WBM",
-            "name": "Review: Multiply a 2-digit number by a 2-digit number",
-            "grade": "4th"
-          }
-        ]
+        ],
+        "unread_skills": []
       },
       "Christopher": {
         "mastery_observed_unclassified": 4,
@@ -150,7 +183,8 @@
           "SF": 0,
           "U": 0
         },
-        "unmarked_skills": []
+        "unmarked_skills": [],
+        "unread_skills": []
       },
       "Cruz": {
         "mastery_observed_unclassified": 3,
@@ -173,36 +207,92 @@
           "SF": 0,
           "U": 0
         },
-        "unmarked_skills": []
+        "unmarked_skills": [],
+        "unread_skills": []
       },
-      "Anyelin": {
-        "mastery_observed_unclassified": 6,
+      "Deyberson": {
+        "mastery_observed_unclassified": 0,
         "mastery_labels": {
-          "assigned": 5,
+          "assigned": 0,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 0,
+          "unread": 0
+        },
+        "practice_questions": 254,
+        "practice_minutes": 56,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 0,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": []
+      },
+      "Joshua": {
+        "mastery_observed_unclassified": 3,
+        "mastery_labels": {
+          "assigned": 2,
           "recommended": 0,
           "both": 0,
           "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 331,
-        "practice_minutes": 87,
+        "practice_questions": 119,
+        "practice_minutes": 36,
         "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 5,
+          "S": 2,
           "F": 0,
           "SF": 0,
           "U": 1
         },
         "unmarked_skills": [
           {
-            "code": "9ZN",
-            "name": "Multiply a two-digit number by a multiple of ten II",
-            "grade": "4th"
+            "code": "JL7",
+            "name": "Parallel, perpendicular, and intersecting lines",
+            "grade": "No icon"
           }
-        ]
+        ],
+        "unread_skills": []
+      },
+      "Josiah": {
+        "mastery_observed_unclassified": 5,
+        "mastery_labels": {
+          "assigned": 4,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 1,
+          "unread": 0
+        },
+        "practice_questions": 147,
+        "practice_minutes": 70,
+        "practice_under_minute_sessions": 1,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 4,
+          "F": 0,
+          "SF": 0,
+          "U": 1
+        },
+        "unmarked_skills": [
+          {
+            "code": "58M",
+            "name": "Parallel sides in quadrilaterals",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
       },
       "Logan": {
         "mastery_observed_unclassified": 8,
@@ -229,60 +319,80 @@
           {
             "code": "XAE",
             "name": "Identify rectangles",
-            "grade": "5th (QQ.4)"
+            "grade": "No icon"
           },
           {
             "code": "59D",
             "name": "Measuring angles: review",
-            "grade": "4th"
+            "grade": "No icon"
           }
-        ]
+        ],
+        "unread_skills": []
       },
-      "Arturo": {
+      "Luis": {
         "mastery_observed_unclassified": 7,
         "mastery_labels": {
-          "assigned": 7,
+          "assigned": 6,
           "recommended": 0,
           "both": 0,
-          "no_icon": 0,
+          "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 269,
-        "practice_minutes": 43,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 237,
+        "practice_minutes": 104,
+        "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 7,
+          "S": 6,
           "F": 0,
           "SF": 0,
-          "U": 0
+          "U": 1
         },
-        "unmarked_skills": []
+        "unmarked_skills": [
+          {
+            "code": "TRN",
+            "name": "Parallel and intersecting lines",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
       },
-      "Josiah": {
+      "Melina": {
         "mastery_observed_unclassified": 3,
         "mastery_labels": {
-          "assigned": 3,
+          "assigned": 1,
           "recommended": 0,
           "both": 0,
-          "no_icon": 0,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 87,
-        "practice_minutes": 45,
+        "practice_questions": 101,
+        "practice_minutes": 84,
         "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 3,
+          "S": 1,
           "F": 0,
           "SF": 0,
-          "U": 0
+          "U": 2
         },
-        "unmarked_skills": []
+        "unmarked_skills": [
+          {
+            "code": "CNC",
+            "name": "Add, subtract, multiply, and divide",
+            "grade": "No icon"
+          },
+          {
+            "code": "EHT",
+            "name": "Subtract numbers up to three digits",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
       },
       "Nicole": {
         "mastery_observed_unclassified": 2,
@@ -305,20 +415,21 @@
           "SF": 0,
           "U": 0
         },
-        "unmarked_skills": []
+        "unmarked_skills": [],
+        "unread_skills": []
       },
-      "Joshua": {
-        "mastery_observed_unclassified": 2,
+      "Scarlett": {
+        "mastery_observed_unclassified": 3,
         "mastery_labels": {
           "assigned": 1,
           "recommended": 0,
           "both": 0,
-          "no_icon": 1,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 101,
-        "practice_minutes": 32,
-        "practice_under_minute_sessions": 0,
+        "practice_questions": 117,
+        "practice_minutes": 86,
+        "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -326,57 +437,34 @@
           "S": 1,
           "F": 0,
           "SF": 0,
-          "U": 1
+          "U": 2
         },
         "unmarked_skills": [
           {
-            "code": "JL7",
-            "name": "Parallel, perpendicular, and intersecting lines",
-            "grade": "4th"
-          }
-        ]
-      },
-      "Melina": {
-        "mastery_observed_unclassified": 2,
-        "mastery_labels": {
-          "assigned": 1,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 1,
-          "unread": 0
-        },
-        "practice_questions": 68,
-        "practice_minutes": 63,
-        "practice_under_minute_sessions": 0,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 1,
-          "F": 0,
-          "SF": 0,
-          "U": 1
-        },
-        "unmarked_skills": [
+            "code": "R95",
+            "name": "Division facts to 12",
+            "grade": "No icon"
+          },
           {
-            "code": "EHT",
-            "name": "Subtract numbers up to three digits",
-            "grade": "3rd (H.6)"
+            "code": "WBM",
+            "name": "Review: Multiply a 2-digit number by a 2-digit number",
+            "grade": "No icon"
           }
-        ]
+        ],
+        "unread_skills": []
       },
-      "Allison": {
-        "mastery_observed_unclassified": 2,
+      "Yareli": {
+        "mastery_observed_unclassified": 4,
         "mastery_labels": {
           "assigned": 2,
           "recommended": 0,
           "both": 0,
-          "no_icon": 0,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 137,
-        "practice_minutes": 19,
-        "practice_under_minute_sessions": 3,
+        "practice_questions": 284,
+        "practice_minutes": 88,
+        "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -384,61 +472,21 @@
           "S": 2,
           "F": 0,
           "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": []
-      },
-      "Luis": {
-        "mastery_observed_unclassified": 5,
-        "mastery_labels": {
-          "assigned": 4,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 1,
-          "unread": 0
-        },
-        "practice_questions": 184,
-        "practice_minutes": 73,
-        "practice_under_minute_sessions": 2,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 4,
-          "F": 0,
-          "SF": 0,
-          "U": 1
+          "U": 2
         },
         "unmarked_skills": [
           {
-            "code": "TRN",
-            "name": "Parallel and intersecting lines",
-            "grade": "4th"
+            "code": "WCE",
+            "name": "Volume of irregular figures made of unit cubes",
+            "grade": "No icon"
+          },
+          {
+            "code": "LMJ",
+            "name": "Volume of rectangular prisms made of unit cubes I",
+            "grade": "No icon"
           }
-        ]
-      },
-      "Deyberson": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 128,
-        "practice_minutes": 30,
-        "practice_under_minute_sessions": 1,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 0,
-          "F": 0,
-          "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": []
+        ],
+        "unread_skills": []
       }
     },
     "4C": {
@@ -467,36 +515,37 @@
           {
             "code": "BSJ",
             "name": "Acute, right, obtuse, straight, and reflex angles",
-            "grade": "4th (NN.2)"
+            "grade": "No icon"
           },
           {
             "code": "R5K",
             "name": "Acute, right, obtuse, and straight angles",
-            "grade": "4th (NN.1)"
+            "grade": "No icon"
           },
           {
             "code": "94E",
             "name": "Order numbers up to one million",
-            "grade": "4th (B.4)"
+            "grade": "No icon"
           },
           {
             "code": "6Y2",
             "name": "Compare numbers up to one million",
-            "grade": "4th (B.1)"
+            "grade": "No icon"
           }
-        ]
+        ],
+        "unread_skills": []
       },
       "Adriana": {
-        "mastery_observed_unclassified": 1,
+        "mastery_observed_unclassified": 2,
         "mastery_labels": {
           "assigned": 1,
           "recommended": 0,
           "both": 0,
-          "no_icon": 0,
+          "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 35,
-        "practice_minutes": 11,
+        "practice_questions": 61,
+        "practice_minutes": 30,
         "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -505,227 +554,18 @@
           "S": 1,
           "F": 0,
           "SF": 0,
-          "U": 0
+          "U": 1
         },
-        "unmarked_skills": []
+        "unmarked_skills": [
+          {
+            "code": "RG2",
+            "name": "Add two multi-digit numbers",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
       },
       "Ailyn": {
-        "mastery_observed_unclassified": 1,
-        "mastery_labels": {
-          "assigned": 1,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 39,
-        "practice_minutes": 17,
-        "practice_under_minute_sessions": 1,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 1,
-          "F": 0,
-          "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": []
-      },
-      "Alia": {
-        "mastery_observed_unclassified": 3,
-        "mastery_labels": {
-          "assigned": 3,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 47,
-        "practice_minutes": 15,
-        "practice_under_minute_sessions": 1,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 3,
-          "F": 0,
-          "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": []
-      },
-      "Anthony": {
-        "mastery_observed_unclassified": 10,
-        "mastery_labels": {
-          "assigned": 2,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 8,
-          "unread": 0
-        },
-        "practice_questions": 456,
-        "practice_minutes": 114,
-        "practice_under_minute_sessions": 5,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 2,
-          "F": 0,
-          "SF": 0,
-          "U": 8
-        },
-        "unmarked_skills": [
-          {
-            "code": "J93",
-            "name": "Area of figures on grids",
-            "grade": "3rd"
-          },
-          {
-            "code": "2RR",
-            "name": "Classify quadrilaterals",
-            "grade": "5th"
-          },
-          {
-            "code": "AJB",
-            "name": "Identify parallelograms",
-            "grade": "5th (QQ.2)"
-          },
-          {
-            "code": "HB9",
-            "name": "Line symmetry",
-            "grade": "4th"
-          },
-          {
-            "code": "7XG",
-            "name": "Draw and measure angles with a protractor",
-            "grade": "4th"
-          },
-          {
-            "code": "JHE",
-            "name": "Make halves, thirds, fourths, sixths, and eighths",
-            "grade": "3rd (FF.4)"
-          },
-          {
-            "code": "XA9",
-            "name": "Draw lines of symmetry in polygons",
-            "grade": "4th"
-          },
-          {
-            "code": "UM2",
-            "name": "Identify parallelograms, rhombuses, and rectangles",
-            "grade": "5th"
-          }
-        ]
-      },
-      "Ariel": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 59,
-        "practice_minutes": 13,
-        "practice_under_minute_sessions": 1,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 0,
-          "F": 0,
-          "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": []
-      },
-      "David": {
-        "mastery_observed_unclassified": 8,
-        "mastery_labels": {
-          "assigned": 2,
-          "recommended": 1,
-          "both": 0,
-          "no_icon": 5,
-          "unread": 0
-        },
-        "practice_questions": 169,
-        "practice_minutes": 38,
-        "practice_under_minute_sessions": 1,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 2,
-          "F": 1,
-          "SF": 0,
-          "U": 5
-        },
-        "unmarked_skills": [
-          {
-            "code": "XHG",
-            "name": "Decompose fractions into unit fractions",
-            "grade": "4th (W.2)"
-          },
-          {
-            "code": "AAP",
-            "name": "Find the mean",
-            "grade": "5th (OO.2)"
-          },
-          {
-            "code": "HB9",
-            "name": "Line symmetry",
-            "grade": "4th"
-          },
-          {
-            "code": "TUH",
-            "name": "Elapsed time",
-            "grade": "4th (FF.4)"
-          },
-          {
-            "code": "ZEU",
-            "name": "Add decimal numbers",
-            "grade": "4th (DD.3)"
-          }
-        ]
-      },
-      "Deyverson": {
-        "mastery_observed_unclassified": 8,
-        "mastery_labels": {
-          "assigned": 6,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 2,
-          "unread": 0
-        },
-        "practice_questions": 180,
-        "practice_minutes": 34,
-        "practice_under_minute_sessions": 0,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 6,
-          "F": 0,
-          "SF": 0,
-          "U": 2
-        },
-        "unmarked_skills": [
-          {
-            "code": "GSJ",
-            "name": "Measure angles with a protractor",
-            "grade": "5th"
-          },
-          {
-            "code": "7ZP",
-            "name": "Benchmark percents with strip models: multiples of 10, 20, 25, 33, and 50",
-            "grade": "5th"
-          }
-        ]
-      },
-      "Dulce": {
         "mastery_observed_unclassified": 4,
         "mastery_labels": {
           "assigned": 2,
@@ -734,11 +574,11 @@
           "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 177,
-        "practice_minutes": 36,
+        "practice_questions": 141,
+        "practice_minutes": 28,
         "practice_under_minute_sessions": 1,
-        "diagnostic_questions": 4,
-        "diagnostic_minutes": 1,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
           "S": 2,
@@ -748,39 +588,279 @@
         },
         "unmarked_skills": [
           {
-            "code": "GHE",
-            "name": "Wide and narrow",
-            "grade": "1st (EE.4)"
+            "code": "9FD",
+            "name": "Identify lines of symmetry",
+            "grade": "No icon"
           },
           {
-            "code": "HB9",
-            "name": "Line symmetry",
-            "grade": "4th"
+            "code": "GY5",
+            "name": "Estimate angle measurements",
+            "grade": "No icon"
           }
-        ]
+        ],
+        "unread_skills": []
       },
-      "Genesis": {
+      "Alia": {
         "mastery_observed_unclassified": 5,
         "mastery_labels": {
-          "assigned": 4,
-          "recommended": 1,
+          "assigned": 5,
+          "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 338,
-        "practice_minutes": 113,
+        "practice_questions": 106,
+        "practice_minutes": 27,
+        "practice_under_minute_sessions": 1,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 5,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": []
+      },
+      "Anthony": {
+        "mastery_observed_unclassified": 15,
+        "mastery_labels": {
+          "assigned": 2,
+          "recommended": 4,
+          "both": 0,
+          "no_icon": 9,
+          "unread": 0
+        },
+        "practice_questions": 595,
+        "practice_minutes": 202,
+        "practice_under_minute_sessions": 9,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 2,
+          "F": 4,
+          "SF": 0,
+          "U": 9
+        },
+        "unmarked_skills": [
+          {
+            "code": "T7L",
+            "name": "Purchases - do you have enough money - up to $10",
+            "grade": "No icon"
+          },
+          {
+            "code": "J93",
+            "name": "Area of figures on grids",
+            "grade": "No icon"
+          },
+          {
+            "code": "2RR",
+            "name": "Classify quadrilaterals",
+            "grade": "No icon"
+          },
+          {
+            "code": "AJB",
+            "name": "Identify parallelograms",
+            "grade": "No icon"
+          },
+          {
+            "code": "HB9",
+            "name": "Line symmetry",
+            "grade": "No icon"
+          },
+          {
+            "code": "7XG",
+            "name": "Draw and measure angles with a protractor",
+            "grade": "No icon"
+          },
+          {
+            "code": "JHE",
+            "name": "Make halves, thirds, fourths, sixths, and eighths",
+            "grade": "No icon"
+          },
+          {
+            "code": "XA9",
+            "name": "Draw lines of symmetry in polygons",
+            "grade": "No icon"
+          },
+          {
+            "code": "UM2",
+            "name": "Identify parallelograms, rhombuses, and rectangles",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
+      },
+      "Ariel": {
+        "mastery_observed_unclassified": 2,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 1,
+          "both": 1,
+          "no_icon": 0,
+          "unread": 0
+        },
+        "practice_questions": 230,
+        "practice_minutes": 49,
         "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 4,
+          "S": 0,
+          "F": 1,
+          "SF": 1,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": []
+      },
+      "David": {
+        "mastery_observed_unclassified": 12,
+        "mastery_labels": {
+          "assigned": 6,
+          "recommended": 1,
+          "both": 0,
+          "no_icon": 5,
+          "unread": 0
+        },
+        "practice_questions": 271,
+        "practice_minutes": 51,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 6,
+          "F": 1,
+          "SF": 0,
+          "U": 5
+        },
+        "unmarked_skills": [
+          {
+            "code": "XHG",
+            "name": "Decompose fractions into unit fractions",
+            "grade": "No icon"
+          },
+          {
+            "code": "AAP",
+            "name": "Find the mean",
+            "grade": "No icon"
+          },
+          {
+            "code": "HB9",
+            "name": "Line symmetry",
+            "grade": "No icon"
+          },
+          {
+            "code": "TUH",
+            "name": "Elapsed time",
+            "grade": "No icon"
+          },
+          {
+            "code": "ZEU",
+            "name": "Add decimal numbers",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
+      },
+      "Deyverson": {
+        "mastery_observed_unclassified": 10,
+        "mastery_labels": {
+          "assigned": 8,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 2,
+          "unread": 0
+        },
+        "practice_questions": 228,
+        "practice_minutes": 42,
+        "practice_under_minute_sessions": 0,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 8,
+          "F": 0,
+          "SF": 0,
+          "U": 2
+        },
+        "unmarked_skills": [
+          {
+            "code": "GSJ",
+            "name": "Measure angles with a protractor",
+            "grade": "No icon"
+          },
+          {
+            "code": "7ZP",
+            "name": "Benchmark percents with strip models: multiples of 10, 20, 25, 33, and 50",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
+      },
+      "Dulce": {
+        "mastery_observed_unclassified": 5,
+        "mastery_labels": {
+          "assigned": 3,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 2,
+          "unread": 0
+        },
+        "practice_questions": 190,
+        "practice_minutes": 39,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 4,
+        "diagnostic_minutes": 1,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 3,
+          "F": 0,
+          "SF": 0,
+          "U": 2
+        },
+        "unmarked_skills": [
+          {
+            "code": "GHE",
+            "name": "Wide and narrow",
+            "grade": "No icon"
+          },
+          {
+            "code": "HB9",
+            "name": "Line symmetry",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
+      },
+      "Genesis": {
+        "mastery_observed_unclassified": 7,
+        "mastery_labels": {
+          "assigned": 6,
+          "recommended": 1,
+          "both": 0,
+          "no_icon": 0,
+          "unread": 0
+        },
+        "practice_questions": 404,
+        "practice_minutes": 125,
+        "practice_under_minute_sessions": 4,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 6,
           "F": 1,
           "SF": 0,
           "U": 0
         },
-        "unmarked_skills": []
+        "unmarked_skills": [],
+        "unread_skills": []
       },
       "Javier": {
         "mastery_observed_unclassified": 7,
@@ -807,14 +887,15 @@
           {
             "code": "DW9",
             "name": "Identify equations",
-            "grade": "3rd (EE.1)"
+            "grade": "No icon"
           },
           {
             "code": "R5K",
             "name": "Acute, right, obtuse, and straight angles",
-            "grade": "4th (NN.1)"
+            "grade": "No icon"
           }
-        ]
+        ],
+        "unread_skills": []
       },
       "Jorge": {
         "mastery_observed_unclassified": 2,
@@ -837,77 +918,109 @@
           "SF": 0,
           "U": 0
         },
-        "unmarked_skills": []
+        "unmarked_skills": [],
+        "unread_skills": []
       },
       "Mario": {
-        "mastery_observed_unclassified": 2,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
-          "assigned": 0,
+          "assigned": 2,
           "recommended": 0,
           "both": 0,
-          "no_icon": 2,
+          "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 96,
-        "practice_minutes": 25,
-        "practice_under_minute_sessions": 0,
+        "practice_questions": 192,
+        "practice_minutes": 40,
+        "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 0,
+          "S": 2,
           "F": 0,
           "SF": 0,
-          "U": 2
+          "U": 3
         },
         "unmarked_skills": [
           {
+            "code": "QKG",
+            "name": "Inequalities with money",
+            "grade": "No icon"
+          },
+          {
             "code": "TRN",
             "name": "Parallel and intersecting lines",
-            "grade": "4th"
+            "grade": "No icon"
           },
           {
             "code": "GY5",
             "name": "Estimate angle measurements",
-            "grade": "6th (DD.3)"
+            "grade": "No icon"
           }
-        ]
-      },
-      "Mia": {
-        "mastery_observed_unclassified": 1,
-        "mastery_labels": {
-          "assigned": 1,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 48,
-        "practice_minutes": 15,
-        "practice_under_minute_sessions": 2,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 1,
-          "F": 0,
-          "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": []
+        ],
+        "unread_skills": []
       },
       "Richard": {
-        "mastery_observed_unclassified": 1,
+        "mastery_observed_unclassified": 2,
         "mastery_labels": {
-          "assigned": 1,
+          "assigned": 2,
           "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 35,
-        "practice_minutes": 13,
+        "practice_questions": 92,
+        "practice_minutes": 25,
+        "practice_under_minute_sessions": 3,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 2,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": []
+      },
+      "Samara": {
+        "mastery_observed_unclassified": 4,
+        "mastery_labels": {
+          "assigned": 4,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 0,
+          "unread": 0
+        },
+        "practice_questions": 113,
+        "practice_minutes": 40,
         "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 4,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": []
+      },
+      "Wilber": {
+        "mastery_observed_unclassified": 2,
+        "mastery_labels": {
+          "assigned": 1,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 1,
+          "unread": 0
+        },
+        "practice_questions": 146,
+        "practice_minutes": 38,
+        "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -915,55 +1028,40 @@
           "S": 1,
           "F": 0,
           "SF": 0,
-          "U": 0
+          "U": 1
         },
-        "unmarked_skills": []
+        "unmarked_skills": [
+          {
+            "code": "CPK",
+            "name": "Match unit fractions to models",
+            "grade": "No icon"
+          }
+        ],
+        "unread_skills": []
       },
-      "Samara": {
-        "mastery_observed_unclassified": 0,
+      "Mia": {
+        "mastery_observed_unclassified": 3,
         "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
+          "assigned": 1,
+          "recommended": 2,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 22,
-        "practice_minutes": 6,
-        "practice_under_minute_sessions": 0,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 0,
-          "F": 0,
-          "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": []
-      },
-      "Wilber": {
-        "mastery_observed_unclassified": 0,
-        "mastery_labels": {
-          "assigned": 0,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 61,
-        "practice_minutes": 25,
+        "practice_questions": 153,
+        "practice_minutes": 33,
         "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 0,
-          "F": 0,
+          "S": 1,
+          "F": 2,
           "SF": 0,
           "U": 0
         },
-        "unmarked_skills": []
+        "unmarked_skills": [],
+        "unread_skills": []
       }
     }
   },
