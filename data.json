@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-17T10:05:38-06:00",
+  "refreshed_at": "2026-12-17T10:07:10-06:00",
   "start": "December 11, 2026 at 3:00 p.m.",
   "end": "December 18, 2026 at 3:00 p.m.",
   "classes": {
@@ -13,11 +13,11 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 200,
-        "practice_minutes": 58,
+        "practice_questions": 189,
+        "practice_minutes": 29,
         "practice_under_minute_sessions": 2,
-        "diagnostic_questions": 25,
-        "diagnostic_minutes": 11,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
           "S": 2,
@@ -29,17 +29,17 @@
         "unread_skills": []
       },
       "Andres Castillo": {
-        "mastery_observed_unclassified": 19,
+        "mastery_observed_unclassified": 18,
         "mastery_labels": {
           "assigned": 15,
           "recommended": 0,
           "both": 0,
-          "no_icon": 4,
+          "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 939,
-        "practice_minutes": 210,
-        "practice_under_minute_sessions": 26,
+        "practice_questions": 911,
+        "practice_minutes": 200,
+        "practice_under_minute_sessions": 25,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -47,7 +47,7 @@
           "S": 15,
           "F": 0,
           "SF": 0,
-          "U": 4
+          "U": 3
         },
         "unmarked_skills": [
           {
@@ -64,27 +64,22 @@
             "grade": "IXL",
             "name": "Perimeter of polygons",
             "code": "HLW"
-          },
-          {
-            "grade": "IXL",
-            "name": "Multiply 1-digit numbers by 2-digit numbers",
-            "code": "GDW"
           }
         ],
         "unread_skills": []
       },
       "Anyelin": {
-        "mastery_observed_unclassified": 8,
+        "mastery_observed_unclassified": 7,
         "mastery_labels": {
           "assigned": 5,
           "recommended": 0,
           "both": 0,
-          "no_icon": 3,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 459,
-        "practice_minutes": 178,
-        "practice_under_minute_sessions": 4,
+        "practice_questions": 371,
+        "practice_minutes": 105,
+        "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -92,7 +87,7 @@
           "S": 5,
           "F": 0,
           "SF": 0,
-          "U": 3
+          "U": 2
         },
         "unmarked_skills": [
           {
@@ -104,11 +99,6 @@
             "grade": "IXL",
             "name": "Multiply a two-digit number by a multiple of ten II",
             "code": "9ZN"
-          },
-          {
-            "grade": "IXL",
-            "name": "Multiply 1-digit numbers by 2-digit numbers",
-            "code": "GDW"
           }
         ],
         "unread_skills": []
@@ -122,9 +112,9 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 486,
+        "practice_questions": 485,
         "practice_minutes": 73,
-        "practice_under_minute_sessions": 4,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -138,25 +128,25 @@
         "unread_skills": []
       },
       "Cesar": {
-        "mastery_observed_unclassified": 14,
+        "mastery_observed_unclassified": 11,
         "mastery_labels": {
           "assigned": 3,
           "recommended": 4,
           "both": 0,
-          "no_icon": 7,
+          "no_icon": 4,
           "unread": 0
         },
-        "practice_questions": 682,
-        "practice_minutes": 124,
-        "practice_under_minute_sessions": 15,
-        "diagnostic_questions": 27,
-        "diagnostic_minutes": 20,
+        "practice_questions": 438,
+        "practice_minutes": 81,
+        "practice_under_minute_sessions": 13,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
           "S": 3,
           "F": 4,
           "SF": 0,
-          "U": 7
+          "U": 4
         },
         "unmarked_skills": [
           {
@@ -178,82 +168,51 @@
             "grade": "IXL",
             "name": "Division facts to 10",
             "code": "YFU"
-          },
-          {
-            "grade": "IXL",
-            "name": "Multiply a 1-digit number by a multiple of 10",
-            "code": "JEJ"
-          },
-          {
-            "grade": "IXL",
-            "name": "Place value models for decimal numbers",
-            "code": "52Y"
-          },
-          {
-            "grade": "IXL",
-            "name": "Count coins and bills - up to $20 bill",
-            "code": "M67"
           }
         ],
         "unread_skills": []
       },
       "Christopher": {
-        "mastery_observed_unclassified": 9,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
-          "assigned": 6,
+          "assigned": 5,
           "recommended": 0,
           "both": 0,
-          "no_icon": 3,
+          "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 514,
-        "practice_minutes": 110,
-        "practice_under_minute_sessions": 11,
+        "practice_questions": 267,
+        "practice_minutes": 45,
+        "practice_under_minute_sessions": 7,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 6,
+          "S": 5,
           "F": 0,
           "SF": 0,
-          "U": 3
+          "U": 0
         },
-        "unmarked_skills": [
-          {
-            "grade": "IXL",
-            "name": "Multiply by a multiple of ten",
-            "code": "CSD"
-          },
-          {
-            "grade": "IXL",
-            "name": "Multiply 1-digit numbers by 2-digit numbers",
-            "code": "GDW"
-          },
-          {
-            "grade": "IXL",
-            "name": "Multiply by a multiple of ten",
-            "code": "MS6"
-          }
-        ],
+        "unmarked_skills": [],
         "unread_skills": []
       },
       "Cruz": {
-        "mastery_observed_unclassified": 6,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
-          "assigned": 5,
+          "assigned": 4,
           "recommended": 1,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 584,
-        "practice_minutes": 83,
-        "practice_under_minute_sessions": 3,
-        "diagnostic_questions": 14,
-        "diagnostic_minutes": 14,
+        "practice_questions": 541,
+        "practice_minutes": 75,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 5,
+          "S": 4,
           "F": 1,
           "SF": 0,
           "U": 0
@@ -286,25 +245,25 @@
         "unread_skills": []
       },
       "Joshua": {
-        "mastery_observed_unclassified": 9,
+        "mastery_observed_unclassified": 7,
         "mastery_labels": {
-          "assigned": 6,
+          "assigned": 5,
           "recommended": 0,
           "both": 0,
-          "no_icon": 3,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 352,
-        "practice_minutes": 121,
-        "practice_under_minute_sessions": 4,
-        "diagnostic_questions": 6,
-        "diagnostic_minutes": 3,
+        "practice_questions": 238,
+        "practice_minutes": 110,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 6,
+          "S": 5,
           "F": 0,
           "SF": 0,
-          "U": 3
+          "U": 2
         },
         "unmarked_skills": [
           {
@@ -316,70 +275,60 @@
             "grade": "IXL",
             "name": "Parallel, perpendicular, and intersecting lines",
             "code": "JL7"
-          },
-          {
-            "grade": "IXL",
-            "name": "Parallel, perpendicular, and intersecting lines",
-            "code": "8VQ"
           }
         ],
         "unread_skills": []
       },
       "Josiah": {
-        "mastery_observed_unclassified": 10,
+        "mastery_observed_unclassified": 7,
         "mastery_labels": {
-          "assigned": 8,
+          "assigned": 6,
           "recommended": 0,
           "both": 0,
-          "no_icon": 2,
+          "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 520,
-        "practice_minutes": 213,
+        "practice_questions": 308,
+        "practice_minutes": 103,
         "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 8,
+          "S": 6,
           "F": 0,
           "SF": 0,
-          "U": 2
+          "U": 1
         },
         "unmarked_skills": [
           {
             "grade": "IXL",
             "name": "Parallel sides in quadrilaterals",
             "code": "58M"
-          },
-          {
-            "grade": "IXL",
-            "name": "Parallel, perpendicular, and intersecting lines",
-            "code": "8VQ"
           }
         ],
         "unread_skills": []
       },
       "Logan": {
-        "mastery_observed_unclassified": 23,
+        "mastery_observed_unclassified": 13,
         "mastery_labels": {
-          "assigned": 17,
+          "assigned": 11,
           "recommended": 0,
           "both": 0,
-          "no_icon": 6,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 816,
-        "practice_minutes": 174,
-        "practice_under_minute_sessions": 7,
+        "practice_questions": 482,
+        "practice_minutes": 111,
+        "practice_under_minute_sessions": 5,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 17,
+          "S": 11,
           "F": 0,
           "SF": 0,
-          "U": 6
+          "U": 2
         },
         "unmarked_skills": [
           {
@@ -391,47 +340,27 @@
             "grade": "IXL",
             "name": "Measuring angles: review",
             "code": "59D"
-          },
-          {
-            "grade": "IXL",
-            "name": "Divisibility rules",
-            "code": "UTK"
-          },
-          {
-            "grade": "IXL",
-            "name": "Parts of a circle",
-            "code": "UYR"
-          },
-          {
-            "grade": "IXL",
-            "name": "Lines, line segments, and rays",
-            "code": "2GD"
-          },
-          {
-            "grade": "IXL",
-            "name": "Parallel, perpendicular, and intersecting lines",
-            "code": "YLJ"
           }
         ],
         "unread_skills": []
       },
       "Luis": {
-        "mastery_observed_unclassified": 22,
+        "mastery_observed_unclassified": 12,
         "mastery_labels": {
-          "assigned": 18,
+          "assigned": 8,
           "recommended": 0,
           "both": 0,
           "no_icon": 4,
           "unread": 0
         },
-        "practice_questions": 593,
-        "practice_minutes": 165,
-        "practice_under_minute_sessions": 6,
+        "practice_questions": 341,
+        "practice_minutes": 134,
+        "practice_under_minute_sessions": 5,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 18,
+          "S": 8,
           "F": 0,
           "SF": 0,
           "U": 4
@@ -461,25 +390,25 @@
         "unread_skills": []
       },
       "Melina": {
-        "mastery_observed_unclassified": 8,
+        "mastery_observed_unclassified": 4,
         "mastery_labels": {
-          "assigned": 4,
+          "assigned": 2,
           "recommended": 0,
           "both": 0,
-          "no_icon": 4,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 265,
-        "practice_minutes": 146,
-        "practice_under_minute_sessions": 4,
+        "practice_questions": 144,
+        "practice_minutes": 99,
+        "practice_under_minute_sessions": 1,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 4,
+          "S": 2,
           "F": 0,
           "SF": 0,
-          "U": 4
+          "U": 2
         },
         "unmarked_skills": [
           {
@@ -491,37 +420,27 @@
             "grade": "IXL",
             "name": "Subtract numbers up to three digits",
             "code": "EHT"
-          },
-          {
-            "grade": "IXL",
-            "name": "Multiplication facts to 12",
-            "code": "FW9"
-          },
-          {
-            "grade": "IXL",
-            "name": "Multiplication facts to 10",
-            "code": "UHZ"
           }
         ],
         "unread_skills": []
       },
       "Nicole": {
-        "mastery_observed_unclassified": 10,
+        "mastery_observed_unclassified": 5,
         "mastery_labels": {
-          "assigned": 9,
+          "assigned": 4,
           "recommended": 0,
           "both": 0,
           "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 471,
-        "practice_minutes": 62,
-        "practice_under_minute_sessions": 3,
+        "practice_questions": 253,
+        "practice_minutes": 42,
+        "practice_under_minute_sessions": 0,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 9,
+          "S": 4,
           "F": 0,
           "SF": 0,
           "U": 1
@@ -536,22 +455,22 @@
         "unread_skills": []
       },
       "Scarlett": {
-        "mastery_observed_unclassified": 8,
+        "mastery_observed_unclassified": 6,
         "mastery_labels": {
-          "assigned": 4,
+          "assigned": 2,
           "recommended": 0,
           "both": 0,
           "no_icon": 4,
           "unread": 0
         },
-        "practice_questions": 254,
-        "practice_minutes": 183,
+        "practice_questions": 203,
+        "practice_minutes": 129,
         "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 4,
+          "S": 2,
           "F": 0,
           "SF": 0,
           "U": 4
@@ -581,22 +500,22 @@
         "unread_skills": []
       },
       "Yareli": {
-        "mastery_observed_unclassified": 11,
+        "mastery_observed_unclassified": 9,
         "mastery_labels": {
-          "assigned": 8,
+          "assigned": 6,
           "recommended": 0,
           "both": 0,
           "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 603,
-        "practice_minutes": 141,
-        "practice_under_minute_sessions": 4,
+        "practice_questions": 534,
+        "practice_minutes": 134,
+        "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 8,
+          "S": 6,
           "F": 0,
           "SF": 0,
           "U": 3
@@ -623,23 +542,23 @@
     },
     "4C": {
       "Aaron": {
-        "mastery_observed_unclassified": 29,
+        "mastery_observed_unclassified": 22,
         "mastery_labels": {
-          "assigned": 21,
-          "recommended": 3,
+          "assigned": 15,
+          "recommended": 2,
           "both": 0,
           "no_icon": 5,
           "unread": 0
         },
-        "practice_questions": 1625,
-        "practice_minutes": 348,
-        "practice_under_minute_sessions": 9,
+        "practice_questions": 889,
+        "practice_minutes": 192,
+        "practice_under_minute_sessions": 7,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 21,
-          "F": 3,
+          "S": 15,
+          "F": 2,
           "SF": 0,
           "U": 5
         },
@@ -673,24 +592,24 @@
         "unread_skills": []
       },
       "Adriana": {
-        "mastery_observed_unclassified": 16,
+        "mastery_observed_unclassified": 9,
         "mastery_labels": {
-          "assigned": 12,
-          "recommended": 2,
-          "both": 1,
+          "assigned": 8,
+          "recommended": 0,
+          "both": 0,
           "no_icon": 1,
           "unread": 0
         },
-        "practice_questions": 653,
-        "practice_minutes": 352,
-        "practice_under_minute_sessions": 18,
-        "diagnostic_questions": 81,
-        "diagnostic_minutes": 45,
+        "practice_questions": 309,
+        "practice_minutes": 120,
+        "practice_under_minute_sessions": 3,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 12,
-          "F": 2,
-          "SF": 1,
+          "S": 8,
+          "F": 0,
+          "SF": 0,
           "U": 1
         },
         "unmarked_skills": [
@@ -703,24 +622,24 @@
         "unread_skills": []
       },
       "Ailyn": {
-        "mastery_observed_unclassified": 22,
+        "mastery_observed_unclassified": 14,
         "mastery_labels": {
-          "assigned": 18,
-          "recommended": 1,
-          "both": 1,
+          "assigned": 12,
+          "recommended": 0,
+          "both": 0,
           "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 861,
-        "practice_minutes": 327,
-        "practice_under_minute_sessions": 10,
-        "diagnostic_questions": 61,
-        "diagnostic_minutes": 65,
+        "practice_questions": 500,
+        "practice_minutes": 153,
+        "practice_under_minute_sessions": 6,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 18,
-          "F": 1,
-          "SF": 1,
+          "S": 12,
+          "F": 0,
+          "SF": 0,
           "U": 2
         },
         "unmarked_skills": [
@@ -738,23 +657,23 @@
         "unread_skills": []
       },
       "Alia": {
-        "mastery_observed_unclassified": 25,
+        "mastery_observed_unclassified": 17,
         "mastery_labels": {
-          "assigned": 24,
-          "recommended": 1,
+          "assigned": 17,
+          "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 712,
-        "practice_minutes": 181,
-        "practice_under_minute_sessions": 8,
-        "diagnostic_questions": 59,
-        "diagnostic_minutes": 31,
+        "practice_questions": 492,
+        "practice_minutes": 91,
+        "practice_under_minute_sessions": 5,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 24,
-          "F": 1,
+          "S": 17,
+          "F": 0,
           "SF": 0,
           "U": 0
         },
@@ -762,25 +681,25 @@
         "unread_skills": []
       },
       "Anthony": {
-        "mastery_observed_unclassified": 42,
+        "mastery_observed_unclassified": 26,
         "mastery_labels": {
-          "assigned": 27,
+          "assigned": 13,
           "recommended": 4,
-          "both": 1,
-          "no_icon": 10,
+          "both": 0,
+          "no_icon": 9,
           "unread": 0
         },
-        "practice_questions": 1638,
-        "practice_minutes": 765,
-        "practice_under_minute_sessions": 16,
-        "diagnostic_questions": 91,
-        "diagnostic_minutes": 53,
+        "practice_questions": 1008,
+        "practice_minutes": 333,
+        "practice_under_minute_sessions": 13,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 27,
+          "S": 13,
           "F": 4,
-          "SF": 1,
-          "U": 10
+          "SF": 0,
+          "U": 9
         },
         "unmarked_skills": [
           {
@@ -827,33 +746,28 @@
             "grade": "IXL",
             "name": "Identify parallelograms, rhombuses, and rectangles",
             "code": "UM2"
-          },
-          {
-            "grade": "IXL",
-            "name": "Perimeter of polygons",
-            "code": "HLW"
           }
         ],
         "unread_skills": []
       },
       "Ariel": {
-        "mastery_observed_unclassified": 19,
+        "mastery_observed_unclassified": 10,
         "mastery_labels": {
-          "assigned": 10,
-          "recommended": 5,
+          "assigned": 5,
+          "recommended": 1,
           "both": 1,
           "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 1171,
-        "practice_minutes": 374,
-        "practice_under_minute_sessions": 26,
-        "diagnostic_questions": 71,
-        "diagnostic_minutes": 53,
+        "practice_questions": 668,
+        "practice_minutes": 191,
+        "practice_under_minute_sessions": 13,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 10,
-          "F": 5,
+          "S": 5,
+          "F": 1,
           "SF": 1,
           "U": 3
         },
@@ -877,24 +791,24 @@
         "unread_skills": []
       },
       "David": {
-        "mastery_observed_unclassified": 44,
+        "mastery_observed_unclassified": 24,
         "mastery_labels": {
-          "assigned": 34,
-          "recommended": 3,
-          "both": 2,
+          "assigned": 16,
+          "recommended": 2,
+          "both": 1,
           "no_icon": 5,
           "unread": 0
         },
-        "practice_questions": 1198,
-        "practice_minutes": 257,
-        "practice_under_minute_sessions": 9,
-        "diagnostic_questions": 118,
-        "diagnostic_minutes": 5,
+        "practice_questions": 665,
+        "practice_minutes": 145,
+        "practice_under_minute_sessions": 4,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 34,
-          "F": 3,
-          "SF": 2,
+          "S": 16,
+          "F": 2,
+          "SF": 1,
           "U": 5
         },
         "unmarked_skills": [
@@ -927,25 +841,25 @@
         "unread_skills": []
       },
       "Deyverson": {
-        "mastery_observed_unclassified": 59,
+        "mastery_observed_unclassified": 26,
         "mastery_labels": {
-          "assigned": 46,
-          "recommended": 1,
-          "both": 2,
-          "no_icon": 10,
+          "assigned": 22,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 4,
           "unread": 0
         },
-        "practice_questions": 1465,
-        "practice_minutes": 415,
-        "practice_under_minute_sessions": 9,
-        "diagnostic_questions": 65,
-        "diagnostic_minutes": 41,
+        "practice_questions": 647,
+        "practice_minutes": 109,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 46,
-          "F": 1,
-          "SF": 2,
-          "U": 10
+          "S": 22,
+          "F": 0,
+          "SF": 0,
+          "U": 4
         },
         "unmarked_skills": [
           {
@@ -967,58 +881,28 @@
             "grade": "IXL",
             "name": "Benchmark percents with strip models: multiples of 10, 20, 25, 33, and 50",
             "code": "7ZP"
-          },
-          {
-            "grade": "IXL",
-            "name": "Identify trapezoids",
-            "code": "DK2"
-          },
-          {
-            "grade": "IXL",
-            "name": "Graph and compare fractions on number lines",
-            "code": "RGV"
-          },
-          {
-            "grade": "IXL",
-            "name": "Parallel sides in quadrilaterals",
-            "code": "AJV"
-          },
-          {
-            "grade": "IXL",
-            "name": "Coordinate planes as maps",
-            "code": "ZBD"
-          },
-          {
-            "grade": "IXL",
-            "name": "Equivalent fractions",
-            "code": "MKA"
-          },
-          {
-            "grade": "IXL",
-            "name": "Objects on a coordinate plane",
-            "code": "NTR"
           }
         ],
         "unread_skills": []
       },
       "Dulce": {
-        "mastery_observed_unclassified": 20,
+        "mastery_observed_unclassified": 14,
         "mastery_labels": {
-          "assigned": 14,
-          "recommended": 3,
+          "assigned": 11,
+          "recommended": 0,
           "both": 0,
           "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 716,
-        "practice_minutes": 303,
-        "practice_under_minute_sessions": 8,
-        "diagnostic_questions": 94,
-        "diagnostic_minutes": 47,
+        "practice_questions": 483,
+        "practice_minutes": 180,
+        "practice_under_minute_sessions": 4,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 14,
-          "F": 3,
+          "S": 11,
+          "F": 0,
           "SF": 0,
           "U": 3
         },
@@ -1042,49 +926,49 @@
         "unread_skills": []
       },
       "Genesis": {
-        "mastery_observed_unclassified": 34,
+        "mastery_observed_unclassified": 18,
         "mastery_labels": {
-          "assigned": 30,
+          "assigned": 16,
           "recommended": 2,
-          "both": 2,
+          "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 1618,
-        "practice_minutes": 560,
-        "practice_under_minute_sessions": 21,
-        "diagnostic_questions": 93,
-        "diagnostic_minutes": 47,
-        "diagnostic_under_minute_sessions": 1,
+        "practice_questions": 905,
+        "practice_minutes": 249,
+        "practice_under_minute_sessions": 13,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 30,
+          "S": 16,
           "F": 2,
-          "SF": 2,
+          "SF": 0,
           "U": 0
         },
         "unmarked_skills": [],
         "unread_skills": []
       },
       "Javier": {
-        "mastery_observed_unclassified": 46,
+        "mastery_observed_unclassified": 18,
         "mastery_labels": {
-          "assigned": 35,
-          "recommended": 4,
+          "assigned": 16,
+          "recommended": 0,
           "both": 0,
-          "no_icon": 7,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 1550,
-        "practice_minutes": 461,
-        "practice_under_minute_sessions": 19,
+        "practice_questions": 551,
+        "practice_minutes": 167,
+        "practice_under_minute_sessions": 5,
         "diagnostic_questions": 20,
         "diagnostic_minutes": 20,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 35,
-          "F": 4,
+          "S": 16,
+          "F": 0,
           "SF": 0,
-          "U": 7
+          "U": 2
         },
         "unmarked_skills": [
           {
@@ -1096,55 +980,30 @@
             "grade": "IXL",
             "name": "Acute, right, obtuse, and straight angles",
             "code": "R5K"
-          },
-          {
-            "grade": "IXL",
-            "name": "Classify quadrilaterals I",
-            "code": "W6T"
-          },
-          {
-            "grade": "IXL",
-            "name": "Parallel, perpendicular, and intersecting lines",
-            "code": "8VQ"
-          },
-          {
-            "grade": "IXL",
-            "name": "Draw and measure angles with a protractor",
-            "code": "7XG"
-          },
-          {
-            "grade": "IXL",
-            "name": "Measure and classify angles",
-            "code": "HTH"
-          },
-          {
-            "grade": "IXL",
-            "name": "Perimeter of polygons",
-            "code": "HLW"
           }
         ],
         "unread_skills": []
       },
       "Jorge": {
-        "mastery_observed_unclassified": 34,
+        "mastery_observed_unclassified": 20,
         "mastery_labels": {
-          "assigned": 24,
+          "assigned": 16,
           "recommended": 1,
-          "both": 1,
-          "no_icon": 8,
+          "both": 0,
+          "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 1732,
-        "practice_minutes": 297,
-        "practice_under_minute_sessions": 27,
-        "diagnostic_questions": 86,
-        "diagnostic_minutes": 45,
+        "practice_questions": 1272,
+        "practice_minutes": 189,
+        "practice_under_minute_sessions": 14,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 24,
+          "S": 16,
           "F": 1,
-          "SF": 1,
-          "U": 8
+          "SF": 0,
+          "U": 3
         },
         "unmarked_skills": [
           {
@@ -1161,54 +1020,29 @@
             "grade": "IXL",
             "name": "Identify parallelograms",
             "code": "DJ9"
-          },
-          {
-            "grade": "IXL",
-            "name": "Match analog clocks and times: to the half hour",
-            "code": "5FJ"
-          },
-          {
-            "grade": "IXL",
-            "name": "Line symmetry",
-            "code": "HB9"
-          },
-          {
-            "grade": "IXL",
-            "name": "Which shape shows the fraction? - halves and fourths",
-            "code": "RLY"
-          },
-          {
-            "grade": "IXL",
-            "name": "Identify halves, fourths, and eighths",
-            "code": "SA9"
-          },
-          {
-            "grade": "IXL",
-            "name": "Identify fourths",
-            "code": "V5Q"
           }
         ],
         "unread_skills": []
       },
       "Mario": {
-        "mastery_observed_unclassified": 28,
+        "mastery_observed_unclassified": 17,
         "mastery_labels": {
-          "assigned": 22,
-          "recommended": 1,
-          "both": 2,
+          "assigned": 13,
+          "recommended": 0,
+          "both": 1,
           "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 1116,
-        "practice_minutes": 416,
-        "practice_under_minute_sessions": 14,
-        "diagnostic_questions": 76,
-        "diagnostic_minutes": 56,
+        "practice_questions": 682,
+        "practice_minutes": 185,
+        "practice_under_minute_sessions": 8,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 22,
-          "F": 1,
-          "SF": 2,
+          "S": 13,
+          "F": 0,
+          "SF": 1,
           "U": 3
         },
         "unmarked_skills": [
@@ -1231,84 +1065,73 @@
         "unread_skills": []
       },
       "Richard": {
-        "mastery_observed_unclassified": 14,
+        "mastery_observed_unclassified": 9,
         "mastery_labels": {
-          "assigned": 11,
+          "assigned": 9,
           "recommended": 0,
-          "both": 1,
-          "no_icon": 2,
-          "unread": 0
-        },
-        "practice_questions": 569,
-        "practice_minutes": 271,
-        "practice_under_minute_sessions": 15,
-        "diagnostic_questions": 84,
-        "diagnostic_minutes": 47,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 11,
-          "F": 0,
-          "SF": 1,
-          "U": 2
-        },
-        "unmarked_skills": [
-          {
-            "grade": "IXL",
-            "name": "Compare numbers up to one billion",
-            "code": "8ZQ"
-          },
-          {
-            "grade": "IXL",
-            "name": "Compare numbers up to one million",
-            "code": "6Y2"
-          }
-        ],
-        "unread_skills": []
-      },
-      "Samara": {
-        "mastery_observed_unclassified": 20,
-        "mastery_labels": {
-          "assigned": 18,
-          "recommended": 1,
-          "both": 1,
+          "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 796,
-        "practice_minutes": 336,
+        "practice_questions": 318,
+        "practice_minutes": 99,
         "practice_under_minute_sessions": 8,
-        "diagnostic_questions": 62,
-        "diagnostic_minutes": 34,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 18,
-          "F": 1,
-          "SF": 1,
+          "S": 9,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": []
+      },
+      "Samara": {
+        "mastery_observed_unclassified": 12,
+        "mastery_labels": {
+          "assigned": 12,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 0,
+          "unread": 0
+        },
+        "practice_questions": 357,
+        "practice_minutes": 146,
+        "practice_under_minute_sessions": 6,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 12,
+          "F": 0,
+          "SF": 0,
           "U": 0
         },
         "unmarked_skills": [],
         "unread_skills": []
       },
       "Wilber": {
-        "mastery_observed_unclassified": 26,
+        "mastery_observed_unclassified": 9,
         "mastery_labels": {
-          "assigned": 15,
-          "recommended": 5,
-          "both": 1,
-          "no_icon": 5,
+          "assigned": 7,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 1183,
-        "practice_minutes": 286,
-        "practice_under_minute_sessions": 32,
-        "diagnostic_questions": 80,
-        "diagnostic_minutes": 29,
+        "practice_questions": 409,
+        "practice_minutes": 112,
+        "practice_under_minute_sessions": 17,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 15,
-          "F": 5,
-          "SF": 1,
-          "U": 5
+          "S": 7,
+          "F": 0,
+          "SF": 0,
+          "U": 2
         },
         "unmarked_skills": [
           {
@@ -1320,43 +1143,28 @@
             "grade": "IXL",
             "name": "Match unit fractions to models",
             "code": "CPK"
-          },
-          {
-            "grade": "IXL",
-            "name": "Match analog and digital clocks",
-            "code": "CV2"
-          },
-          {
-            "grade": "IXL",
-            "name": "Match analog clocks and times",
-            "code": "TRV"
-          },
-          {
-            "grade": "IXL",
-            "name": "Compare size, weight, and capacity",
-            "code": "GDT"
           }
         ],
         "unread_skills": []
       },
       "Mia": {
-        "mastery_observed_unclassified": 15,
+        "mastery_observed_unclassified": 13,
         "mastery_labels": {
           "assigned": 6,
-          "recommended": 6,
+          "recommended": 4,
           "both": 3,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 806,
-        "practice_minutes": 262,
+        "practice_questions": 640,
+        "practice_minutes": 154,
         "practice_under_minute_sessions": 8,
-        "diagnostic_questions": 98,
-        "diagnostic_minutes": 47,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
           "S": 6,
-          "F": 6,
+          "F": 4,
           "SF": 3,
           "U": 0
         },
