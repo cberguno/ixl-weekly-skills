@@ -378,7 +378,7 @@
   "read_at_4C": "2026-12-16T14:15:52-06:00",
   "logan_checked_at": "2026-12-16T13:43:09-06:00",
   "snapshot_2026_12_17_4C": {
-    "checked_at": "2026-12-17T10:14:00-06:00",
+    "checked_at": "2026-12-17T10:26:00-06:00",
     "date": "2026-12-17",
     "subject": "Math",
     "source": "i-Ready (My Path)",
@@ -386,7 +386,8 @@
       "Ailyn": {
         "lesson": "Practice: Tell and Write Time",
         "status": "Not Passed",
-        "score_percent": 50
+        "score_percent": 50,
+        "attempt_in_progress": "Second attempt in progress"
       },
       "Alia": {
         "lesson": "Decimals on a Number Line",
@@ -411,7 +412,8 @@
       "Genesis": {
         "lesson": "Practice: Division & Subtraction Word Problems",
         "status": "Not Passed",
-        "score_percent": 57
+        "score_percent": 57,
+        "attempt_in_progress": "Second attempt in progress"
       },
       "Javier": {
         "lesson": "Multiplicative Comparison Word Problems, Part 2",
@@ -432,16 +434,33 @@
         "lesson": "Understand Division, Part 1",
         "status": "Passed",
         "score_percent": 100
+      },
+      "David": {
+        "lesson": "Decimal Place Value Part 2",
+        "status": "Passed",
+        "score_percent": 86
+      },
+      "Wilber": {
+        "lesson": "Practice Attributes of Shapes",
+        "status": "Passed",
+        "score_percent": 83
+      },
+      "Mario": {
+        "lesson": "Practice Place Value",
+        "status": "Passed",
+        "score_percent": 67
+      },
+      "Aaron": {
+        "lesson": "Break Apart a Number to Multiply Part 2",
+        "status": "Not Passed",
+        "score_percent": 57,
+        "attempt_in_progress": "Second attempt in progress"
       }
     },
     "no_completion": [
-      "Aaron",
       "Adriana",
-      "David",
       "Dulce",
-      "Jorge",
-      "Mario",
-      "Wilber"
+      "Jorge"
     ],
     "reading_completions": 0
   }
