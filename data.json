@@ -5729,11 +5729,20 @@
           "missing": false
         },
         "Yareli": {
-          "count": 2,
+          "count": 3,
           "status": "green",
-          "minutes": 21,
+          "minutes": 22,
           "under": 1,
           "skills_practiced": [
+            {
+              "name": "Identify parallel lines",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true,
+              "mastery_minutes": [
+                "1 min in Thursday, December 17, 2026 | 11:57 - 11:59 AM"
+              ]
+            },
             {
               "name": "Acute, right, and obtuse angles",
               "grade": "4th",
@@ -5766,6 +5775,7 @@
             "A skill session 2:18–2:31 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
           ],
           "session_times": [
+            "Thursday, December 17, 2026 | 11:57 - 11:59 AM",
             "Wednesday, December 16, 2026 | 6:38 - 7:03 PM"
           ],
           "missing": false
