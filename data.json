@@ -5330,316 +5330,509 @@
     ]
   },
   "homework": {
-    "windowStart": "Dec 16, 7:55 a.m.",
-    "windowEnd": "Dec 17, 7:55 a.m.",
-    "readRange": "Dec 17, 7:54–7:55 a.m. Central",
+    "windowStart": "Dec 16, 3:30 p.m.",
+    "windowEnd": "Dec 17, 10:45 a.m.",
+    "readRange": "Dec 17 about 10:45 a.m. Central",
     "classes": {
       "4B": {
         "Allison": {
-          "status": "unknown",
           "count": 0,
-          "unknown": [],
-          "skills": []
+          "status": "red",
+          "minutes": 0,
+          "under": 0,
+          "skills_practiced": [],
+          "boundary": [],
+          "missing": false
         },
         "Andres Castillo": {
-          "status": "unknown",
-          "count": 1,
-          "unknown": [
+          "count": 11,
+          "status": "green",
+          "minutes": 107,
+          "under": 21,
+          "skills_practiced": [
             {
-              "code": "UGT",
-              "name": "Identify trapezoids"
+              "name": "Identify rectangles",
+              "grade": "4th (PP.5)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             },
             {
-              "code": "LUJ",
-              "name": "Estimate angle measurements"
+              "name": "Identify lines of symmetry",
+              "grade": "4th (QQ.1)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             },
             {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
+              "name": "Sides and angles of quadrilaterals",
+              "grade": "4th (PP.2)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "PMT",
-              "name": "Identify perpendicular lines"
+              "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
+              "grade": "4th (J.7)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             },
             {
-              "code": "EMG",
-              "name": "Classify quadrilaterals"
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "grade": "4th (MM.3)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "TQR",
-              "name": "Find equivalent fractions using area models: one model"
+              "name": "Acute, right, and obtuse angles",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "MLC",
-              "name": "Multiply a 2-digit number by a 2-digit number"
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "4th (MM.1)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "SDQ",
-              "name": "Identify parallel lines"
+              "name": "Adjacent angles",
+              "grade": "4th (NN.10)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "FW9",
-              "name": "Multiplication facts to 12"
+              "name": "Draw lines of symmetry",
+              "grade": "4th (QQ.2)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "DJ9",
-              "name": "Identify parallelograms"
+              "name": "Identify trapezoids",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             },
             {
-              "code": "BXV",
-              "name": "Find equivalent fractions using area models: two models"
+              "name": "Draw quadrilaterals",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "XLR",
-              "name": "Multiply a two-digit number by a multiple of ten"
+              "name": "Estimate angle measurements",
+              "grade": "4th (NN.9)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Measure angles with a protractor",
+              "grade": "4th (NN.7)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "4th (W.1)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Identify perpendicular lines",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Pick all the names for a quadrilateral",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Classify quadrilaterals",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Measure angles on a circle",
+              "grade": "4th (NN.6)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "4th (K.10)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Multiply 2-digit numbers by 2-digit numbers using area models",
+              "grade": "4th (K.7)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Find measures of complementary, supplementary, and adjacent angles",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "4th (OO.1)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Angles as fractions of a circle",
+              "grade": "4th (NN.3)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Identify parallel lines",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Count lines of symmetry",
+              "grade": "4th (QQ.3)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "4th (NN.5)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Identify the equivalent fraction",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Fractions of a turn",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             }
           ],
-          "skills": [
-            {
-              "code": "HZX",
-              "name": "Multiply 1-digit numbers by 2-digit numbers using area models"
-            }
-          ]
+          "boundary": [],
+          "missing": false
         },
         "Anyelin": {
-          "status": "red",
           "count": 0,
-          "unknown": [],
-          "skills": []
+          "status": "red",
+          "minutes": 0,
+          "under": 0,
+          "skills_practiced": [],
+          "boundary": [],
+          "missing": false
         },
         "Arturo": {
+          "count": 4,
           "status": "green",
-          "count": 3,
-          "unknown": [
+          "minutes": 25,
+          "under": 2,
+          "skills_practiced": [
             {
-              "code": "MLC",
-              "name": "Multiply a 2-digit number by a 2-digit number"
+              "name": "Identify trapezoids",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             },
             {
-              "code": "82N",
-              "name": "Identify the equivalent fraction"
+              "name": "Sides and angles of quadrilaterals",
+              "grade": "4th (PP.2)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Identify rectangles",
+              "grade": "4th (PP.5)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Missing angles in circles",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "4th (NN.5)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "4th (K.10)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             }
           ],
-          "skills": [
-            {
-              "code": "UGT",
-              "name": "Identify trapezoids"
-            },
-            {
-              "code": "GHH",
-              "name": "Identify rectangles"
-            },
-            {
-              "code": "UQV",
-              "name": "Angles of 90, 180, 270, and 360 degrees"
-            }
-          ]
+          "boundary": [],
+          "missing": false
         },
         "Cesar": {
-          "status": "unknown",
-          "count": 0,
-          "unknown": [
+          "count": 1,
+          "status": "red",
+          "minutes": 12,
+          "under": 2,
+          "skills_practiced": [
             {
-              "code": "Z2H",
-              "name": "Create figures with a given area"
+              "name": "Compare money amounts",
+              "grade": "4th (Q.3)",
+              "eligibility": "eligibility unknown, not counted",
+              "mastered": false
             },
             {
-              "code": "FW9",
-              "name": "Multiplication facts to 12"
+              "name": "Put decimal numbers in order I",
+              "grade": "4th (CC.10)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "5C6",
-              "name": "Add one-digit numbers - sums to 20"
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "4th (MM.1)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "YYA",
-              "name": "Which customary unit is appropriate?"
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "4th (J.9)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "4th (K.10)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Create figures with a given area",
+              "grade": "3rd (OO.7)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             }
           ],
-          "skills": []
+          "boundary": [],
+          "missing": false
         },
         "Christopher": {
+          "count": 0,
           "status": "red",
-          "count": 1,
-          "unknown": [],
-          "skills": [
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            }
-          ]
+          "minutes": 0,
+          "under": 0,
+          "skills_practiced": [],
+          "boundary": [],
+          "missing": false
         },
         "Cruz": {
-          "status": "unknown",
-          "count": 1,
-          "unknown": [
-            {
-              "code": "GHH",
-              "name": "Identify rectangles"
-            }
-          ],
-          "skills": [
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms"
-            }
-          ]
+          "count": 0,
+          "status": "red",
+          "minutes": 0,
+          "under": 0,
+          "skills_practiced": [],
+          "boundary": [],
+          "missing": false
         },
         "Deyberson": {
-          "status": "red",
           "count": 0,
-          "unknown": [],
-          "skills": []
+          "status": "red",
+          "minutes": 0,
+          "under": 0,
+          "skills_practiced": [],
+          "boundary": [],
+          "missing": false
         },
         "Joshua": {
-          "status": "unknown",
-          "count": 0,
-          "unknown": [
+          "count": 2,
+          "status": "green",
+          "minutes": 55,
+          "under": 0,
+          "skills_practiced": [
             {
-              "code": "MLC",
-              "name": "Multiply a 2-digit number by a 2-digit number"
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "4th (K.10)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             },
             {
-              "code": "FW9",
-              "name": "Multiplication facts to 12"
-            },
-            {
-              "code": "TRN",
-              "name": "Parallel and intersecting lines"
-            },
-            {
-              "code": "TQR",
-              "name": "Find equivalent fractions using area models: one model"
+              "name": "Multiplication facts to 12",
+              "grade": "4th (G.3)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             }
           ],
-          "skills": []
+          "boundary": [],
+          "missing": false
         },
         "Josiah": {
-          "status": "green",
-          "count": 2,
-          "unknown": [],
-          "skills": [
-            {
-              "code": "7QK",
-              "name": "Acute, obtuse, and right triangles"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            }
-          ]
+          "count": 0,
+          "status": "red",
+          "minutes": 0,
+          "under": 0,
+          "skills_practiced": [],
+          "boundary": [],
+          "missing": false
         },
         "Logan": {
-          "status": "green",
-          "count": 2,
-          "unknown": [
+          "count": 1,
+          "status": "red",
+          "minutes": 1,
+          "under": 2,
+          "skills_practiced": [
             {
-              "code": "SQF",
-              "name": "Draw lines of symmetry"
+              "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
+              "grade": "4th (J.7)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "4th (K.10)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
             },
             {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
+              "name": "Multiplication facts to 12",
+              "grade": "4th (G.3)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             }
           ],
-          "skills": [
-            {
-              "code": "FW9",
-              "name": "Multiplication facts to 12"
-            },
-            {
-              "code": "CKN",
-              "name": "Pick all the names for a quadrilateral"
-            }
-          ]
+          "boundary": [],
+          "missing": false
         },
         "Luis": {
-          "status": "unknown",
-          "count": 0,
-          "unknown": [],
-          "skills": []
+          "count": 2,
+          "status": "green",
+          "minutes": 15,
+          "under": 2,
+          "skills_practiced": [
+            {
+              "name": "Adjacent angles",
+              "grade": "4th (NN.10)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Measure and classify angles",
+              "grade": "6th (DD.2)",
+              "eligibility": "eligibility unknown, not counted",
+              "mastered": true
+            },
+            {
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "5th (PP.1)",
+              "eligibility": "eligibility unknown, not counted",
+              "mastered": true
+            },
+            {
+              "name": "Draw lines of symmetry",
+              "grade": "4th (QQ.2)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Classify angles",
+              "grade": "G",
+              "eligibility": "eligibility unknown, not counted",
+              "mastered": true
+            },
+            {
+              "name": "Multiplication facts to 12",
+              "grade": "4th (G.3)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            }
+          ],
+          "boundary": [],
+          "missing": false
         },
         "Melina": {
-          "status": "unknown",
           "count": 0,
-          "unknown": [
-            {
-              "code": "GDW",
-              "name": "Multiply 1-digit numbers by 2-digit numbers"
-            }
-          ],
-          "skills": []
+          "status": "red",
+          "minutes": 0,
+          "under": 0,
+          "skills_practiced": [],
+          "boundary": [],
+          "missing": false
         },
         "Nicole": {
-          "status": "unknown",
           "count": 0,
-          "unknown": [
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
-            },
-            {
-              "code": "MRF",
-              "name": "Name the two-dimensional shape"
-            },
-            {
-              "code": "UQV",
-              "name": "Angles of 90, 180, 270, and 360 degrees"
-            }
-          ],
-          "skills": []
+          "status": "red",
+          "minutes": 0,
+          "under": 0,
+          "skills_practiced": [],
+          "boundary": [],
+          "missing": false
         },
         "Scarlett": {
-          "status": "unknown",
-          "count": 1,
-          "unknown": [
-            {
-              "code": "9M3",
-              "name": "Multiply 1-digit numbers by larger numbers"
-            },
-            {
-              "code": "CNC",
-              "name": "Add, subtract, multiply, and divide"
-            }
-          ],
-          "skills": [
-            {
-              "code": "FW9",
-              "name": "Multiplication facts to 12"
-            }
-          ]
+          "count": 0,
+          "status": "red",
+          "minutes": 0,
+          "under": 0,
+          "skills_practiced": [],
+          "boundary": [],
+          "missing": false
         },
         "Yareli": {
+          "count": 2,
           "status": "green",
-          "count": 3,
-          "unknown": [
+          "minutes": 21,
+          "under": 1,
+          "skills_practiced": [
             {
-              "code": "RG2",
-              "name": "Add two multi-digit numbers"
+              "name": "Acute, right, and obtuse angles",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
             },
             {
-              "code": "9MK",
-              "name": "Points, lines, line segments, rays, and angles"
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "4th (W.1)",
+              "eligibility": "dashboard or recommendation",
+              "mastered": true
+            },
+            {
+              "name": "Identify the equivalent fraction",
+              "grade": "4th",
+              "eligibility": "dashboard or recommendation",
+              "mastered": false
+            },
+            {
+              "name": "Add two multi-digit numbers",
+              "grade": "4th (D.3)",
+              "eligibility": "eligibility unknown, not counted",
+              "mastered": true
             }
           ],
-          "skills": [
-            {
-              "code": "W6Z",
-              "name": "Acute, right, and obtuse angles"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            },
-            {
-              "code": "PMT",
-              "name": "Identify perpendicular lines"
-            }
-          ]
+          "boundary": [],
+          "missing": false
         }
       },
       "4C": {
