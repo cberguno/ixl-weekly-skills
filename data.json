@@ -10529,21 +10529,31 @@
         },
         "Allison": {
           "ixl": {
-            "count": 1,
+            "count": 2,
             "skills": [
               {
                 "code": "FW9",
                 "name": "Multiplication facts to 12",
-                "session": "THURSDAY, DECEMBER 17, 2026 | 1:54 - 2:37 PM",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:54 - 2:43 PM",
                 "boundary": false,
                 "label": "eligibility unverified",
                 "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788661&skill=2000025130&session=7134483489",
                 "questions": 31,
                 "peak": 100
+              },
+              {
+                "code": "QG2",
+                "name": "Decompose fractions into unit fractions using models",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 2:23 - 2:43 PM",
+                "boundary": true,
+                "label": "eligibility unverified; 100 at session end 2:43 p.m. on IXL clock",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788661&skill=2020039468&session=7134483489",
+                "questions": 30,
+                "peak": 100
               }
             ],
-            "read_at": "2026-12-17T20:37:51.314Z",
-            "approximate": false,
+            "read_at": "2026-12-17T14:44:00-06:00",
+            "approximate": true,
             "practice": [
               "HZX",
               "MLC",
@@ -10551,7 +10561,7 @@
             ],
             "complete": true,
             "window_start": "2026-12-16T14:30:00-06:00",
-            "card_read_label": "Read 2:37 p.m."
+            "card_read_label": "Read 2:44 p.m."
           }
         },
         "Luis": {
