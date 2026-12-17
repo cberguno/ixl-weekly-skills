@@ -6513,5 +6513,1798 @@
     }
   },
   "weekly_unread_names": {},
-  "weekly_notes": "IXL session timezone unverified; times as displayed by IXL. Sessions assigned by start time; boundary approximate. Quickview labels current when read. A missing skill from Quickview has an unread label, not an unmarked label. Masteries are observed minimums."
+  "weekly_notes": "IXL session timezone unverified; times as displayed by IXL. Sessions assigned by start time; boundary approximate. Quickview labels current when read. A missing skill from Quickview has an unread label, not an unmarked label. Masteries are observed minimums.",
+  "recess": {
+    "classes": {
+      "4B": {
+        "Yareli": {
+          "ixl": {
+            "count": 6,
+            "skills": [
+              {
+                "code": "SDQ",
+                "name": "Identify parallel lines",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 11:57 - 11:59 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788630&skill=2020039689&session=7133083771"
+              },
+              {
+                "code": "W6Z",
+                "name": "Acute, right, and obtuse angles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 6:38 - 7:03 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788630&skill=2020038349&session=7131442539"
+              },
+              {
+                "code": "QG2",
+                "name": "Decompose fractions into unit fractions using models",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 6:38 - 7:03 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788630&skill=2020039468&session=7131442539"
+              },
+              {
+                "code": "RG2",
+                "name": "Add two multi-digit numbers",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 6:38 - 7:03 PM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788630&skill=2020034108&session=7131442539"
+              },
+              {
+                "code": "PMT",
+                "name": "Identify perpendicular lines",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 2:10 - 2:31 PM",
+                "boundary": true,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788630&skill=2020039688&session=7130754938"
+              },
+              {
+                "code": "9MK",
+                "name": "Points, lines, line segments, rays, and angles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 2:10 - 2:31 PM",
+                "boundary": true,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788630&skill=2001000354&session=7130754938"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:10.785Z",
+            "approximate": true,
+            "practice": [
+              "MLC",
+              "VJY",
+              "RRM",
+              "RK8",
+              "DSU",
+              "SDQ",
+              "W6Z",
+              "QG2",
+              "82N",
+              "RG2",
+              "PMT",
+              "FW9",
+              "9MK"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Andres Castillo": {
+          "ixl": {
+            "count": 13,
+            "skills": [
+              {
+                "code": "9MK",
+                "name": "Points, lines, line segments, rays, and angles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:31 - 1:51 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2001000354&session=7133409363"
+              },
+              {
+                "code": "WNG",
+                "name": "Fractions of a turn",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:31 - 1:51 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2020039356&session=7133409363"
+              },
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:06 - 8:17 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2020023637&session=7132044165"
+              },
+              {
+                "code": "9FD",
+                "name": "Identify lines of symmetry",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:06 - 8:17 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2000025249&session=7132044165"
+              },
+              {
+                "code": "HZX",
+                "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 10:04 - 10:30 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2020037097&session=7131286692"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:08 - 9:04 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2021278917&session=7130707569"
+              },
+              {
+                "code": "LUJ",
+                "name": "Estimate angle measurements",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:08 - 9:04 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2002025881&session=7130707569"
+              },
+              {
+                "code": "QG2",
+                "name": "Decompose fractions into unit fractions using models",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:08 - 9:04 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2020039468&session=7130707569"
+              },
+              {
+                "code": "PMT",
+                "name": "Identify perpendicular lines",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:08 - 9:04 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2020039688&session=7130707569"
+              },
+              {
+                "code": "EMG",
+                "name": "Classify quadrilaterals",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:08 - 9:04 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2021279617&session=7130707569"
+              },
+              {
+                "code": "TQR",
+                "name": "Find equivalent fractions using area models: one model",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:08 - 9:04 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2020038672&session=7130707569"
+              },
+              {
+                "code": "MLC",
+                "name": "Multiply a 2-digit number by a 2-digit number",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:08 - 9:04 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2000025139&session=7130707569"
+              },
+              {
+                "code": "SDQ",
+                "name": "Identify parallel lines",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:08 - 9:04 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788636&skill=2020039689&session=7130707569"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:12.340Z",
+            "approximate": false,
+            "practice": [
+              "9MK",
+              "8K7",
+              "7QK",
+              "UQV",
+              "WNG",
+              "W6Z",
+              "RRM",
+              "GHH",
+              "9FD",
+              "PTK",
+              "HZX",
+              "DSU",
+              "VJY",
+              "SQF",
+              "UGT",
+              "LUJ",
+              "NCN",
+              "QG2",
+              "PMT",
+              "CKN",
+              "EMG",
+              "RK8",
+              "TQR",
+              "2AH",
+              "MLC",
+              "Z2F",
+              "N72",
+              "SDQ",
+              "MWS",
+              "82N",
+              "MHU"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Cesar": {
+          "ixl": {
+            "count": 4,
+            "skills": [
+              {
+                "code": "MWS",
+                "name": "Count lines of symmetry",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 11:51 AM - 1:46 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788637&skill=2020017635&session=7133206733"
+              },
+              {
+                "code": "EAL",
+                "name": "Compare money amounts",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 11:51 AM - 1:46 PM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788637&skill=2000025207&session=7133206733"
+              },
+              {
+                "code": "GDW",
+                "name": "Multiply 1-digit numbers by 2-digit numbers",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 11:51 AM - 1:46 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788637&skill=2007001224&session=7133206733"
+              },
+              {
+                "code": "Z2H",
+                "name": "Create figures with a given area",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:51 - 5:10 PM",
+                "boundary": false,
+                "label": "recommended",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788637&skill=2020034533&session=7130962421"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:14.164Z",
+            "approximate": false,
+            "practice": [
+              "EDW",
+              "5K6",
+              "MWS",
+              "EAL",
+              "GDW",
+              "LVX",
+              "9MK",
+              "MLC",
+              "Z2H"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Scarlett": {
+          "ixl": {
+            "count": 4,
+            "skills": [
+              {
+                "code": "GDW",
+                "name": "Multiply 1-digit numbers by 2-digit numbers",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:27 - 2:03 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788638&skill=2007001224&session=7133342338"
+              },
+              {
+                "code": "9M3",
+                "name": "Multiply 1-digit numbers by larger numbers",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 1:43 - 2:33 PM",
+                "boundary": true,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788638&skill=2020038817&session=7129926656"
+              },
+              {
+                "code": "FW9",
+                "name": "Multiplication facts to 12",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 1:43 - 2:33 PM",
+                "boundary": true,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788638&skill=2000025130&session=7129926656"
+              },
+              {
+                "code": "CNC",
+                "name": "Add, subtract, multiply, and divide",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 1:43 - 2:33 PM",
+                "boundary": true,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788638&skill=2001000349&session=7129926656"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:15.355Z",
+            "approximate": true,
+            "practice": [
+              "GDW",
+              "9M3",
+              "FW9",
+              "CNC",
+              "PCS"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Christopher": {
+          "ixl": {
+            "count": 2,
+            "skills": [
+              {
+                "code": "9EU",
+                "name": "Write an improper fraction as a sum of fractions",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:35 - 2:03 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788640&skill=2020038279&session=7133604385"
+              },
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:35 - 2:03 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788640&skill=2020023637&session=7133604385"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:16.727Z",
+            "approximate": false,
+            "practice": [
+              "9EU",
+              "TQR",
+              "GHH",
+              "GMP"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Cruz": {
+          "ixl": {
+            "count": 3,
+            "skills": [
+              {
+                "code": "FW9",
+                "name": "Multiplication facts to 12",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:44 - 2:05 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788642&skill=2000025130&session=7133633437"
+              },
+              {
+                "code": "7QK",
+                "name": "Acute, obtuse, and right triangles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:44 - 2:05 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788642&skill=2007001190&session=7133633437"
+              },
+              {
+                "code": "W6Z",
+                "name": "Acute, right, and obtuse angles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 11:52 - 11:56 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788642&skill=2020038349&session=7133692743"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:18.282Z",
+            "approximate": false,
+            "practice": [
+              "TQR",
+              "GDW",
+              "PCS",
+              "FW9",
+              "UGT",
+              "7QK",
+              "N72",
+              "W6Z"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Anyelin": {
+          "ixl": {
+            "count": 3,
+            "skills": [
+              {
+                "code": "FW9",
+                "name": "Multiplication facts to 12",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:49 - 2:05 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788644&skill=2000025130&session=7133514461"
+              },
+              {
+                "code": "TQR",
+                "name": "Find equivalent fractions using area models: one model",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:49 - 2:05 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788644&skill=2020038672&session=7133514461"
+              },
+              {
+                "code": "BXV",
+                "name": "Find equivalent fractions using area models: two models",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:28 - 1:35 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788644&skill=2020038669&session=7133473342"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:19.784Z",
+            "approximate": false,
+            "practice": [
+              "MLC",
+              "FW9",
+              "TQR",
+              "BXV",
+              "HZX"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Logan": {
+          "ixl": {
+            "count": 2,
+            "skills": [
+              {
+                "code": "DSU",
+                "name": "Identify parallel, perpendicular, and intersecting lines",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 11:52 AM - 1:31 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788649&skill=2020041106&session=7133025739"
+              },
+              {
+                "code": "FW9",
+                "name": "Multiplication facts to 12",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 3:53 - 3:56 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788649&skill=2000025130&session=7131115303"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:21.051Z",
+            "approximate": false,
+            "practice": [
+              "DSU",
+              "2UG",
+              "EMG",
+              "HZX",
+              "MLC",
+              "FW9"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Arturo": {
+          "ixl": {
+            "count": 6,
+            "skills": [
+              {
+                "code": "R9K",
+                "name": "Draw angles with a protractor",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:43 - 2:05 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788650&skill=2020039473&session=7133650354"
+              },
+              {
+                "code": "FW9",
+                "name": "Multiplication facts to 12",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 11:52 - 11:58 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788650&skill=2000025130&session=7132958743"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:57 - 6:31 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788650&skill=2021278917&session=7130577496"
+              },
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:57 - 6:31 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788650&skill=2020023637&session=7130577496"
+              },
+              {
+                "code": "UQV",
+                "name": "Angles of 90, 180, 270, and 360 degrees",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:57 - 6:31 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788650&skill=2000025240&session=7130577496"
+              },
+              {
+                "code": "MLC",
+                "name": "Multiply a 2-digit number by a 2-digit number",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:57 - 6:31 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788650&skill=2000025139&session=7130577496"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:22.255Z",
+            "approximate": false,
+            "practice": [
+              "LUJ",
+              "R9K",
+              "FW9",
+              "UGT",
+              "PTK",
+              "GHH",
+              "XTL",
+              "UQV",
+              "MLC"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Josiah": {
+          "ixl": {
+            "count": 3,
+            "skills": [
+              {
+                "code": "EAH",
+                "name": "Write a fraction as a sum of fractions",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:28 - 2:05 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788651&skill=2020038276&session=7133780350"
+              },
+              {
+                "code": "EMG",
+                "name": "Classify quadrilaterals",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:28 - 2:05 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788651&skill=2021279617&session=7133780350"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 11:51 - 11:57 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788651&skill=2021278917&session=7133127736"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:32.583Z",
+            "approximate": false,
+            "practice": [
+              "DJ9",
+              "PCS",
+              "EAH",
+              "EMG",
+              "UGT"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Deyberson": {
+          "ixl": {
+            "count": 0,
+            "skills": [],
+            "read_at": "2026-12-17T20:05:33.574Z",
+            "approximate": true,
+            "practice": [
+              "FW9",
+              "MLC",
+              "82N",
+              "GDW",
+              "TQR",
+              "BXV",
+              "UEW",
+              "PCS"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Nicole": {
+          "ixl": {
+            "count": 0,
+            "skills": [],
+            "read_at": "2026-12-17T20:05:34.653Z",
+            "approximate": false,
+            "practice": [],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Joshua": {
+          "ixl": {
+            "count": 2,
+            "skills": [
+              {
+                "code": "MLC",
+                "name": "Multiply a 2-digit number by a 2-digit number",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 9:20 - 10:47 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788658&skill=2000025139&session=7130810672"
+              },
+              {
+                "code": "FW9",
+                "name": "Multiplication facts to 12",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 9:20 - 10:47 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788658&skill=2000025130&session=7130810672"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:35.710Z",
+            "approximate": false,
+            "practice": [
+              "DSU",
+              "D7R",
+              "MLC",
+              "FW9"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Melina": {
+          "ixl": {
+            "count": 1,
+            "skills": [
+              {
+                "code": "GDW",
+                "name": "Multiply 1-digit numbers by 2-digit numbers",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 2:08 - 2:31 PM",
+                "boundary": true,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788660&skill=2007001224&session=7130762929"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:37.517Z",
+            "approximate": true,
+            "practice": [
+              "Y6G",
+              "HZX",
+              "GDW"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Allison": {
+          "ixl": {
+            "count": 0,
+            "skills": [],
+            "read_at": "2026-12-17T20:05:38.685Z",
+            "approximate": false,
+            "practice": [
+              "HZX",
+              "MLC",
+              "YHL"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Luis": {
+          "ixl": {
+            "count": 5,
+            "skills": [
+              {
+                "code": "VJY",
+                "name": "Adjacent angles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:06 - 4:28 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788663&skill=2002022039&session=7130581325"
+              },
+              {
+                "code": "HTH",
+                "name": "Measure and classify angles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:06 - 4:28 PM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788663&skill=2001000220&session=7130581325"
+              },
+              {
+                "code": "N77",
+                "name": "Acute, obtuse, and right triangles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:06 - 4:28 PM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788663&skill=2020017379&session=7130581325"
+              },
+              {
+                "code": "SQF",
+                "name": "Draw lines of symmetry",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:06 - 4:28 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788663&skill=2020017636&session=7130581325"
+              },
+              {
+                "code": "VLH",
+                "name": "Classify angles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:03 - 4:04 PM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788663&skill=2020040901&session=7130628319"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:40.276Z",
+            "approximate": false,
+            "practice": [
+              "VJY",
+              "HTH",
+              "N77",
+              "SQF",
+              "VLH",
+              "FW9"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        }
+      },
+      "4C": {
+        "Aaron": {
+          "ixl": {
+            "count": 14,
+            "skills": [
+              {
+                "code": "BSJ",
+                "name": "Acute, right, obtuse, straight, and reflex angles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 9:53 - 9:57 AM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2021398817&session=7132666935"
+              },
+              {
+                "code": "SQF",
+                "name": "Draw lines of symmetry",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:53 - 9:07 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2020017636&session=7131616083"
+              },
+              {
+                "code": "2AH",
+                "name": "Write an improper fraction as a sum of unit fractions",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:53 - 9:07 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2020038278&session=7131616083"
+              },
+              {
+                "code": "N72",
+                "name": "Angles as fractions of a circle",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:53 - 9:07 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2020040429&session=7131616083"
+              },
+              {
+                "code": "MHU",
+                "name": "Angles greater than, less than, or equal to a right angle",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:53 - 9:07 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2020038496&session=7131616083"
+              },
+              {
+                "code": "A5Y",
+                "name": "Integers on number lines",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:53 - 9:07 AM",
+                "boundary": false,
+                "label": "recommended",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2001000416&session=7131616083"
+              },
+              {
+                "code": "LBV",
+                "name": "Interpret tally charts",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:53 - 9:07 AM",
+                "boundary": false,
+                "label": "recommended",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2000000252&session=7131616083"
+              },
+              {
+                "code": "7QK",
+                "name": "Acute, obtuse, and right triangles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:30 - 5:55 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2007001190&session=7131342468"
+              },
+              {
+                "code": "R5K",
+                "name": "Acute, right, obtuse, and straight angles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:30 - 5:55 PM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2000025239&session=7131342468"
+              },
+              {
+                "code": "8ZQ",
+                "name": "Compare numbers up to one billion",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:30 - 5:55 PM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2000025113&session=7131342468"
+              },
+              {
+                "code": "9FD",
+                "name": "Identify lines of symmetry",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:30 - 5:55 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2000025249&session=7131342468"
+              },
+              {
+                "code": "6Y2",
+                "name": "Compare numbers up to one million",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:30 - 5:55 PM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2020033724&session=7131342468"
+              },
+              {
+                "code": "SDQ",
+                "name": "Identify parallel lines",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 2:39 - 2:53 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2020039689&session=7130763077"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 2:39 - 2:53 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754371&skill=2021278917&session=7130763077"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:13.688Z",
+            "approximate": false,
+            "practice": [
+              "BSJ",
+              "SQF",
+              "2AH",
+              "N72",
+              "MHU",
+              "CKN",
+              "RRM",
+              "KAD",
+              "PCS",
+              "A5Y",
+              "LBV",
+              "7QK",
+              "R5K",
+              "8ZQ",
+              "9FD",
+              "6Y2",
+              "SDQ",
+              "UGT"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Adriana": {
+          "ixl": {
+            "count": 0,
+            "skills": [],
+            "read_at": "2026-12-17T20:04:15.545Z",
+            "approximate": false,
+            "practice": [
+              "PCS"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Ailyn": {
+          "ixl": {
+            "count": 2,
+            "skills": [
+              {
+                "code": "QG2",
+                "name": "Decompose fractions into unit fractions using models",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:59 - 9:12 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755488&skill=2020039468&session=7132434542"
+              },
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:26 - 8:36 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755488&skill=2020023637&session=7131769309"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:18.015Z",
+            "approximate": false,
+            "practice": [
+              "EAH",
+              "GMP",
+              "CKN",
+              "QG2",
+              "DSU",
+              "GHH"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Alia": {
+          "ixl": {
+            "count": 9,
+            "skills": [
+              {
+                "code": "TQR",
+                "name": "Find equivalent fractions using area models: one model",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 10:13 - 10:21 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755436&skill=2020038672&session=7132131083"
+              },
+              {
+                "code": "9MK",
+                "name": "Points, lines, line segments, rays, and angles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:24 - 8:29 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755436&skill=2001000354&session=7131629300"
+              },
+              {
+                "code": "WNG",
+                "name": "Fractions of a turn",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:24 - 8:29 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755436&skill=2020039356&session=7131629300"
+              },
+              {
+                "code": "MHU",
+                "name": "Angles greater than, less than, or equal to a right angle",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:15 - 8:17 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755436&skill=2020038496&session=7131383230"
+              },
+              {
+                "code": "MWS",
+                "name": "Count lines of symmetry",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:54 - 8:04 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755436&skill=2020017635&session=7131273090"
+              },
+              {
+                "code": "58M",
+                "name": "Parallel sides in quadrilaterals",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:07 - 7:14 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755436&skill=2000025232&session=7131420568"
+              },
+              {
+                "code": "EMG",
+                "name": "Classify quadrilaterals",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:07 - 7:14 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755436&skill=2021279617&session=7131420568"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:48 - 5:06 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755436&skill=2021278917&session=7131263418"
+              },
+              {
+                "code": "7QK",
+                "name": "Acute, obtuse, and right triangles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:48 - 5:06 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755436&skill=2007001190&session=7131263418"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:19.508Z",
+            "approximate": false,
+            "practice": [
+              "TQR",
+              "RRM",
+              "GHH",
+              "9MK",
+              "WNG",
+              "MHU",
+              "MWS",
+              "CKN",
+              "58M",
+              "EMG",
+              "UGT",
+              "7QK"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Anthony": {
+          "ixl": {
+            "count": 3,
+            "skills": [
+              {
+                "code": "MHU",
+                "name": "Angles greater than, less than, or equal to a right angle",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:01 - 9:12 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755459&skill=2020038496&session=7131349135"
+              },
+              {
+                "code": "WNG",
+                "name": "Fractions of a turn",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:06 - 5:18 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755459&skill=2020039356&session=7131282440"
+              },
+              {
+                "code": "SQF",
+                "name": "Draw lines of symmetry",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:06 - 5:18 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755459&skill=2020017636&session=7131282440"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:21.330Z",
+            "approximate": false,
+            "practice": [
+              "VJY",
+              "PTK",
+              "SW9",
+              "VY9",
+              "Z2F",
+              "RRM",
+              "MHU",
+              "WNG",
+              "SQF"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Ariel": {
+          "ixl": {
+            "count": 2,
+            "skills": [
+              {
+                "code": "8ZQ",
+                "name": "Compare numbers up to one billion",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:19 - 9:08 AM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755414&skill=2000025113&session=7131354262"
+              },
+              {
+                "code": "VQG",
+                "name": "Interpret picture graphs - how many in a row or in all",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:19 - 9:08 AM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755414&skill=2020966017&session=7131354262"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:23.585Z",
+            "approximate": false,
+            "practice": [
+              "KTM",
+              "N9A",
+              "2GD",
+              "EMG",
+              "8ZQ",
+              "VQG",
+              "UGT",
+              "UQV",
+              "DSU",
+              "MHU"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "David": {
+          "ixl": {
+            "count": 6,
+            "skills": [
+              {
+                "code": "82T",
+                "name": "Area",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 9:53 - 9:55 AM",
+                "boundary": false,
+                "label": "recommended",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755511&skill=2020541317&session=7131960944"
+              },
+              {
+                "code": "EMG",
+                "name": "Classify quadrilaterals",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 9:05 - 9:06 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755511&skill=2021279617&session=7132497583"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:58 - 8:15 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755511&skill=2021278917&session=7131774113"
+              },
+              {
+                "code": "MHU",
+                "name": "Angles greater than, less than, or equal to a right angle",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:56 - 8:34 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755511&skill=2020038496&session=7131527613"
+              },
+              {
+                "code": "WNG",
+                "name": "Fractions of a turn",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:56 - 8:34 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755511&skill=2020039356&session=7131527613"
+              },
+              {
+                "code": "MWS",
+                "name": "Count lines of symmetry",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 7:56 - 8:34 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755511&skill=2020017635&session=7131527613"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:37.241Z",
+            "approximate": false,
+            "practice": [
+              "82T",
+              "EMG",
+              "GMP",
+              "RRM",
+              "UGT",
+              "MHU",
+              "WNG",
+              "MWS",
+              "PTK"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Deyverson": {
+          "ixl": {
+            "count": 8,
+            "skills": [
+              {
+                "code": "MWS",
+                "name": "Count lines of symmetry",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 9:51 - 9:57 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755516&skill=2020017635&session=7132072926"
+              },
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:54 - 8:22 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755516&skill=2020023637&session=7131709081"
+              },
+              {
+                "code": "DJ9",
+                "name": "Identify parallelograms",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:54 - 8:22 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755516&skill=2020023630&session=7131709081"
+              },
+              {
+                "code": "58M",
+                "name": "Parallel sides in quadrilaterals",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:54 - 8:22 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755516&skill=2000025232&session=7131709081"
+              },
+              {
+                "code": "PTK",
+                "name": "Sides and angles of quadrilaterals",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:54 - 8:22 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755516&skill=2020044651&session=7131709081"
+              },
+              {
+                "code": "EMG",
+                "name": "Classify quadrilaterals",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:54 - 8:22 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755516&skill=2021279617&session=7131709081"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:14 - 5:18 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755516&skill=2021278917&session=7130901448"
+              },
+              {
+                "code": "WNG",
+                "name": "Fractions of a turn",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:14 - 5:18 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755516&skill=2020039356&session=7130901448"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:39.175Z",
+            "approximate": false,
+            "practice": [
+              "MWS",
+              "GHH",
+              "DJ9",
+              "GMP",
+              "58M",
+              "PTK",
+              "EMG",
+              "UGT",
+              "WNG"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Dulce": {
+          "ixl": {
+            "count": 5,
+            "skills": [
+              {
+                "code": "LUJ",
+                "name": "Estimate angle measurements",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:04 - 9:06 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755487&skill=2002025881&session=7131421152"
+              },
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:04 - 9:06 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755487&skill=2020023637&session=7131421152"
+              },
+              {
+                "code": "R5K",
+                "name": "Acute, right, obtuse, and straight angles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:04 - 9:06 AM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755487&skill=2000025239&session=7131421152"
+              },
+              {
+                "code": "2AH",
+                "name": "Write an improper fraction as a sum of unit fractions",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:04 - 9:06 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755487&skill=2020038278&session=7131421152"
+              },
+              {
+                "code": "9MK",
+                "name": "Points, lines, line segments, rays, and angles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 5:11 - 5:18 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755487&skill=2001000354&session=7131204446"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:40.900Z",
+            "approximate": false,
+            "practice": [
+              "MHU",
+              "LUJ",
+              "EMG",
+              "GHH",
+              "R5K",
+              "TQR",
+              "2AH",
+              "9MK"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Genesis": {
+          "ixl": {
+            "count": 5,
+            "skills": [
+              {
+                "code": "58M",
+                "name": "Parallel sides in quadrilaterals",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 9:53 - 10:06 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754252&skill=2000025232&session=7132491931"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:55 - 8:30 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754252&skill=2021278917&session=7131394096"
+              },
+              {
+                "code": "EMG",
+                "name": "Classify quadrilaterals",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:55 - 8:30 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754252&skill=2021279617&session=7131394096"
+              },
+              {
+                "code": "DJ9",
+                "name": "Identify parallelograms",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 3:55 - 4:21 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754252&skill=2020023630&session=7130688306"
+              },
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 3:55 - 4:21 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754252&skill=2020023637&session=7130688306"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:43.679Z",
+            "approximate": false,
+            "practice": [
+              "RRM",
+              "PTK",
+              "58M",
+              "R5K",
+              "8VQ",
+              "PCS",
+              "82N",
+              "SQF",
+              "CKN",
+              "UGT",
+              "EMG",
+              "MWS",
+              "DJ9",
+              "GHH"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Javier": {
+          "ixl": {
+            "count": 3,
+            "skills": [
+              {
+                "code": "VJY",
+                "name": "Adjacent angles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 9:54 - 10:07 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754312&skill=2002022039&session=7132104942"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:05 - 8:44 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754312&skill=2021278917&session=7131802164"
+              },
+              {
+                "code": "N72",
+                "name": "Angles as fractions of a circle",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:05 - 8:44 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754312&skill=2020040429&session=7131802164"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:46.126Z",
+            "approximate": false,
+            "practice": [
+              "VJY",
+              "UGT",
+              "CKN",
+              "RK8",
+              "N72",
+              "Q68",
+              "YUA"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Jorge": {
+          "ixl": {
+            "count": 9,
+            "skills": [
+              {
+                "code": "JL7",
+                "name": "Parallel, perpendicular, and intersecting lines",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 9:56 - 10:03 AM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754909&skill=2020038348&session=7132275959"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:06 - 9:00 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754909&skill=2021278917&session=7131999171"
+              },
+              {
+                "code": "N72",
+                "name": "Angles as fractions of a circle",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:06 - 9:00 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754909&skill=2020040429&session=7131999171"
+              },
+              {
+                "code": "NCN",
+                "name": "Measure angles with a protractor",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:06 - 9:00 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754909&skill=2000025241&session=7131999171"
+              },
+              {
+                "code": "R9K",
+                "name": "Draw angles with a protractor",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 6:10 - 7:25 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754909&skill=2020039473&session=7130852510"
+              },
+              {
+                "code": "EMG",
+                "name": "Classify quadrilaterals",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 6:10 - 7:25 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754909&skill=2021279617&session=7130852510"
+              },
+              {
+                "code": "VJY",
+                "name": "Adjacent angles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 6:10 - 7:25 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754909&skill=2002022039&session=7130852510"
+              },
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 6:10 - 7:25 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754909&skill=2020023637&session=7130852510"
+              },
+              {
+                "code": "MHU",
+                "name": "Angles greater than, less than, or equal to a right angle",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 6:10 - 7:25 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754909&skill=2020038496&session=7130852510"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:48.672Z",
+            "approximate": false,
+            "practice": [
+              "JL7",
+              "HTH",
+              "UGT",
+              "YUA",
+              "Z2F",
+              "Q68",
+              "N72",
+              "NCN",
+              "CKN",
+              "XTL",
+              "58M",
+              "RRM",
+              "9MJ",
+              "R9K",
+              "EMG",
+              "VRW",
+              "VJY",
+              "SQF",
+              "PTK",
+              "82N",
+              "GHH",
+              "MWS",
+              "GMP",
+              "MHU",
+              "WNG",
+              "DSU"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Mario": {
+          "ixl": {
+            "count": 4,
+            "skills": [
+              {
+                "code": "SQF",
+                "name": "Draw lines of symmetry",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:04 - 8:48 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755406&skill=2020017636&session=7131627154"
+              },
+              {
+                "code": "PCS",
+                "name": "Find equivalent fractions using multiplication",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 8:04 - 8:48 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755406&skill=2020443117&session=7131627154"
+              },
+              {
+                "code": "UQV",
+                "name": "Angles of 90, 180, 270, and 360 degrees",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:43 - 4:49 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755406&skill=2000025240&session=7131232411"
+              },
+              {
+                "code": "UGT",
+                "name": "Identify trapezoids",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 4:27 - 4:32 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755406&skill=2021278917&session=7131000358"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:50.929Z",
+            "approximate": false,
+            "practice": [
+              "CKN",
+              "DSU",
+              "MWS",
+              "YUA",
+              "SQF",
+              "PCS",
+              "Z2F",
+              "Q68",
+              "UQV",
+              "PTK",
+              "UGT"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Mia": {
+          "ixl": {
+            "count": 1,
+            "skills": [
+              {
+                "code": "7QK",
+                "name": "Acute, obtuse, and right triangles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 9:08 - 9:15 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754296&skill=2007001190&session=7131058665"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:53.793Z",
+            "approximate": false,
+            "practice": [
+              "PTK",
+              "RRM",
+              "CKN",
+              "GFA",
+              "EMG",
+              "58M",
+              "TQR",
+              "UGT",
+              "7QK"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Richard": {
+          "ixl": {
+            "count": 2,
+            "skills": [
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 2:36 - 2:46 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755442&skill=2020023637&session=7130717070"
+              },
+              {
+                "code": "W6Z",
+                "name": "Acute, right, and obtuse angles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 2:36 - 2:46 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755442&skill=2020038349&session=7130717070"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:56.369Z",
+            "approximate": false,
+            "practice": [
+              "UEW",
+              "PTK",
+              "UQV",
+              "GHH",
+              "W6Z"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Samara": {
+          "ixl": {
+            "count": 2,
+            "skills": [
+              {
+                "code": "82N",
+                "name": "Identify the equivalent fraction",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 8:49 - 8:54 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755420&skill=2020038360&session=7131084653"
+              },
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "WEDNESDAY, DECEMBER 16, 2026 | 8:49 - 8:54 PM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226755420&skill=2020023637&session=7131084653"
+              }
+            ],
+            "read_at": "2026-12-17T20:04:58.392Z",
+            "approximate": false,
+            "practice": [
+              "82N",
+              "NCN",
+              "GHH"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        },
+        "Wilber": {
+          "ixl": {
+            "count": 4,
+            "skills": [
+              {
+                "code": "GHH",
+                "name": "Identify rectangles",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 9:54 - 10:06 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754401&skill=2020023637&session=7132590946"
+              },
+              {
+                "code": "YHL",
+                "name": "Match fractions to models",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:49 - 8:43 AM",
+                "boundary": false,
+                "label": "no icon",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754401&skill=2000001850&session=7131602060"
+              },
+              {
+                "code": "DJ9",
+                "name": "Identify parallelograms",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:49 - 8:43 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754401&skill=2020023630&session=7131602060"
+              },
+              {
+                "code": "9EU",
+                "name": "Write an improper fraction as a sum of fractions",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 7:49 - 8:43 AM",
+                "boundary": false,
+                "label": "suggested",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226754401&skill=2020038279&session=7131602060"
+              }
+            ],
+            "read_at": "2026-12-17T20:05:08.794Z",
+            "approximate": false,
+            "practice": [
+              "GHH",
+              "82N",
+              "MWS",
+              "TQR",
+              "RRM",
+              "UGT",
+              "YHL",
+              "CKN",
+              "EMG",
+              "L8P",
+              "PTK",
+              "GMP",
+              "MHU",
+              "8VQ",
+              "58M",
+              "N2Z",
+              "UEW",
+              "E83",
+              "DJ9",
+              "9EU"
+            ],
+            "complete": true,
+            "window_start": "2026-12-16T14:30:00-06:00"
+          }
+        }
+      }
+    },
+    "label_read_at": "2026-12-17T20:06:28.011Z"
+  }
 }
