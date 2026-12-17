@@ -376,5 +376,73 @@
   "note": "Math lesson report, Dec 16 snapshot. Completed includes not passed; same lesson retries count once.",
   "read_at_4B": "2026-12-16T14:15:52-06:00",
   "read_at_4C": "2026-12-16T14:15:52-06:00",
-  "logan_checked_at": "2026-12-16T13:43:09-06:00"
+  "logan_checked_at": "2026-12-16T13:43:09-06:00",
+  "snapshot_2026_12_17_4C": {
+    "checked_at": "2026-12-17T10:14:00-06:00",
+    "date": "2026-12-17",
+    "subject": "Math",
+    "source": "i-Ready (My Path)",
+    "results": {
+      "Ailyn": {
+        "lesson": "Practice: Tell and Write Time",
+        "status": "Not Passed",
+        "score_percent": 50
+      },
+      "Alia": {
+        "lesson": "Decimals on a Number Line",
+        "status": "Passed",
+        "score_percent": 67
+      },
+      "Anthony": {
+        "lesson": "Practice: Division & Subtraction Word Problems, 2nd attempt",
+        "status": "Passed",
+        "score_percent": 71
+      },
+      "Ariel": {
+        "lesson": "Add To and Put Together Word Problems",
+        "status": "Passed",
+        "score_percent": 67
+      },
+      "Deyverson": {
+        "lesson": "Multiply a Fraction by a Whole Number",
+        "status": "Passed",
+        "score_percent": 100
+      },
+      "Genesis": {
+        "lesson": "Practice: Division & Subtraction Word Problems",
+        "status": "Not Passed",
+        "score_percent": 57
+      },
+      "Javier": {
+        "lesson": "Multiplicative Comparison Word Problems, Part 2",
+        "status": "Passed",
+        "score_percent": 71
+      },
+      "Mia": {
+        "lesson": "Build Teen Numbers",
+        "status": "Passed",
+        "score_percent": 100
+      },
+      "Richard": {
+        "lesson": "Multiply by Multiples of 10",
+        "status": "Passed",
+        "score_percent": 100
+      },
+      "Samara": {
+        "lesson": "Understand Division, Part 1",
+        "status": "Passed",
+        "score_percent": 100
+      }
+    },
+    "no_completion": [
+      "Aaron",
+      "Adriana",
+      "David",
+      "Dulce",
+      "Jorge",
+      "Mario",
+      "Wilber"
+    ],
+    "reading_completions": 0
+  }
 }
