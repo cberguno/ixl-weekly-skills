@@ -5337,16 +5337,18 @@
       "4B": {
         "Allison": {
           "count": 0,
-          "status": "red",
+          "status": "unknown",
           "minutes": 0,
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [],
+          "skills": []
         },
         "Andres Castillo": {
-          "count": 11,
-          "status": "green",
+          "count": 1,
+          "status": "unknown",
           "minutes": 107,
           "under": 21,
           "skills_practiced": [
@@ -5538,7 +5540,63 @@
             }
           ],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models"
+            },
+            {
+              "code": "XLR",
+              "name": "Multiply a two-digit number by a multiple of ten"
+            }
+          ],
+          "skills": [
+            {
+              "code": "HZX",
+              "name": "Multiply 1-digit numbers by 2-digit numbers using area models"
+            }
+          ]
         },
         "Anyelin": {
           "count": 0,
@@ -5547,10 +5605,12 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [],
+          "skills": []
         },
         "Arturo": {
-          "count": 4,
+          "count": 3,
           "status": "green",
           "minutes": 25,
           "under": 2,
@@ -5593,11 +5653,35 @@
             }
           ],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number"
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction"
+            }
+          ],
+          "skills": [
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees"
+            }
+          ]
         },
         "Cesar": {
-          "count": 1,
-          "status": "red",
+          "count": 0,
+          "status": "unknown",
           "minutes": 12,
           "under": 2,
           "skills_practiced": [
@@ -5639,25 +5723,63 @@
             }
           ],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "Z2H",
+              "name": "Create figures with a given area"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12"
+            },
+            {
+              "code": "5C6",
+              "name": "Add one-digit numbers - sums to 20"
+            },
+            {
+              "code": "YYA",
+              "name": "Which customary unit is appropriate?"
+            }
+          ],
+          "skills": []
         },
         "Christopher": {
-          "count": 0,
+          "count": 1,
           "status": "red",
           "minutes": 0,
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [],
+          "skills": [
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions"
+            }
+          ]
         },
         "Cruz": {
-          "count": 0,
-          "status": "red",
+          "count": 1,
+          "status": "unknown",
           "minutes": 0,
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "GHH",
+              "name": "Identify rectangles"
+            }
+          ],
+          "skills": [
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms"
+            }
+          ]
         },
         "Deyberson": {
           "count": 0,
@@ -5666,11 +5788,13 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [],
+          "skills": []
         },
         "Joshua": {
-          "count": 2,
-          "status": "green",
+          "count": 0,
+          "status": "unknown",
           "minutes": 55,
           "under": 0,
           "skills_practiced": [
@@ -5688,20 +5812,50 @@
             }
           ],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12"
+            },
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model"
+            }
+          ],
+          "skills": []
         },
         "Josiah": {
-          "count": 0,
-          "status": "red",
+          "count": 2,
+          "status": "green",
           "minutes": 0,
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [],
+          "skills": [
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions"
+            }
+          ]
         },
         "Logan": {
-          "count": 1,
-          "status": "red",
+          "count": 2,
+          "status": "green",
           "minutes": 1,
           "under": 2,
           "skills_practiced": [
@@ -5725,11 +5879,35 @@
             }
           ],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "SQF",
+              "name": "Draw lines of symmetry"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle"
+            }
+          ],
+          "skills": [
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12"
+            },
+            {
+              "code": "CKN",
+              "name": "Pick all the names for a quadrilateral"
+            }
+          ]
         },
         "Luis": {
-          "count": 2,
-          "status": "green",
+          "count": 0,
+          "status": "unknown",
           "minutes": 15,
           "under": 2,
           "skills_practiced": [
@@ -5771,37 +5949,77 @@
             }
           ],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [],
+          "skills": []
         },
         "Melina": {
           "count": 0,
-          "status": "red",
+          "status": "unknown",
           "minutes": 0,
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers"
+            }
+          ],
+          "skills": []
         },
         "Nicole": {
           "count": 0,
-          "status": "red",
+          "status": "unknown",
           "minutes": 0,
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle"
+            },
+            {
+              "code": "MRF",
+              "name": "Name the two-dimensional shape"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees"
+            }
+          ],
+          "skills": []
         },
         "Scarlett": {
-          "count": 0,
-          "status": "red",
+          "count": 1,
+          "status": "unknown",
           "minutes": 0,
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "9M3",
+              "name": "Multiply 1-digit numbers by larger numbers"
+            },
+            {
+              "code": "CNC",
+              "name": "Add, subtract, multiply, and divide"
+            }
+          ],
+          "skills": [
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12"
+            }
+          ]
         },
         "Yareli": {
-          "count": 2,
+          "count": 3,
           "status": "green",
           "minutes": 21,
           "under": 1,
@@ -5832,7 +6050,31 @@
             }
           ],
           "boundary": [],
-          "missing": false
+          "missing": false,
+          "unknown": [
+            {
+              "code": "RG2",
+              "name": "Add two multi-digit numbers"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles"
+            }
+          ],
+          "skills": [
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines"
+            }
+          ]
         }
       },
       "4C": {
