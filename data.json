@@ -5342,6 +5342,7 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
+          "session_times": [],
           "missing": false
         },
         "Andres Castillo": {
@@ -5356,7 +5357,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "5 min"
+                "5 min in Thursday, December 17, 2026 | 8:06 - 8:17 AM"
               ]
             },
             {
@@ -5365,7 +5366,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "3 min"
+                "3 min in Thursday, December 17, 2026 | 8:06 - 8:17 AM"
               ]
             },
             {
@@ -5374,7 +5375,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "15 min"
+                "15 min in Wednesday, December 16, 2026 | 10:04 - 10:30 PM"
               ]
             },
             {
@@ -5383,7 +5384,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "9 min"
+                "9 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
               ]
             },
             {
@@ -5392,7 +5393,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "6 min"
+                "6 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
               ]
             },
             {
@@ -5401,7 +5402,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "6 min"
+                "6 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
               ]
             },
             {
@@ -5410,7 +5411,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "2 min"
+                "2 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
               ]
             },
             {
@@ -5419,7 +5420,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "24 min"
+                "24 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
               ]
             },
             {
@@ -5428,7 +5429,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "22 min"
+                "22 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
               ]
             },
             {
@@ -5437,7 +5438,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "11 min"
+                "11 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
               ]
             },
             {
@@ -5446,11 +5447,16 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "2 min"
+                "2 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
               ]
             }
           ],
           "boundary": [],
+          "session_times": [
+            "Thursday, December 17, 2026 | 8:06 - 8:17 AM",
+            "Wednesday, December 16, 2026 | 10:04 - 10:30 PM",
+            "Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
+          ],
           "missing": false
         },
         "Anyelin": {
@@ -5460,6 +5466,7 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
+          "session_times": [],
           "missing": false
         },
         "Arturo": {
@@ -5474,7 +5481,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "6 min"
+                "6 min in Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
               ]
             },
             {
@@ -5483,7 +5490,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "2 min"
+                "2 min in Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
               ]
             },
             {
@@ -5492,7 +5499,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "6 min"
+                "6 min in Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
               ]
             },
             {
@@ -5501,11 +5508,14 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "11 min"
+                "11 min in Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
               ]
             }
           ],
           "boundary": [],
+          "session_times": [
+            "Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
+          ],
           "missing": false
         },
         "Cesar": {
@@ -5520,11 +5530,14 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "3 min"
+                "3 min in Wednesday, December 16, 2026 | 4:51 - 5:10 PM"
               ]
             }
           ],
           "boundary": [],
+          "session_times": [
+            "Wednesday, December 16, 2026 | 4:51 - 5:10 PM"
+          ],
           "missing": false
         },
         "Christopher": {
@@ -5534,6 +5547,7 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
+          "session_times": [],
           "missing": false
         },
         "Cruz": {
@@ -5543,6 +5557,7 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
+          "session_times": [],
           "missing": false
         },
         "Deyberson": {
@@ -5554,6 +5569,7 @@
           "boundary": [
             "A skill session 2:08–2:49 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
           ],
+          "session_times": [],
           "missing": false
         },
         "Joshua": {
@@ -5568,7 +5584,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "53 min"
+                "53 min in Wednesday, December 16, 2026 | 9:20 - 10:47 PM"
               ]
             },
             {
@@ -5577,11 +5593,14 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "2 min"
+                "2 min in Wednesday, December 16, 2026 | 9:20 - 10:47 PM"
               ]
             }
           ],
           "boundary": [],
+          "session_times": [
+            "Wednesday, December 16, 2026 | 9:20 - 10:47 PM"
+          ],
           "missing": false
         },
         "Josiah": {
@@ -5591,6 +5610,7 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
+          "session_times": [],
           "missing": false
         },
         "Logan": {
@@ -5605,11 +5625,14 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "<1 min"
+                "<1 min in Wednesday, December 16, 2026 | 3:53 - 3:56 PM"
               ]
             }
           ],
           "boundary": [],
+          "session_times": [
+            "Wednesday, December 16, 2026 | 3:53 - 3:56 PM"
+          ],
           "missing": false
         },
         "Luis": {
@@ -5624,7 +5647,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "2 min"
+                "2 min in Wednesday, December 16, 2026 | 4:06 - 4:28 PM"
               ]
             },
             {
@@ -5633,7 +5656,7 @@
               "eligibility": "eligibility unknown, not counted",
               "mastered": true,
               "mastery_minutes": [
-                "3 min"
+                "3 min in Wednesday, December 16, 2026 | 4:06 - 4:28 PM"
               ]
             },
             {
@@ -5642,7 +5665,7 @@
               "eligibility": "eligibility unknown, not counted",
               "mastered": true,
               "mastery_minutes": [
-                "1 min"
+                "1 min in Wednesday, December 16, 2026 | 4:06 - 4:28 PM"
               ]
             },
             {
@@ -5651,7 +5674,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "9 min"
+                "9 min in Wednesday, December 16, 2026 | 4:06 - 4:28 PM"
               ]
             },
             {
@@ -5660,11 +5683,15 @@
               "eligibility": "eligibility unknown, not counted",
               "mastered": true,
               "mastery_minutes": [
-                "<1 min"
+                "<1 min in Wednesday, December 16, 2026 | 4:03 - 4:04 PM"
               ]
             }
           ],
           "boundary": [],
+          "session_times": [
+            "Wednesday, December 16, 2026 | 4:06 - 4:28 PM",
+            "Wednesday, December 16, 2026 | 4:03 - 4:04 PM"
+          ],
           "missing": false
         },
         "Melina": {
@@ -5676,6 +5703,7 @@
           "boundary": [
             "A skill session 2:17–2:31 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
           ],
+          "session_times": [],
           "missing": false
         },
         "Nicole": {
@@ -5685,6 +5713,7 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [],
+          "session_times": [],
           "missing": false
         },
         "Scarlett": {
@@ -5696,6 +5725,7 @@
           "boundary": [
             "A skill session 2:16–2:33 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
           ],
+          "session_times": [],
           "missing": false
         },
         "Yareli": {
@@ -5710,7 +5740,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "4 min"
+                "4 min in Wednesday, December 16, 2026 | 6:38 - 7:03 PM"
               ]
             },
             {
@@ -5719,7 +5749,7 @@
               "eligibility": "dashboard or recommendation",
               "mastered": true,
               "mastery_minutes": [
-                "5 min"
+                "5 min in Wednesday, December 16, 2026 | 6:38 - 7:03 PM"
               ]
             },
             {
@@ -5728,12 +5758,15 @@
               "eligibility": "eligibility unknown, not counted",
               "mastered": true,
               "mastery_minutes": [
-                "12 min"
+                "12 min in Wednesday, December 16, 2026 | 6:38 - 7:03 PM"
               ]
             }
           ],
           "boundary": [
             "A skill session 2:18–2:31 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
+          ],
+          "session_times": [
+            "Wednesday, December 16, 2026 | 6:38 - 7:03 PM"
           ],
           "missing": false
         }
