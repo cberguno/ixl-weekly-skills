@@ -378,7 +378,7 @@
   "read_at_4C": "2026-12-16T14:15:52-06:00",
   "logan_checked_at": "2026-12-16T13:43:09-06:00",
   "snapshot_2026_12_17_4C": {
-    "checked_at": "2026-12-17T10:34:00-06:00",
+    "checked_at": "2026-12-17T10:36:00-06:00",
     "date": "2026-12-17",
     "subject": "Math",
     "source": "i-Ready (My Path)",
@@ -424,7 +424,12 @@
       "Javier": {
         "lesson": "Multiplicative Comparison Word Problems, Part 2",
         "status": "Passed",
-        "score_percent": 71
+        "score_percent": 71,
+        "second_lesson": {
+          "lesson": "Practice: Multiplicative Comparison Problems",
+          "status": "Passed",
+          "score_percent": 86
+        }
       },
       "Mia": {
         "lesson": "Build Teen Numbers",
