@@ -10449,13 +10449,25 @@
         },
         "Nicole": {
           "ixl": {
-            "count": 0,
-            "skills": [],
-            "read_at": "2026-12-17T20:05:34.653Z",
+            "count": 1,
+            "skills": [
+              {
+                "code": "FW9",
+                "name": "Multiplication facts to 12",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 2:11 - 2:37 PM",
+                "boundary": false,
+                "label": "eligibility unverified",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788657&skill=2000025130&session=7134074557",
+                "questions": 29,
+                "peak": 100
+              }
+            ],
+            "read_at": "2026-12-17T20:37:57.200Z",
             "approximate": false,
             "practice": [],
             "complete": true,
-            "window_start": "2026-12-16T14:30:00-06:00"
+            "window_start": "2026-12-16T14:30:00-06:00",
+            "card_read_label": "Read 2:37 p.m."
           }
         },
         "Joshua": {
@@ -10517,9 +10529,20 @@
         },
         "Allison": {
           "ixl": {
-            "count": 0,
-            "skills": [],
-            "read_at": "2026-12-17T20:05:38.685Z",
+            "count": 1,
+            "skills": [
+              {
+                "code": "FW9",
+                "name": "Multiplication facts to 12",
+                "session": "THURSDAY, DECEMBER 17, 2026 | 1:54 - 2:37 PM",
+                "boundary": false,
+                "label": "eligibility unverified",
+                "link": "https://www.ixl.com/analytics/questions-log?teacherId=226751003#student=226788661&skill=2000025130&session=7134483489",
+                "questions": 31,
+                "peak": 100
+              }
+            ],
+            "read_at": "2026-12-17T20:37:51.314Z",
             "approximate": false,
             "practice": [
               "HZX",
@@ -10527,7 +10550,8 @@
               "YHL"
             ],
             "complete": true,
-            "window_start": "2026-12-16T14:30:00-06:00"
+            "window_start": "2026-12-16T14:30:00-06:00",
+            "card_read_label": "Read 2:37 p.m."
           }
         },
         "Luis": {
