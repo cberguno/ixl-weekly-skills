@@ -378,7 +378,7 @@
   "read_at_4C": "2026-12-16T14:15:52-06:00",
   "logan_checked_at": "2026-12-16T13:43:09-06:00",
   "snapshot_2026_12_17_4C": {
-    "checked_at": "2026-12-17T10:36:00-06:00",
+    "checked_at": "2026-12-17T10:39:00-06:00",
     "date": "2026-12-17",
     "subject": "Math",
     "source": "i-Ready (My Path)",
@@ -478,24 +478,28 @@
       },
       "Aaron": {
         "lesson": "Break Apart a Number to Multiply Part 2",
-        "status": "Not Passed",
-        "score_percent": 57,
-        "attempt_in_progress": "Second attempt in progress"
+        "status": "Passed",
+        "score_percent": 100,
+        "attempt_in_progress": null,
+        "attempt_label": "Second attempt passed; first attempt not passed, 57%"
       },
       "Adriana": {
         "lesson": "Division Word Problems Part 1",
         "status": "Passed",
         "score_percent": 86
+      },
+      "Jorge": {
+        "lesson": "Practice: Multiply Two-Digit Numbers",
+        "status": "Passed",
+        "score_percent": 92
       }
     },
     "no_completion": [
-      "Dulce",
-      "Jorge"
+      "Dulce"
     ],
     "reading_completions": 0,
     "in_progress": {
-      "Dulce": "Math lesson in progress",
-      "Jorge": "Math lesson in progress; reading second attempt in progress"
+      "Dulce": "Math lesson in progress"
     }
   }
 }
