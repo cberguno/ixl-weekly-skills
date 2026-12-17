@@ -1,27 +1,22 @@
 {
-  "refreshed_at": "2026-12-16T20:14:00Z",
-  "start": "Friday Dec 11, 2026, 3:00 p.m. (approximate; IXL displayed time zone unverified)",
-  "end": "December 16, 2026, sequential IXL snapshot through 2:14 p.m. Central",
+  "refreshed_at": "2026-12-17T07:10:55-06:00",
+  "start": "December 11, 2026 at 3:00 p.m.",
+  "end": "December 18, 2026 at 3:00 p.m.",
   "classes": {
     "4B": {
       "Allison": {
-        "mastery_observed_unclassified": 4,
-        "mastery_labels": {
-          "assigned": 2,
-          "recommended": 2,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 189,
-        "practice_minutes": 29,
-        "practice_under_minute_sessions": 2,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
+        "unavailable": true,
+        "mastery_observed_unclassified": null,
+        "mastery_labels": null,
+        "practice_questions": null,
+        "practice_minutes": null,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null,
         "session_marker_counts": {
-          "S": 2,
-          "F": 2,
+          "S": 0,
+          "F": 0,
           "SF": 0,
           "U": 0
         },
@@ -29,53 +24,113 @@
         "unread_skills": []
       },
       "Andres Castillo": {
-        "mastery_observed_unclassified": 5,
+        "mastery_observed_unclassified": 16,
         "mastery_labels": {
-          "assigned": 2,
+          "assigned": 1,
           "recommended": 0,
           "both": 0,
-          "no_icon": 3,
-          "unread": 0
+          "no_icon": 0,
+          "unread": 15
         },
-        "practice_questions": 242,
-        "practice_minutes": 86,
-        "practice_under_minute_sessions": 3,
+        "practice_questions": 845,
+        "practice_minutes": 192,
+        "practice_under_minute_sessions": 24,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 2,
+          "S": 1,
           "F": 0,
           "SF": 0,
-          "U": 3
+          "U": 0
         },
-        "unmarked_skills": [
+        "unmarked_skills": [],
+        "unread_skills": [
           {
-            "code": "XLR",
+            "grade": "IXL",
+            "name": "Identify trapezoids",
+            "code": "UGT"
+          },
+          {
+            "grade": "IXL",
+            "name": "Estimate angle measurements",
+            "code": "LUJ"
+          },
+          {
+            "grade": "IXL",
+            "name": "Decompose fractions into unit fractions using models",
+            "code": "QG2"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify perpendicular lines",
+            "code": "PMT"
+          },
+          {
+            "grade": "IXL",
+            "name": "Classify quadrilaterals",
+            "code": "EMG"
+          },
+          {
+            "grade": "IXL",
+            "name": "Find equivalent fractions using area models: one model",
+            "code": "TQR"
+          },
+          {
+            "grade": "IXL",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "code": "MLC"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify parallel lines",
+            "code": "SDQ"
+          },
+          {
+            "grade": "IXL",
+            "name": "Multiplication facts to 12",
+            "code": "FW9"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify parallelograms",
+            "code": "DJ9"
+          },
+          {
+            "grade": "IXL",
+            "name": "Find equivalent fractions using area models: two models",
+            "code": "BXV"
+          },
+          {
+            "grade": "IXL",
             "name": "Multiply a two-digit number by a multiple of ten",
-            "grade": "No icon"
+            "code": "XLR"
           },
           {
-            "code": "S7Y",
+            "grade": "IXL",
             "name": "Compare area and perimeter of rectangles and squares",
-            "grade": "No icon"
+            "code": "S7Y"
           },
           {
-            "code": "HLW",
+            "grade": "IXL",
+            "name": "Find equivalent fractions using multiplication",
+            "code": "PCS"
+          },
+          {
+            "grade": "IXL",
             "name": "Perimeter of polygons",
-            "grade": "No icon"
+            "code": "HLW"
           }
-        ],
-        "unread_skills": []
+        ]
       },
       "Anyelin": {
         "mastery_observed_unclassified": 7,
         "mastery_labels": {
-          "assigned": 5,
+          "assigned": 0,
           "recommended": 0,
           "both": 0,
-          "no_icon": 2,
-          "unread": 0
+          "no_icon": 1,
+          "unread": 6
         },
         "practice_questions": 371,
         "practice_minutes": 105,
@@ -84,141 +139,290 @@
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 5,
+          "S": 0,
           "F": 0,
           "SF": 0,
-          "U": 2
+          "U": 1
         },
         "unmarked_skills": [
           {
-            "code": "RG2",
+            "grade": "IXL",
             "name": "Add two multi-digit numbers",
-            "grade": "No icon"
-          },
-          {
-            "code": "9ZN",
-            "name": "Multiply a two-digit number by a multiple of ten II",
-            "grade": "No icon"
+            "code": "RG2"
           }
         ],
-        "unread_skills": []
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Multiply a two-digit number by a multiple of ten II",
+            "code": "9ZN"
+          },
+          {
+            "grade": "IXL",
+            "name": "Points, lines, line segments, rays, and angles",
+            "code": "9MK"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify parallel lines",
+            "code": "SDQ"
+          },
+          {
+            "grade": "IXL",
+            "name": "Acute, right, and obtuse angles",
+            "code": "W6Z"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify lines of symmetry",
+            "code": "9FD"
+          },
+          {
+            "grade": "IXL",
+            "name": "Acute, obtuse, and right triangles",
+            "code": "7QK"
+          }
+        ]
       },
       "Arturo": {
-        "mastery_observed_unclassified": 7,
-        "mastery_labels": {
-          "assigned": 7,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 269,
-        "practice_minutes": 43,
-        "practice_under_minute_sessions": 1,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 7,
-          "F": 0,
-          "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": [],
-        "unread_skills": []
-      },
-      "Cesar": {
-        "mastery_observed_unclassified": 9,
-        "mastery_labels": {
-          "assigned": 2,
-          "recommended": 3,
-          "both": 0,
-          "no_icon": 4,
-          "unread": 0
-        },
-        "practice_questions": 357,
-        "practice_minutes": 65,
-        "practice_under_minute_sessions": 8,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 2,
-          "F": 3,
-          "SF": 0,
-          "U": 4
-        },
-        "unmarked_skills": [
-          {
-            "code": "5C6",
-            "name": "Add one-digit numbers - sums to 20",
-            "grade": "No icon"
-          },
-          {
-            "code": "FPM",
-            "name": "Which metric unit is appropriate?",
-            "grade": "No icon"
-          },
-          {
-            "code": "UHZ",
-            "name": "Multiplication facts to 10",
-            "grade": "No icon"
-          },
-          {
-            "code": "YFU",
-            "name": "Division facts to 10",
-            "grade": "No icon"
-          }
-        ],
-        "unread_skills": []
-      },
-      "Christopher": {
-        "mastery_observed_unclassified": 4,
-        "mastery_labels": {
-          "assigned": 4,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 235,
-        "practice_minutes": 31,
-        "practice_under_minute_sessions": 8,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 4,
-          "F": 0,
-          "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": [],
-        "unread_skills": []
-      },
-      "Cruz": {
-        "mastery_observed_unclassified": 4,
+        "mastery_observed_unclassified": 12,
         "mastery_labels": {
           "assigned": 3,
-          "recommended": 1,
+          "recommended": 0,
           "both": 0,
           "no_icon": 0,
-          "unread": 0
+          "unread": 9
         },
-        "practice_questions": 450,
-        "practice_minutes": 67,
-        "practice_under_minute_sessions": 2,
+        "practice_questions": 485,
+        "practice_minutes": 73,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
           "S": 3,
-          "F": 1,
+          "F": 0,
           "SF": 0,
           "U": 0
         },
         "unmarked_skills": [],
-        "unread_skills": []
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "code": "MLC"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify the equivalent fraction",
+            "code": "82N"
+          },
+          {
+            "grade": "IXL",
+            "name": "Find equivalent fractions using area models: one model",
+            "code": "TQR"
+          },
+          {
+            "grade": "IXL",
+            "name": "Acute, obtuse, and right triangles",
+            "code": "7QK"
+          },
+          {
+            "grade": "IXL",
+            "name": "Acute, right, and obtuse angles",
+            "code": "W6Z"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify lines of symmetry",
+            "code": "9FD"
+          },
+          {
+            "grade": "IXL",
+            "name": "Points, lines, line segments, rays, and angles",
+            "code": "9MK"
+          },
+          {
+            "grade": "IXL",
+            "name": "Measure angles with a protractor",
+            "code": "NCN"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify perpendicular lines",
+            "code": "PMT"
+          }
+        ]
+      },
+      "Cesar": {
+        "mastery_observed_unclassified": 11,
+        "mastery_labels": {
+          "assigned": 0,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 0,
+          "unread": 11
+        },
+        "practice_questions": 438,
+        "practice_minutes": 81,
+        "practice_under_minute_sessions": 13,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 0,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Create figures with a given area",
+            "code": "Z2H"
+          },
+          {
+            "grade": "IXL",
+            "name": "Multiplication facts to 12",
+            "code": "FW9"
+          },
+          {
+            "grade": "IXL",
+            "name": "Add one-digit numbers - sums to 20",
+            "code": "5C6"
+          },
+          {
+            "grade": "IXL",
+            "name": "Which customary unit is appropriate?",
+            "code": "YYA"
+          },
+          {
+            "grade": "IXL",
+            "name": "Which metric unit is appropriate?",
+            "code": "FPM"
+          },
+          {
+            "grade": "IXL",
+            "name": "Multiplication facts to 10: find the missing factor",
+            "code": "NLU"
+          },
+          {
+            "grade": "IXL",
+            "name": "Multiplication facts to 10",
+            "code": "UHZ"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify lines of symmetry",
+            "code": "9FD"
+          },
+          {
+            "grade": "IXL",
+            "name": "Angles as fractions of a circle",
+            "code": "N72"
+          },
+          {
+            "grade": "IXL",
+            "name": "Division facts to 10",
+            "code": "YFU"
+          },
+          {
+            "grade": "IXL",
+            "name": "Draw lines of symmetry",
+            "code": "SQF"
+          }
+        ]
+      },
+      "Christopher": {
+        "mastery_observed_unclassified": 5,
+        "mastery_labels": {
+          "assigned": 1,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 0,
+          "unread": 4
+        },
+        "practice_questions": 267,
+        "practice_minutes": 45,
+        "practice_under_minute_sessions": 7,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 1,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Estimate sums, differences, products, and quotients: word problems",
+            "code": "CRD"
+          },
+          {
+            "grade": "IXL",
+            "name": "Angles of 90, 180, 270, and 360 degrees",
+            "code": "UQV"
+          },
+          {
+            "grade": "IXL",
+            "name": "Acute, obtuse, and right triangles",
+            "code": "7QK"
+          },
+          {
+            "grade": "IXL",
+            "name": "Draw angles with a protractor",
+            "code": "R9K"
+          }
+        ]
+      },
+      "Cruz": {
+        "mastery_observed_unclassified": 5,
+        "mastery_labels": {
+          "assigned": 1,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 0,
+          "unread": 4
+        },
+        "practice_questions": 541,
+        "practice_minutes": 75,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 1,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Identify rectangles",
+            "code": "GHH"
+          },
+          {
+            "grade": "IXL",
+            "name": "Spheres",
+            "code": "WHV"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify parallel lines",
+            "code": "SDQ"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify perpendicular lines",
+            "code": "PMT"
+          }
+        ]
       },
       "Deyberson": {
         "mastery_observed_unclassified": 0,
@@ -229,8 +433,8 @@
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 325,
-        "practice_minutes": 74,
+        "practice_questions": 441,
+        "practice_minutes": 98,
         "practice_under_minute_sessions": 7,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -245,210 +449,16 @@
         "unread_skills": []
       },
       "Joshua": {
-        "mastery_observed_unclassified": 5,
-        "mastery_labels": {
-          "assigned": 2,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 3,
-          "unread": 0
-        },
-        "practice_questions": 172,
-        "practice_minutes": 47,
-        "practice_under_minute_sessions": 3,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 2,
-          "F": 0,
-          "SF": 0,
-          "U": 3
-        },
-        "unmarked_skills": [
-          {
-            "code": "TRN",
-            "name": "Parallel and intersecting lines",
-            "grade": "No icon"
-          },
-          {
-            "code": "JL7",
-            "name": "Parallel, perpendicular, and intersecting lines",
-            "grade": "No icon"
-          },
-          {
-            "code": "LUJ",
-            "name": "Estimate angle measurements",
-            "grade": "No icon"
-          }
-        ],
-        "unread_skills": []
-      },
-      "Josiah": {
         "mastery_observed_unclassified": 7,
         "mastery_labels": {
-          "assigned": 6,
+          "assigned": 2,
           "recommended": 0,
           "both": 0,
           "no_icon": 1,
-          "unread": 0
+          "unread": 4
         },
-        "practice_questions": 268,
-        "practice_minutes": 91,
-        "practice_under_minute_sessions": 3,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 6,
-          "F": 0,
-          "SF": 0,
-          "U": 1
-        },
-        "unmarked_skills": [
-          {
-            "code": "58M",
-            "name": "Parallel sides in quadrilaterals",
-            "grade": "No icon"
-          }
-        ],
-        "unread_skills": []
-      },
-      "Logan": {
-        "mastery_observed_unclassified": 11,
-        "mastery_labels": {
-          "assigned": 9,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 2,
-          "unread": 0
-        },
-        "practice_questions": 419,
-        "practice_minutes": 99,
-        "practice_under_minute_sessions": 3,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 9,
-          "F": 0,
-          "SF": 0,
-          "U": 2
-        },
-        "unmarked_skills": [
-          {
-            "code": "XAE",
-            "name": "Identify rectangles",
-            "grade": "No icon"
-          },
-          {
-            "code": "59D",
-            "name": "Measuring angles: review",
-            "grade": "No icon"
-          }
-        ],
-        "unread_skills": []
-      },
-      "Luis": {
-        "mastery_observed_unclassified": 7,
-        "mastery_labels": {
-          "assigned": 6,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 1,
-          "unread": 0
-        },
-        "practice_questions": 246,
-        "practice_minutes": 109,
-        "practice_under_minute_sessions": 3,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 6,
-          "F": 0,
-          "SF": 0,
-          "U": 1
-        },
-        "unmarked_skills": [
-          {
-            "code": "TRN",
-            "name": "Parallel and intersecting lines",
-            "grade": "No icon"
-          }
-        ],
-        "unread_skills": []
-      },
-      "Melina": {
-        "mastery_observed_unclassified": 4,
-        "mastery_labels": {
-          "assigned": 2,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 2,
-          "unread": 0
-        },
-        "practice_questions": 125,
-        "practice_minutes": 89,
-        "practice_under_minute_sessions": 0,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 2,
-          "F": 0,
-          "SF": 0,
-          "U": 2
-        },
-        "unmarked_skills": [
-          {
-            "code": "CNC",
-            "name": "Add, subtract, multiply, and divide",
-            "grade": "No icon"
-          },
-          {
-            "code": "EHT",
-            "name": "Subtract numbers up to three digits",
-            "grade": "No icon"
-          }
-        ],
-        "unread_skills": []
-      },
-      "Nicole": {
-        "mastery_observed_unclassified": 3,
-        "mastery_labels": {
-          "assigned": 3,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 0,
-          "unread": 0
-        },
-        "practice_questions": 163,
-        "practice_minutes": 34,
-        "practice_under_minute_sessions": 0,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 3,
-          "F": 0,
-          "SF": 0,
-          "U": 0
-        },
-        "unmarked_skills": [],
-        "unread_skills": []
-      },
-      "Scarlett": {
-        "mastery_observed_unclassified": 5,
-        "mastery_labels": {
-          "assigned": 2,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 3,
-          "unread": 0
-        },
-        "practice_questions": 172,
-        "practice_minutes": 113,
+        "practice_questions": 238,
+        "practice_minutes": 110,
         "practice_under_minute_sessions": 2,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
@@ -457,39 +467,50 @@
           "S": 2,
           "F": 0,
           "SF": 0,
-          "U": 3
+          "U": 1
         },
         "unmarked_skills": [
           {
-            "code": "CNC",
-            "name": "Add, subtract, multiply, and divide",
-            "grade": "No icon"
-          },
-          {
-            "code": "R95",
-            "name": "Division facts to 12",
-            "grade": "No icon"
-          },
-          {
-            "code": "WBM",
-            "name": "Review: Multiply a 2-digit number by a 2-digit number",
-            "grade": "No icon"
+            "grade": "IXL",
+            "name": "Parallel and intersecting lines",
+            "code": "TRN"
           }
         ],
-        "unread_skills": []
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Find equivalent fractions using area models: one model",
+            "code": "TQR"
+          },
+          {
+            "grade": "IXL",
+            "name": "Find equivalent fractions using area models: two models",
+            "code": "BXV"
+          },
+          {
+            "grade": "IXL",
+            "name": "Parallel, perpendicular, and intersecting lines",
+            "code": "JL7"
+          },
+          {
+            "grade": "IXL",
+            "name": "Estimate angle measurements",
+            "code": "LUJ"
+          }
+        ]
       },
-      "Yareli": {
-        "mastery_observed_unclassified": 4,
+      "Josiah": {
+        "mastery_observed_unclassified": 7,
         "mastery_labels": {
           "assigned": 2,
           "recommended": 0,
           "both": 0,
-          "no_icon": 2,
-          "unread": 0
+          "no_icon": 0,
+          "unread": 5
         },
-        "practice_questions": 319,
-        "practice_minutes": 99,
-        "practice_under_minute_sessions": 1,
+        "practice_questions": 308,
+        "practice_minutes": 103,
+        "practice_under_minute_sessions": 3,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
@@ -497,18 +518,300 @@
           "S": 2,
           "F": 0,
           "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Parallel sides in quadrilaterals",
+            "code": "58M"
+          },
+          {
+            "grade": "IXL",
+            "name": "Decompose fractions multiple ways",
+            "code": "UEW"
+          },
+          {
+            "grade": "IXL",
+            "name": "Multiply a two-digit number by a multiple of ten",
+            "code": "YJH"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify lines of symmetry",
+            "code": "9FD"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify perpendicular lines",
+            "code": "PMT"
+          }
+        ]
+      },
+      "Logan": {
+        "mastery_observed_unclassified": 13,
+        "mastery_labels": {
+          "assigned": 2,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 0,
+          "unread": 11
+        },
+        "practice_questions": 482,
+        "practice_minutes": 111,
+        "practice_under_minute_sessions": 5,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 2,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Draw lines of symmetry",
+            "code": "SQF"
+          },
+          {
+            "grade": "IXL",
+            "name": "Write a fraction as a sum of fractions",
+            "code": "EAH"
+          },
+          {
+            "grade": "IXL",
+            "name": "Angles greater than, less than, or equal to a right angle",
+            "code": "MHU"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify rectangles",
+            "code": "XAE"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify the equivalent fraction",
+            "code": "82N"
+          },
+          {
+            "grade": "IXL",
+            "name": "Use a protractor to measure angles",
+            "code": "A5G"
+          },
+          {
+            "grade": "IXL",
+            "name": "Find equivalent fractions using area models: two models",
+            "code": "BXV"
+          },
+          {
+            "grade": "IXL",
+            "name": "Find equivalent fractions using area models: one model",
+            "code": "TQR"
+          },
+          {
+            "grade": "IXL",
+            "name": "Angles of 90, 180, 270, and 360 degrees",
+            "code": "UQV"
+          },
+          {
+            "grade": "IXL",
+            "name": "Estimate angle measurements",
+            "code": "LUJ"
+          },
+          {
+            "grade": "IXL",
+            "name": "Measuring angles: review",
+            "code": "59D"
+          }
+        ]
+      },
+      "Luis": {
+        "unavailable": true,
+        "mastery_observed_unclassified": null,
+        "mastery_labels": null,
+        "practice_questions": null,
+        "practice_minutes": null,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null,
+        "session_marker_counts": {
+          "S": 0,
+          "F": 0,
+          "SF": 0,
+          "U": 0
+        },
+        "unmarked_skills": [],
+        "unread_skills": []
+      },
+      "Melina": {
+        "mastery_observed_unclassified": 4,
+        "mastery_labels": {
+          "assigned": 1,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 2,
+          "unread": 1
+        },
+        "practice_questions": 144,
+        "practice_minutes": 99,
+        "practice_under_minute_sessions": 1,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 1,
+          "F": 0,
+          "SF": 0,
           "U": 2
         },
         "unmarked_skills": [
           {
-            "code": "WCE",
-            "name": "Volume of irregular figures made of unit cubes",
-            "grade": "No icon"
+            "grade": "IXL",
+            "name": "Add, subtract, multiply, and divide",
+            "code": "CNC"
           },
           {
-            "code": "LMJ",
+            "grade": "IXL",
+            "name": "Subtract numbers up to three digits",
+            "code": "EHT"
+          }
+        ],
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "code": "MLC"
+          }
+        ]
+      },
+      "Nicole": {
+        "mastery_observed_unclassified": 5,
+        "mastery_labels": {
+          "assigned": 3,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 1,
+          "unread": 1
+        },
+        "practice_questions": 253,
+        "practice_minutes": 42,
+        "practice_under_minute_sessions": 0,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 3,
+          "F": 0,
+          "SF": 0,
+          "U": 1
+        },
+        "unmarked_skills": [
+          {
+            "grade": "IXL",
+            "name": "Name the two-dimensional shape",
+            "code": "MRF"
+          }
+        ],
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Acute, right, and obtuse angles",
+            "code": "W6Z"
+          }
+        ]
+      },
+      "Scarlett": {
+        "mastery_observed_unclassified": 6,
+        "mastery_labels": {
+          "assigned": 1,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 3,
+          "unread": 2
+        },
+        "practice_questions": 203,
+        "practice_minutes": 129,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 1,
+          "F": 0,
+          "SF": 0,
+          "U": 3
+        },
+        "unmarked_skills": [
+          {
+            "grade": "IXL",
+            "name": "Multiply 1-digit numbers by larger numbers",
+            "code": "9M3"
+          },
+          {
+            "grade": "IXL",
+            "name": "Add, subtract, multiply, and divide",
+            "code": "CNC"
+          },
+          {
+            "grade": "IXL",
+            "name": "Division facts to 12",
+            "code": "R95"
+          }
+        ],
+        "unread_skills": [
+          {
+            "grade": "IXL",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "code": "MLC"
+          },
+          {
+            "grade": "IXL",
+            "name": "Review: Multiply a 2-digit number by a 2-digit number",
+            "code": "WBM"
+          }
+        ]
+      },
+      "Yareli": {
+        "mastery_observed_unclassified": 9,
+        "mastery_labels": {
+          "assigned": 6,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 3,
+          "unread": 0
+        },
+        "practice_questions": 534,
+        "practice_minutes": 134,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 6,
+          "F": 0,
+          "SF": 0,
+          "U": 3
+        },
+        "unmarked_skills": [
+          {
+            "grade": "IXL",
+            "name": "Add two multi-digit numbers",
+            "code": "RG2"
+          },
+          {
+            "grade": "IXL",
+            "name": "Volume of irregular figures made of unit cubes",
+            "code": "WCE"
+          },
+          {
+            "grade": "IXL",
             "name": "Volume of rectangular prisms made of unit cubes I",
-            "grade": "No icon"
+            "code": "LMJ"
           }
         ],
         "unread_skills": []
@@ -516,46 +819,51 @@
     },
     "4C": {
       "Aaron": {
-        "mastery_observed_unclassified": 13,
+        "mastery_observed_unclassified": 16,
         "mastery_labels": {
-          "assigned": 9,
+          "assigned": 11,
           "recommended": 0,
           "both": 0,
-          "no_icon": 4,
+          "no_icon": 5,
           "unread": 0
         },
-        "practice_questions": 448,
-        "practice_minutes": 126,
+        "practice_questions": 694,
+        "practice_minutes": 152,
         "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 9,
+          "S": 11,
           "F": 0,
           "SF": 0,
-          "U": 4
+          "U": 5
         },
         "unmarked_skills": [
           {
-            "code": "BSJ",
-            "name": "Acute, right, obtuse, straight, and reflex angles",
-            "grade": "No icon"
-          },
-          {
-            "code": "R5K",
+            "grade": "IXL",
             "name": "Acute, right, obtuse, and straight angles",
-            "grade": "No icon"
+            "code": "R5K"
           },
           {
-            "code": "94E",
-            "name": "Order numbers up to one million",
-            "grade": "No icon"
+            "grade": "IXL",
+            "name": "Acute, right, obtuse, straight, and reflex angles",
+            "code": "BSJ"
           },
           {
-            "code": "6Y2",
+            "grade": "IXL",
+            "name": "Compare numbers up to one billion",
+            "code": "8ZQ"
+          },
+          {
+            "grade": "IXL",
             "name": "Compare numbers up to one million",
-            "grade": "No icon"
+            "code": "6Y2"
+          },
+          {
+            "grade": "IXL",
+            "name": "Order numbers up to one million",
+            "code": "94E"
           }
         ],
         "unread_skills": []
@@ -583,9 +891,9 @@
         },
         "unmarked_skills": [
           {
-            "code": "RG2",
+            "grade": "IXL",
             "name": "Add two multi-digit numbers",
-            "grade": "No icon"
+            "code": "RG2"
           }
         ],
         "unread_skills": []
@@ -602,8 +910,8 @@
         "practice_questions": 426,
         "practice_minutes": 137,
         "practice_under_minute_sessions": 3,
-        "diagnostic_questions": 10,
-        "diagnostic_minutes": 5,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
           "S": 10,
@@ -613,35 +921,35 @@
         },
         "unmarked_skills": [
           {
-            "code": "9FD",
+            "grade": "IXL",
             "name": "Identify lines of symmetry",
-            "grade": "No icon"
+            "code": "9FD"
           },
           {
-            "code": "GY5",
+            "grade": "IXL",
             "name": "Estimate angle measurements",
-            "grade": "No icon"
+            "code": "GY5"
           }
         ],
         "unread_skills": []
       },
       "Alia": {
-        "mastery_observed_unclassified": 9,
+        "mastery_observed_unclassified": 13,
         "mastery_labels": {
-          "assigned": 9,
+          "assigned": 13,
           "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 236,
-        "practice_minutes": 50,
-        "practice_under_minute_sessions": 3,
+        "practice_questions": 365,
+        "practice_minutes": 70,
+        "practice_under_minute_sessions": 4,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 9,
+          "S": 13,
           "F": 0,
           "SF": 0,
           "U": 0
@@ -650,71 +958,91 @@
         "unread_skills": []
       },
       "Anthony": {
-        "mastery_observed_unclassified": 23,
+        "mastery_observed_unclassified": 25,
         "mastery_labels": {
-          "assigned": 10,
-          "recommended": 4,
+          "assigned": 12,
+          "recommended": 0,
           "both": 0,
-          "no_icon": 9,
+          "no_icon": 13,
           "unread": 0
         },
-        "practice_questions": 872,
-        "practice_minutes": 297,
+        "practice_questions": 909,
+        "practice_minutes": 305,
         "practice_under_minute_sessions": 10,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 10,
-          "F": 4,
+          "S": 12,
+          "F": 0,
           "SF": 0,
-          "U": 9
+          "U": 13
         },
         "unmarked_skills": [
           {
-            "code": "T7L",
+            "grade": "IXL",
+            "name": "Multiplication facts up to 10: sorting",
+            "code": "SUJ"
+          },
+          {
+            "grade": "IXL",
+            "name": "Interpret scaled picture graphs",
+            "code": "Y5D"
+          },
+          {
+            "grade": "IXL",
+            "name": "Create line plots",
+            "code": "H5J"
+          },
+          {
+            "grade": "IXL",
+            "name": "Identify rhombuses",
+            "code": "C66"
+          },
+          {
+            "grade": "IXL",
             "name": "Purchases - do you have enough money - up to $10",
-            "grade": "No icon"
+            "code": "T7L"
           },
           {
-            "code": "J93",
+            "grade": "IXL",
             "name": "Area of figures on grids",
-            "grade": "No icon"
+            "code": "J93"
           },
           {
-            "code": "2RR",
+            "grade": "IXL",
             "name": "Classify quadrilaterals",
-            "grade": "No icon"
+            "code": "2RR"
           },
           {
-            "code": "AJB",
+            "grade": "IXL",
             "name": "Identify parallelograms",
-            "grade": "No icon"
+            "code": "AJB"
           },
           {
-            "code": "HB9",
+            "grade": "IXL",
             "name": "Line symmetry",
-            "grade": "No icon"
+            "code": "HB9"
           },
           {
-            "code": "7XG",
+            "grade": "IXL",
             "name": "Draw and measure angles with a protractor",
-            "grade": "No icon"
+            "code": "7XG"
           },
           {
-            "code": "JHE",
+            "grade": "IXL",
             "name": "Make halves, thirds, fourths, sixths, and eighths",
-            "grade": "No icon"
+            "code": "JHE"
           },
           {
-            "code": "XA9",
+            "grade": "IXL",
             "name": "Draw lines of symmetry in polygons",
-            "grade": "No icon"
+            "code": "XA9"
           },
           {
-            "code": "UM2",
+            "grade": "IXL",
             "name": "Identify parallelograms, rhombuses, and rectangles",
-            "grade": "No icon"
+            "code": "UM2"
           }
         ],
         "unread_skills": []
@@ -722,185 +1050,206 @@
       "Ariel": {
         "mastery_observed_unclassified": 8,
         "mastery_labels": {
-          "assigned": 5,
-          "recommended": 1,
-          "both": 1,
-          "no_icon": 1,
-          "unread": 0
-        },
-        "practice_questions": 529,
-        "practice_minutes": 151,
-        "practice_under_minute_sessions": 10,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 5,
-          "F": 1,
-          "SF": 1,
-          "U": 1
-        },
-        "unmarked_skills": [
-          {
-            "code": "HB9",
-            "name": "Line symmetry",
-            "grade": "No icon"
-          }
-        ],
-        "unread_skills": []
-      },
-      "David": {
-        "mastery_observed_unclassified": 18,
-        "mastery_labels": {
-          "assigned": 12,
-          "recommended": 1,
-          "both": 0,
-          "no_icon": 5,
-          "unread": 0
-        },
-        "practice_questions": 469,
-        "practice_minutes": 100,
-        "practice_under_minute_sessions": 3,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 12,
-          "F": 1,
-          "SF": 0,
-          "U": 5
-        },
-        "unmarked_skills": [
-          {
-            "code": "XHG",
-            "name": "Decompose fractions into unit fractions",
-            "grade": "No icon"
-          },
-          {
-            "code": "AAP",
-            "name": "Find the mean",
-            "grade": "No icon"
-          },
-          {
-            "code": "HB9",
-            "name": "Line symmetry",
-            "grade": "No icon"
-          },
-          {
-            "code": "TUH",
-            "name": "Elapsed time",
-            "grade": "No icon"
-          },
-          {
-            "code": "ZEU",
-            "name": "Add decimal numbers",
-            "grade": "No icon"
-          }
-        ],
-        "unread_skills": []
-      },
-      "Deyverson": {
-        "mastery_observed_unclassified": 18,
-        "mastery_labels": {
-          "assigned": 14,
-          "recommended": 0,
-          "both": 0,
-          "no_icon": 4,
-          "unread": 0
-        },
-        "practice_questions": 469,
-        "practice_minutes": 81,
-        "practice_under_minute_sessions": 2,
-        "diagnostic_questions": 0,
-        "diagnostic_minutes": 0,
-        "diagnostic_under_minute_sessions": 0,
-        "session_marker_counts": {
-          "S": 14,
-          "F": 0,
-          "SF": 0,
-          "U": 4
-        },
-        "unmarked_skills": [
-          {
-            "code": "AWM",
-            "name": "Name angles",
-            "grade": "No icon"
-          },
-          {
-            "code": "JHE",
-            "name": "Make halves, thirds, fourths, sixths, and eighths",
-            "grade": "No icon"
-          },
-          {
-            "code": "GSJ",
-            "name": "Measure angles with a protractor",
-            "grade": "No icon"
-          },
-          {
-            "code": "7ZP",
-            "name": "Benchmark percents with strip models: multiples of 10, 20, 25, 33, and 50",
-            "grade": "No icon"
-          }
-        ],
-        "unread_skills": []
-      },
-      "Dulce": {
-        "mastery_observed_unclassified": 9,
-        "mastery_labels": {
-          "assigned": 7,
+          "assigned": 6,
           "recommended": 0,
           "both": 0,
           "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 331,
-        "practice_minutes": 136,
-        "practice_under_minute_sessions": 3,
-        "diagnostic_questions": 37,
-        "diagnostic_minutes": 15,
+        "practice_questions": 534,
+        "practice_minutes": 154,
+        "practice_under_minute_sessions": 12,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 7,
+          "S": 6,
           "F": 0,
           "SF": 0,
           "U": 2
         },
         "unmarked_skills": [
           {
-            "code": "GHE",
-            "name": "Wide and narrow",
-            "grade": "No icon"
+            "grade": "IXL",
+            "name": "Line symmetry",
+            "code": "HB9"
           },
           {
-            "code": "HB9",
+            "grade": "IXL",
+            "name": "Select figures with a given area",
+            "code": "XR6"
+          }
+        ],
+        "unread_skills": []
+      },
+      "David": {
+        "mastery_observed_unclassified": 21,
+        "mastery_labels": {
+          "assigned": 15,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 6,
+          "unread": 0
+        },
+        "practice_questions": 617,
+        "practice_minutes": 132,
+        "practice_under_minute_sessions": 3,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 15,
+          "F": 0,
+          "SF": 0,
+          "U": 6
+        },
+        "unmarked_skills": [
+          {
+            "grade": "IXL",
+            "name": "Decompose fractions into unit fractions",
+            "code": "XHG"
+          },
+          {
+            "grade": "IXL",
+            "name": "Find the mean",
+            "code": "AAP"
+          },
+          {
+            "grade": "IXL",
             "name": "Line symmetry",
-            "grade": "No icon"
+            "code": "HB9"
+          },
+          {
+            "grade": "IXL",
+            "name": "Elapsed time",
+            "code": "TUH"
+          },
+          {
+            "grade": "IXL",
+            "name": "Compare fractions",
+            "code": "99U"
+          },
+          {
+            "grade": "IXL",
+            "name": "Add decimal numbers",
+            "code": "ZEU"
+          }
+        ],
+        "unread_skills": []
+      },
+      "Deyverson": {
+        "mastery_observed_unclassified": 20,
+        "mastery_labels": {
+          "assigned": 16,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 4,
+          "unread": 0
+        },
+        "practice_questions": 507,
+        "practice_minutes": 84,
+        "practice_under_minute_sessions": 2,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 16,
+          "F": 0,
+          "SF": 0,
+          "U": 4
+        },
+        "unmarked_skills": [
+          {
+            "grade": "IXL",
+            "name": "Name angles",
+            "code": "AWM"
+          },
+          {
+            "grade": "IXL",
+            "name": "Make halves, thirds, fourths, sixths, and eighths",
+            "code": "JHE"
+          },
+          {
+            "grade": "IXL",
+            "name": "Measure angles with a protractor",
+            "code": "GSJ"
+          },
+          {
+            "grade": "IXL",
+            "name": "Benchmark percents with strip models: multiples of 10, 20, 25, 33, and 50",
+            "code": "7ZP"
+          }
+        ],
+        "unread_skills": []
+      },
+      "Dulce": {
+        "mastery_observed_unclassified": 10,
+        "mastery_labels": {
+          "assigned": 8,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 2,
+          "unread": 0
+        },
+        "practice_questions": 356,
+        "practice_minutes": 142,
+        "practice_under_minute_sessions": 3,
+        "diagnostic_questions": 0,
+        "diagnostic_minutes": 0,
+        "diagnostic_under_minute_sessions": 0,
+        "session_marker_counts": {
+          "S": 8,
+          "F": 0,
+          "SF": 0,
+          "U": 2
+        },
+        "unmarked_skills": [
+          {
+            "grade": "IXL",
+            "name": "Wide and narrow",
+            "code": "GHE"
+          },
+          {
+            "grade": "IXL",
+            "name": "Line symmetry",
+            "code": "HB9"
           }
         ],
         "unread_skills": []
       },
       "Genesis": {
-        "mastery_observed_unclassified": 13,
+        "mastery_observed_unclassified": 15,
         "mastery_labels": {
-          "assigned": 11,
-          "recommended": 2,
+          "assigned": 13,
+          "recommended": 0,
           "both": 0,
-          "no_icon": 0,
+          "no_icon": 2,
           "unread": 0
         },
-        "practice_questions": 656,
-        "practice_minutes": 198,
-        "practice_under_minute_sessions": 8,
+        "practice_questions": 753,
+        "practice_minutes": 220,
+        "practice_under_minute_sessions": 10,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 11,
-          "F": 2,
+          "S": 13,
+          "F": 0,
           "SF": 0,
-          "U": 0
+          "U": 2
         },
-        "unmarked_skills": [],
+        "unmarked_skills": [
+          {
+            "grade": "IXL",
+            "name": "Graph fractions on number lines",
+            "code": "7QM"
+          },
+          {
+            "grade": "IXL",
+            "name": "Read clocks and write times",
+            "code": "5ZQ"
+          }
+        ],
         "unread_skills": []
       },
       "Javier": {
@@ -926,115 +1275,120 @@
         },
         "unmarked_skills": [
           {
-            "code": "DW9",
+            "grade": "IXL",
             "name": "Identify equations",
-            "grade": "No icon"
+            "code": "DW9"
           },
           {
-            "code": "R5K",
+            "grade": "IXL",
             "name": "Acute, right, obtuse, and straight angles",
-            "grade": "No icon"
+            "code": "R5K"
           }
         ],
         "unread_skills": []
       },
       "Jorge": {
-        "mastery_observed_unclassified": 12,
+        "mastery_observed_unclassified": 17,
         "mastery_labels": {
-          "assigned": 8,
-          "recommended": 1,
+          "assigned": 13,
+          "recommended": 0,
           "both": 0,
-          "no_icon": 3,
+          "no_icon": 4,
           "unread": 0
         },
-        "practice_questions": 476,
-        "practice_minutes": 90,
-        "practice_under_minute_sessions": 4,
+        "practice_questions": 1041,
+        "practice_minutes": 162,
+        "practice_under_minute_sessions": 8,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 8,
-          "F": 1,
+          "S": 13,
+          "F": 0,
           "SF": 0,
-          "U": 3
+          "U": 4
         },
         "unmarked_skills": [
           {
-            "code": "KUU",
+            "grade": "IXL",
+            "name": "Count halves, fourths, and eighths beyond one whole",
+            "code": "A46"
+          },
+          {
+            "grade": "IXL",
             "name": "Identify rhombuses",
-            "grade": "No icon"
+            "code": "KUU"
           },
           {
-            "code": "XAE",
+            "grade": "IXL",
             "name": "Identify rectangles",
-            "grade": "No icon"
+            "code": "XAE"
           },
           {
-            "code": "DJ9",
+            "grade": "IXL",
             "name": "Identify parallelograms",
-            "grade": "No icon"
+            "code": "DJ9"
           }
         ],
         "unread_skills": []
       },
       "Mario": {
-        "mastery_observed_unclassified": 13,
+        "mastery_observed_unclassified": 15,
         "mastery_labels": {
-          "assigned": 10,
+          "assigned": 12,
           "recommended": 0,
           "both": 0,
           "no_icon": 3,
           "unread": 0
         },
-        "practice_questions": 492,
-        "practice_minutes": 143,
-        "practice_under_minute_sessions": 4,
+        "practice_questions": 606,
+        "practice_minutes": 156,
+        "practice_under_minute_sessions": 5,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 10,
+          "S": 12,
           "F": 0,
           "SF": 0,
           "U": 3
         },
         "unmarked_skills": [
           {
-            "code": "QKG",
+            "grade": "IXL",
             "name": "Inequalities with money",
-            "grade": "No icon"
+            "code": "QKG"
           },
           {
-            "code": "TRN",
+            "grade": "IXL",
             "name": "Parallel and intersecting lines",
-            "grade": "No icon"
+            "code": "TRN"
           },
           {
-            "code": "GY5",
+            "grade": "IXL",
             "name": "Estimate angle measurements",
-            "grade": "No icon"
+            "code": "GY5"
           }
         ],
         "unread_skills": []
       },
       "Richard": {
-        "mastery_observed_unclassified": 7,
+        "mastery_observed_unclassified": 9,
         "mastery_labels": {
-          "assigned": 7,
+          "assigned": 9,
           "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 250,
-        "practice_minutes": 89,
-        "practice_under_minute_sessions": 5,
+        "practice_questions": 310,
+        "practice_minutes": 95,
+        "practice_under_minute_sessions": 6,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 7,
+          "S": 9,
           "F": 0,
           "SF": 0,
           "U": 0
@@ -1043,22 +1397,22 @@
         "unread_skills": []
       },
       "Samara": {
-        "mastery_observed_unclassified": 10,
+        "mastery_observed_unclassified": 12,
         "mastery_labels": {
-          "assigned": 10,
+          "assigned": 12,
           "recommended": 0,
           "both": 0,
           "no_icon": 0,
           "unread": 0
         },
-        "practice_questions": 332,
-        "practice_minutes": 142,
-        "practice_under_minute_sessions": 4,
+        "practice_questions": 357,
+        "practice_minutes": 146,
+        "practice_under_minute_sessions": 6,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 10,
+          "S": 12,
           "F": 0,
           "SF": 0,
           "U": 0
@@ -1089,35 +1443,56 @@
         },
         "unmarked_skills": [
           {
-            "code": "CPK",
+            "grade": "IXL",
             "name": "Match unit fractions to models",
-            "grade": "No icon"
+            "code": "CPK"
           }
         ],
         "unread_skills": []
       },
       "Mia": {
-        "mastery_observed_unclassified": 12,
+        "mastery_observed_unclassified": 13,
         "mastery_labels": {
-          "assigned": 6,
-          "recommended": 4,
-          "both": 2,
-          "no_icon": 0,
+          "assigned": 9,
+          "recommended": 0,
+          "both": 0,
+          "no_icon": 4,
           "unread": 0
         },
-        "practice_questions": 527,
-        "practice_minutes": 134,
-        "practice_under_minute_sessions": 4,
+        "practice_questions": 555,
+        "practice_minutes": 139,
+        "practice_under_minute_sessions": 5,
         "diagnostic_questions": 0,
         "diagnostic_minutes": 0,
         "diagnostic_under_minute_sessions": 0,
         "session_marker_counts": {
-          "S": 6,
-          "F": 4,
-          "SF": 2,
-          "U": 0
+          "S": 9,
+          "F": 0,
+          "SF": 0,
+          "U": 4
         },
-        "unmarked_skills": [],
+        "unmarked_skills": [
+          {
+            "grade": "IXL",
+            "name": "Decompose fractions into unit fractions",
+            "code": "99A"
+          },
+          {
+            "grade": "IXL",
+            "name": "Match fractions to models",
+            "code": "YHL"
+          },
+          {
+            "grade": "IXL",
+            "name": "Which customary unit of length is appropriate?",
+            "code": "TR2"
+          },
+          {
+            "grade": "IXL",
+            "name": "Match unit fractions to models",
+            "code": "CPK"
+          }
+        ],
         "unread_skills": []
       }
     }
@@ -5762,5 +6137,22 @@
         }
       }
     }
-  }
+  },
+  "weekly_unread_names": {
+    "4B": [
+      "Andres Castillo",
+      "Anyelin",
+      "Arturo",
+      "Cesar",
+      "Christopher",
+      "Cruz",
+      "Joshua",
+      "Josiah",
+      "Logan",
+      "Melina",
+      "Nicole",
+      "Scarlett"
+    ]
+  },
+  "weekly_notes": "IXL session timezone unverified; times as displayed by IXL. Sessions assigned by start time; boundary approximate. Quickview labels current when read. A missing skill from Quickview has an unread label, not an unmarked label. Allison and Luis unavailable. Masteries are observed minimums."
 }
