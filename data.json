@@ -5354,187 +5354,100 @@
               "name": "Identify rectangles",
               "grade": "4th (PP.5)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "5 min"
+              ]
             },
             {
               "name": "Identify lines of symmetry",
               "grade": "4th (QQ.1)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Sides and angles of quadrilaterals",
-              "grade": "4th (PP.2)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "3 min"
+              ]
             },
             {
               "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
               "grade": "4th (J.7)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Identify parallel, perpendicular, and intersecting lines",
-              "grade": "4th (MM.3)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Acute, right, and obtuse angles",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Points, lines, line segments, rays, and angles",
-              "grade": "4th (MM.1)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Adjacent angles",
-              "grade": "4th (NN.10)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Draw lines of symmetry",
-              "grade": "4th (QQ.2)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "15 min"
+              ]
             },
             {
               "name": "Identify trapezoids",
               "grade": "4th",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Draw quadrilaterals",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "9 min"
+              ]
             },
             {
               "name": "Estimate angle measurements",
               "grade": "4th (NN.9)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Measure angles with a protractor",
-              "grade": "4th (NN.7)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "6 min"
+              ]
             },
             {
               "name": "Decompose fractions into unit fractions using models",
               "grade": "4th (W.1)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "6 min"
+              ]
             },
             {
               "name": "Identify perpendicular lines",
               "grade": "4th",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Pick all the names for a quadrilateral",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "2 min"
+              ]
             },
             {
               "name": "Classify quadrilaterals",
               "grade": "4th",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Measure angles on a circle",
-              "grade": "4th (NN.6)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "24 min"
+              ]
             },
             {
               "name": "Find equivalent fractions using area models: one model",
               "grade": "4th",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Write an improper fraction as a sum of unit fractions",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "22 min"
+              ]
             },
             {
               "name": "Multiply a 2-digit number by a 2-digit number",
               "grade": "4th (K.10)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Multiply 2-digit numbers by 2-digit numbers using area models",
-              "grade": "4th (K.7)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Find measures of complementary, supplementary, and adjacent angles",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Acute, obtuse, and right triangles",
-              "grade": "4th (OO.1)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Angles as fractions of a circle",
-              "grade": "4th (NN.3)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "11 min"
+              ]
             },
             {
               "name": "Identify parallel lines",
               "grade": "4th",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Count lines of symmetry",
-              "grade": "4th (QQ.3)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Angles of 90, 180, 270, and 360 degrees",
-              "grade": "4th (NN.5)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Identify the equivalent fraction",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Fractions of a turn",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Angles greater than, less than, or equal to a right angle",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "2 min"
+              ]
             }
           ],
           "boundary": [],
@@ -5559,37 +5472,37 @@
               "name": "Identify trapezoids",
               "grade": "4th",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Sides and angles of quadrilaterals",
-              "grade": "4th (PP.2)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "6 min"
+              ]
             },
             {
               "name": "Identify rectangles",
               "grade": "4th (PP.5)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Missing angles in circles",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "2 min"
+              ]
             },
             {
               "name": "Angles of 90, 180, 270, and 360 degrees",
               "grade": "4th (NN.5)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "6 min"
+              ]
             },
             {
               "name": "Multiply a 2-digit number by a 2-digit number",
               "grade": "4th (K.10)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "11 min"
+              ]
             }
           ],
           "boundary": [],
@@ -5602,40 +5515,13 @@
           "under": 2,
           "skills_practiced": [
             {
-              "name": "Compare money amounts",
-              "grade": "4th (Q.3)",
-              "eligibility": "eligibility unknown, not counted",
-              "mastered": false
-            },
-            {
-              "name": "Put decimal numbers in order I",
-              "grade": "4th (CC.10)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Points, lines, line segments, rays, and angles",
-              "grade": "4th (MM.1)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Multiply 1-digit numbers by 2-digit numbers",
-              "grade": "4th (J.9)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Multiply a 2-digit number by a 2-digit number",
-              "grade": "4th (K.10)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
               "name": "Create figures with a given area",
               "grade": "3rd (OO.7)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "3 min"
+              ]
             }
           ],
           "boundary": [],
@@ -5666,7 +5552,7 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [
-            "Multiply 1-digit numbers by 2-digit numbers (2:08–2:49 p.m. displayed; portion after 2:30 unknown)"
+            "A skill session 2:08–2:49 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
           ],
           "missing": false
         },
@@ -5680,13 +5566,19 @@
               "name": "Multiply a 2-digit number by a 2-digit number",
               "grade": "4th (K.10)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "53 min"
+              ]
             },
             {
               "name": "Multiplication facts to 12",
               "grade": "4th (G.3)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "2 min"
+              ]
             }
           ],
           "boundary": [],
@@ -5708,22 +5600,13 @@
           "under": 2,
           "skills_practiced": [
             {
-              "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
-              "grade": "4th (J.7)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
-              "name": "Multiply a 2-digit number by a 2-digit number",
-              "grade": "4th (K.10)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
-            },
-            {
               "name": "Multiplication facts to 12",
               "grade": "4th (G.3)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "<1 min"
+              ]
             }
           ],
           "boundary": [],
@@ -5739,37 +5622,46 @@
               "name": "Adjacent angles",
               "grade": "4th (NN.10)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "2 min"
+              ]
             },
             {
               "name": "Measure and classify angles",
               "grade": "6th (DD.2)",
               "eligibility": "eligibility unknown, not counted",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "3 min"
+              ]
             },
             {
               "name": "Acute, obtuse, and right triangles",
               "grade": "5th (PP.1)",
               "eligibility": "eligibility unknown, not counted",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "1 min"
+              ]
             },
             {
               "name": "Draw lines of symmetry",
               "grade": "4th (QQ.2)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "9 min"
+              ]
             },
             {
               "name": "Classify angles",
               "grade": "G",
               "eligibility": "eligibility unknown, not counted",
-              "mastered": true
-            },
-            {
-              "name": "Multiplication facts to 12",
-              "grade": "4th (G.3)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "<1 min"
+              ]
             }
           ],
           "boundary": [],
@@ -5782,7 +5674,7 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [
-            "Subtract four-digit numbers (2:17–2:31 p.m. displayed; portion after 2:30 unknown)"
+            "A skill session 2:17–2:31 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
           ],
           "missing": false
         },
@@ -5802,7 +5694,7 @@
           "under": 0,
           "skills_practiced": [],
           "boundary": [
-            "Multiply 1-digit numbers by larger numbers (2:16–2:33 p.m. displayed; portion after 2:30 unknown)"
+            "A skill session 2:16–2:33 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
           ],
           "missing": false
         },
@@ -5816,29 +5708,32 @@
               "name": "Acute, right, and obtuse angles",
               "grade": "4th",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "4 min"
+              ]
             },
             {
               "name": "Decompose fractions into unit fractions using models",
               "grade": "4th (W.1)",
               "eligibility": "dashboard or recommendation",
-              "mastered": true
-            },
-            {
-              "name": "Identify the equivalent fraction",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": false
+              "mastered": true,
+              "mastery_minutes": [
+                "5 min"
+              ]
             },
             {
               "name": "Add two multi-digit numbers",
               "grade": "4th (D.3)",
               "eligibility": "eligibility unknown, not counted",
-              "mastered": true
+              "mastered": true,
+              "mastery_minutes": [
+                "12 min"
+              ]
             }
           ],
           "boundary": [
-            "Identify perpendicular lines (2:18–2:31 p.m. displayed; portion after 2:30 unknown)"
+            "A skill session 2:18–2:31 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
           ],
           "missing": false
         }
