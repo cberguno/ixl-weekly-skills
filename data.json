@@ -15718,5 +15718,1777 @@
         }
       }
     }
+  },
+  "recess_usage": {
+    "4B": {
+      "Yareli": {
+        "count": 3,
+        "skills": [
+          {
+            "code": "SDQ",
+            "name": "Identify parallel lines",
+            "session": "Thursday, December 17, 2026 | 11:57 - 11:59 AM",
+            "flag": ""
+          },
+          {
+            "code": "W6Z",
+            "name": "Acute, right, and obtuse angles",
+            "session": "Wednesday, December 16, 2026 | 6:38 - 7:03 PM",
+            "flag": ""
+          },
+          {
+            "code": "QG2",
+            "name": "Decompose fractions into unit fractions using models",
+            "session": "Wednesday, December 16, 2026 | 6:38 - 7:03 PM",
+            "flag": ""
+          },
+          {
+            "code": "RG2",
+            "name": "Add two multi-digit numbers",
+            "session": "Wednesday, December 16, 2026 | 6:38 - 7:03 PM",
+            "flag": "?"
+          },
+          {
+            "code": "PMT",
+            "name": "Identify perpendicular lines",
+            "session": "Wednesday, December 16, 2026 | 2:10 - 2:31 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "9MK",
+            "name": "Points, lines, line segments, rays, and angles",
+            "session": "Wednesday, December 16, 2026 | 2:10 - 2:31 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "BXV",
+            "name": "Find equivalent fractions using area models: two models",
+            "session": "Tuesday, December 15, 2026 | 5:[credential:Greater Texas Credit Union] - 6:15 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "TQR",
+            "name": "Find equivalent fractions using area models: one model",
+            "session": "Tuesday, December 15, 2026 | 5:[credential:Greater Texas Credit Union] - 6:15 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "WCE",
+            "name": "Volume of irregular figures made of unit cubes",
+            "session": "Tuesday, December 15, 2026 | 5:[credential:Greater Texas Credit Union] - 6:15 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Andres Castillo": {
+        "count": 14,
+        "skills": [
+          {
+            "code": "PZ9",
+            "name": "Squares up to 12 x 12",
+            "session": "Thursday, December 17, 2026 | 9:10 - 10:11 PM",
+            "flag": "?"
+          },
+          {
+            "code": "E66",
+            "name": "Multiply three or more numbers",
+            "session": "Thursday, December 17, 2026 | 9:10 - 10:11 PM",
+            "flag": "?"
+          },
+          {
+            "code": "CNC",
+            "name": "Add, subtract, multiply, and divide",
+            "session": "Thursday, December 17, 2026 | 9:10 - 10:11 PM",
+            "flag": "?"
+          },
+          {
+            "code": "58M",
+            "name": "Parallel sides in quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 9:10 - 10:11 PM",
+            "flag": ""
+          },
+          {
+            "code": "A5X",
+            "name": "Multiply 1-digit numbers by 2-digit numbers without regrouping",
+            "session": "Thursday, December 17, 2026 | 4:06 - 4:50 PM",
+            "flag": "?"
+          },
+          {
+            "code": "9MK",
+            "name": "Points, lines, line segments, rays, and angles",
+            "session": "Thursday, December 17, 2026 | 1:31 - 2:24 PM",
+            "flag": ""
+          },
+          {
+            "code": "WNG",
+            "name": "Fractions of a turn",
+            "session": "Thursday, December 17, 2026 | 1:31 - 2:24 PM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Thursday, December 17, 2026 | 8:06 - 8:17 AM",
+            "flag": ""
+          },
+          {
+            "code": "9FD",
+            "name": "Identify lines of symmetry",
+            "session": "Thursday, December 17, 2026 | 8:06 - 8:17 AM",
+            "flag": ""
+          },
+          {
+            "code": "HZX",
+            "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
+            "session": "Wednesday, December 16, 2026 | 10:04 - 10:30 PM",
+            "flag": ""
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Wednesday, December 16, 2026 | 7:08 - 9:04 PM",
+            "flag": ""
+          },
+          {
+            "code": "LUJ",
+            "name": "Estimate angle measurements",
+            "session": "Wednesday, December 16, 2026 | 7:08 - 9:04 PM",
+            "flag": ""
+          },
+          {
+            "code": "QG2",
+            "name": "Decompose fractions into unit fractions using models",
+            "session": "Wednesday, December 16, 2026 | 7:08 - 9:04 PM",
+            "flag": ""
+          },
+          {
+            "code": "PMT",
+            "name": "Identify perpendicular lines",
+            "session": "Wednesday, December 16, 2026 | 7:08 - 9:04 PM",
+            "flag": ""
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Wednesday, December 16, 2026 | 7:08 - 9:04 PM",
+            "flag": ""
+          },
+          {
+            "code": "TQR",
+            "name": "Find equivalent fractions using area models: one model",
+            "session": "Wednesday, December 16, 2026 | 7:08 - 9:04 PM",
+            "flag": ""
+          },
+          {
+            "code": "MLC",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "session": "Wednesday, December 16, 2026 | 7:08 - 9:04 PM",
+            "flag": ""
+          },
+          {
+            "code": "SDQ",
+            "name": "Identify parallel lines",
+            "session": "Wednesday, December 16, 2026 | 7:08 - 9:04 PM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Cesar": {
+        "count": 2,
+        "skills": [
+          {
+            "code": "A5X",
+            "name": "Multiply 1-digit numbers by 2-digit numbers without regrouping",
+            "session": "Thursday, December 17, 2026 | 6:13 - 7:24 PM",
+            "flag": "?"
+          },
+          {
+            "code": "VNU",
+            "name": "Convert time units",
+            "session": "Thursday, December 17, 2026 | 6:13 - 7:24 PM",
+            "flag": ""
+          },
+          {
+            "code": "Z2H",
+            "name": "Create figures with a given area",
+            "session": "Wednesday, December 16, 2026 | 4:51 - 5:10 PM",
+            "flag": ""
+          },
+          {
+            "code": "MWS",
+            "name": "Count lines of symmetry",
+            "session": "Thursday, December 17, 2026 | 11:51 AM - 1:46 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "EAL",
+            "name": "Compare money amounts",
+            "session": "Thursday, December 17, 2026 | 11:51 AM - 1:46 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "GDW",
+            "name": "Multiply 1-digit numbers by 2-digit numbers",
+            "session": "Thursday, December 17, 2026 | 11:51 AM - 1:46 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "NLU",
+            "name": "Multiplication facts to 10: find the missing factor",
+            "session": "Friday, December 11, 2026 | 2:15 - 2:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Scarlett": {
+        "count": 1,
+        "skills": [
+          {
+            "code": "LKC",
+            "name": "One less with pictures - up to 5",
+            "session": "Thursday, December 17, 2026 | 1:27 - 2:26 PM",
+            "flag": "?"
+          },
+          {
+            "code": "7TS",
+            "name": "Multiply three numbers up to 2 digits each",
+            "session": "Thursday, December 17, 2026 | 1:27 - 2:26 PM",
+            "flag": "?"
+          },
+          {
+            "code": "GDW",
+            "name": "Multiply 1-digit numbers by 2-digit numbers",
+            "session": "Thursday, December 17, 2026 | 1:27 - 2:26 PM",
+            "flag": ""
+          },
+          {
+            "code": "9M3",
+            "name": "Multiply 1-digit numbers by larger numbers",
+            "session": "Wednesday, December 16, 2026 | 1:43 - 2:33 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "FW9",
+            "name": "Multiplication facts to 12",
+            "session": "Wednesday, December 16, 2026 | 1:43 - 2:33 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "CNC",
+            "name": "Add, subtract, multiply, and divide",
+            "session": "Wednesday, December 16, 2026 | 1:43 - 2:33 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Christopher": {
+        "count": 4,
+        "skills": [
+          {
+            "code": "EAH",
+            "name": "Write a fraction as a sum of fractions",
+            "session": "Thursday, December 17, 2026 | 1:35 - 2:32 PM",
+            "flag": ""
+          },
+          {
+            "code": "DJ9",
+            "name": "Identify parallelograms",
+            "session": "Thursday, December 17, 2026 | 1:35 - 2:32 PM",
+            "flag": ""
+          },
+          {
+            "code": "9EU",
+            "name": "Write an improper fraction as a sum of fractions",
+            "session": "Thursday, December 17, 2026 | 1:35 - 2:32 PM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Thursday, December 17, 2026 | 1:35 - 2:32 PM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Cruz": {
+        "count": 4,
+        "skills": [
+          {
+            "code": "TQR",
+            "name": "Find equivalent fractions using area models: one model",
+            "session": "Thursday, December 17, 2026 | 1:44 - 2:11 PM",
+            "flag": ""
+          },
+          {
+            "code": "FW9",
+            "name": "Multiplication facts to 12",
+            "session": "Thursday, December 17, 2026 | 1:44 - 2:11 PM",
+            "flag": ""
+          },
+          {
+            "code": "7QK",
+            "name": "Acute, obtuse, and right triangles",
+            "session": "Thursday, December 17, 2026 | 1:44 - 2:11 PM",
+            "flag": ""
+          },
+          {
+            "code": "W6Z",
+            "name": "Acute, right, and obtuse angles",
+            "session": "Thursday, December 17, 2026 | 11:52 - 11:56 AM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Anyelin": {
+        "count": 3,
+        "skills": [
+          {
+            "code": "MLC",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "session": "Thursday, December 17, 2026 | 1:49 - 2:24 PM",
+            "flag": ""
+          },
+          {
+            "code": "FW9",
+            "name": "Multiplication facts to 12",
+            "session": "Thursday, December 17, 2026 | 1:49 - 2:24 PM",
+            "flag": ""
+          },
+          {
+            "code": "TQR",
+            "name": "Find equivalent fractions using area models: one model",
+            "session": "Thursday, December 17, 2026 | 1:49 - 2:24 PM",
+            "flag": ""
+          },
+          {
+            "code": "BXV",
+            "name": "Find equivalent fractions using area models: two models",
+            "session": "Thursday, December 17, 2026 | 1:[credential:Greater Texas Credit Union] - 1:35 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Logan": {
+        "count": 1,
+        "skills": [
+          {
+            "code": "FW9",
+            "name": "Multiplication facts to 12",
+            "session": "Wednesday, December 16, 2026 | 3:53 - 3:56 PM",
+            "flag": ""
+          },
+          {
+            "code": "GDW",
+            "name": "Multiply 1-digit numbers by 2-digit numbers",
+            "session": "Thursday, December 17, 2026 | 11:52 AM - 2:35 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "W6Z",
+            "name": "Acute, right, and obtuse angles",
+            "session": "Thursday, December 17, 2026 | 11:52 AM - 2:35 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "DSU",
+            "name": "Identify parallel, perpendicular, and intersecting lines",
+            "session": "Thursday, December 17, 2026 | 11:52 AM - 2:35 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "CKN",
+            "name": "Pick all the names for a quadrilateral",
+            "session": "Wednesday, December 16, 2026 | 1:42 - 2:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "SQF",
+            "name": "Draw lines of symmetry",
+            "session": "Wednesday, December 16, 2026 | 1:42 - 2:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "EAH",
+            "name": "Write a fraction as a sum of fractions",
+            "session": "Wednesday, December 16, 2026 | 1:42 - 2:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "MHU",
+            "name": "Angles greater than, less than, or equal to a right angle",
+            "session": "Wednesday, December 16, 2026 | 1:42 - 2:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "VQV",
+            "name": "Parallel, perpendicular, and intersecting lines",
+            "session": "Friday, December 11, 2026 | 2:17 - 2:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "7XG",
+            "name": "Draw and measure angles with a protractor",
+            "session": "Friday, December 11, 2026 | 2:17 - 2:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "HB9",
+            "name": "Line symmetry",
+            "session": "Friday, December 11, 2026 | 2:17 - 2:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "9FD",
+            "name": "Identify lines of symmetry",
+            "session": "Friday, December 11, 2026 | 2:17 - 2:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Arturo": {
+        "count": 14,
+        "skills": [
+          {
+            "code": "DSU",
+            "name": "Identify parallel, perpendicular, and intersecting lines",
+            "session": "Thursday, December 17, 2026 | 6:05 - 6:55 PM",
+            "flag": ""
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 6:05 - 6:55 PM",
+            "flag": ""
+          },
+          {
+            "code": "MHU",
+            "name": "Angles greater than, less than, or equal to a right angle",
+            "session": "Thursday, December 17, 2026 | 6:05 - 6:55 PM",
+            "flag": ""
+          },
+          {
+            "code": "SDQ",
+            "name": "Identify parallel lines",
+            "session": "Thursday, December 17, 2026 | 6:05 - 6:55 PM",
+            "flag": ""
+          },
+          {
+            "code": "GDW",
+            "name": "Multiply 1-digit numbers by 2-digit numbers",
+            "session": "Thursday, December 17, 2026 | 6:05 - 6:55 PM",
+            "flag": ""
+          },
+          {
+            "code": "DJ9",
+            "name": "Identify parallelograms",
+            "session": "Thursday, December 17, 2026 | 6:05 - 6:55 PM",
+            "flag": ""
+          },
+          {
+            "code": "58M",
+            "name": "Parallel sides in quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 1:43 - 2:36 PM",
+            "flag": ""
+          },
+          {
+            "code": "LUJ",
+            "name": "Estimate angle measurements",
+            "session": "Thursday, December 17, 2026 | 1:43 - 2:36 PM",
+            "flag": ""
+          },
+          {
+            "code": "R9K",
+            "name": "Draw angles with a protractor",
+            "session": "Thursday, December 17, 2026 | 1:43 - 2:36 PM",
+            "flag": ""
+          },
+          {
+            "code": "FW9",
+            "name": "Multiplication facts to 12",
+            "session": "Thursday, December 17, 2026 | 11:52 - 11:58 AM",
+            "flag": ""
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Wednesday, December 16, 2026 | 5:57 - 6:31 PM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Wednesday, December 16, 2026 | 5:57 - 6:31 PM",
+            "flag": ""
+          },
+          {
+            "code": "UQV",
+            "name": "Angles of 90, 180, 270, and 360 degrees",
+            "session": "Wednesday, December 16, 2026 | 5:57 - 6:31 PM",
+            "flag": ""
+          },
+          {
+            "code": "MLC",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "session": "Wednesday, December 16, 2026 | 5:57 - 6:31 PM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Josiah": {
+        "count": 3,
+        "skills": [
+          {
+            "code": "BXV",
+            "name": "Find equivalent fractions using area models: two models",
+            "session": "Thursday, December 17, 2026 | 3:49 - 4:11 PM",
+            "flag": ""
+          },
+          {
+            "code": "GDW",
+            "name": "Multiply 1-digit numbers by 2-digit numbers",
+            "session": "Thursday, December 17, 2026 | 3:49 - 4:11 PM",
+            "flag": ""
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Thursday, December 17, 2026 | 11:51 - 11:57 AM",
+            "flag": ""
+          },
+          {
+            "code": "DJ9",
+            "name": "Identify parallelograms",
+            "session": "Thursday, December 17, 2026 | 1:[credential:Greater Texas Credit Union] - 2:36 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "EAH",
+            "name": "Write a fraction as a sum of fractions",
+            "session": "Thursday, December 17, 2026 | 1:[credential:Greater Texas Credit Union] - 2:36 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 1:[credential:Greater Texas Credit Union] - 2:36 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "DSU",
+            "name": "Identify parallel, perpendicular, and intersecting lines",
+            "session": "Tuesday, December 8, 2026 | 4:[credential:Greater Texas Credit Union] - 5:03 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Deyberson": {
+        "count": 0,
+        "skills": [],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Nicole": {
+        "count": 2,
+        "skills": [
+          {
+            "code": "GDW",
+            "name": "Multiply 1-digit numbers by 2-digit numbers",
+            "session": "Thursday, December 17, 2026 | 2:11 - 2:50 PM",
+            "flag": ""
+          },
+          {
+            "code": "FW9",
+            "name": "Multiplication facts to 12",
+            "session": "Thursday, December 17, 2026 | 2:11 - 2:50 PM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Joshua": {
+        "count": 2,
+        "skills": [
+          {
+            "code": "MLC",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "session": "Wednesday, December 16, 2026 | 9:20 - 10:47 PM",
+            "flag": ""
+          },
+          {
+            "code": "FW9",
+            "name": "Multiplication facts to 12",
+            "session": "Wednesday, December 16, 2026 | 9:20 - 10:47 PM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Melina": {
+        "count": 0,
+        "skills": [
+          {
+            "code": "GDW",
+            "name": "Multiply 1-digit numbers by 2-digit numbers",
+            "session": "Wednesday, December 16, 2026 | 2:08 - 2:31 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Allison": {
+        "count": 6,
+        "skills": [
+          {
+            "code": "DJ9",
+            "name": "Identify parallelograms",
+            "session": "Thursday, December 17, 2026 | 8:52 - 10:24 PM",
+            "flag": ""
+          },
+          {
+            "code": "BXV",
+            "name": "Find equivalent fractions using area models: two models",
+            "session": "Thursday, December 17, 2026 | 8:52 - 10:24 PM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Thursday, December 17, 2026 | 8:52 - 10:24 PM",
+            "flag": ""
+          },
+          {
+            "code": "MLC",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "session": "Thursday, December 17, 2026 | 3:46 - 4:02 PM",
+            "flag": ""
+          },
+          {
+            "code": "QG2",
+            "name": "Decompose fractions into unit fractions using models",
+            "session": "Thursday, December 17, 2026 | 1:54 - 2:43 PM",
+            "flag": ""
+          },
+          {
+            "code": "FW9",
+            "name": "Multiplication facts to 12",
+            "session": "Thursday, December 17, 2026 | 1:54 - 2:43 PM",
+            "flag": ""
+          },
+          {
+            "code": "5JY",
+            "name": "Beside and next to",
+            "session": "Tuesday, December 15, 2026 | 2:[credential:Greater Texas Credit Union] - 2:51 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "VCR",
+            "name": "Complete a pattern",
+            "session": "Tuesday, December 15, 2026 | 2:[credential:Greater Texas Credit Union] - 2:51 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Luis": {
+        "count": 2,
+        "skills": [
+          {
+            "code": "KVR",
+            "name": "Convert between place values",
+            "session": "Thursday, December 17, 2026 | 5:56 - 6:46 PM",
+            "flag": "?"
+          },
+          {
+            "code": "DSU",
+            "name": "Identify parallel, perpendicular, and intersecting lines",
+            "session": "Thursday, December 17, 2026 | 5:56 - 6:46 PM",
+            "flag": ""
+          },
+          {
+            "code": "Z2H",
+            "name": "Create figures with a given area",
+            "session": "Thursday, December 17, 2026 | 1:27 - 2:29 PM",
+            "flag": "?"
+          },
+          {
+            "code": "FW9",
+            "name": "Multiplication facts to 12",
+            "session": "Thursday, December 17, 2026 | 1:27 - 2:29 PM",
+            "flag": ""
+          },
+          {
+            "code": "VLH",
+            "name": "Classify angles",
+            "session": "Wednesday, December 16, 2026 | 4:03 - 4:04 PM",
+            "flag": "?"
+          },
+          {
+            "code": "VJY",
+            "name": "Adjacent angles",
+            "session": "Wednesday, December 16, 2026 | 4:06 - 4:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "HTH",
+            "name": "Measure and classify angles",
+            "session": "Wednesday, December 16, 2026 | 4:06 - 4:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "N77",
+            "name": "Acute, obtuse, and right triangles",
+            "session": "Wednesday, December 16, 2026 | 4:06 - 4:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "SQF",
+            "name": "Draw lines of symmetry",
+            "session": "Wednesday, December 16, 2026 | 4:06 - 4:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      }
+    },
+    "4C": {
+      "Aaron": {
+        "count": 9,
+        "skills": [
+          {
+            "code": "2BX",
+            "name": "Interpret picture graphs, tally charts, and tables",
+            "session": "Friday, December 18, 2026 | 8:16 - 9:05 AM",
+            "flag": "?"
+          },
+          {
+            "code": "WNG",
+            "name": "Fractions of a turn",
+            "session": "Friday, December 18, 2026 | 8:16 - 9:05 AM",
+            "flag": ""
+          },
+          {
+            "code": "BSJ",
+            "name": "Acute, right, obtuse, straight, and reflex angles",
+            "session": "Thursday, December 17, 2026 | 9:53 - 9:57 AM",
+            "flag": "?"
+          },
+          {
+            "code": "SQF",
+            "name": "Draw lines of symmetry",
+            "session": "Thursday, December 17, 2026 | 7:53 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "2AH",
+            "name": "Write an improper fraction as a sum of unit fractions",
+            "session": "Thursday, December 17, 2026 | 7:53 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "N72",
+            "name": "Angles as fractions of a circle",
+            "session": "Thursday, December 17, 2026 | 7:53 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "MHU",
+            "name": "Angles greater than, less than, or equal to a right angle",
+            "session": "Thursday, December 17, 2026 | 7:53 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "A5Y",
+            "name": "Integers on number lines",
+            "session": "Thursday, December 17, 2026 | 7:53 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "LBV",
+            "name": "Interpret tally charts",
+            "session": "Thursday, December 17, 2026 | 7:53 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "7QK",
+            "name": "Acute, obtuse, and right triangles",
+            "session": "Wednesday, December 16, 2026 | 5:30 - 5:55 PM",
+            "flag": ""
+          },
+          {
+            "code": "R5K",
+            "name": "Acute, right, obtuse, and straight angles",
+            "session": "Wednesday, December 16, 2026 | 5:30 - 5:55 PM",
+            "flag": "?"
+          },
+          {
+            "code": "8ZQ",
+            "name": "Compare numbers up to one billion",
+            "session": "Wednesday, December 16, 2026 | 5:30 - 5:55 PM",
+            "flag": "?"
+          },
+          {
+            "code": "9FD",
+            "name": "Identify lines of symmetry",
+            "session": "Wednesday, December 16, 2026 | 5:30 - 5:55 PM",
+            "flag": ""
+          },
+          {
+            "code": "6Y2",
+            "name": "Compare numbers up to one million",
+            "session": "Wednesday, December 16, 2026 | 5:30 - 5:55 PM",
+            "flag": "?"
+          },
+          {
+            "code": "SDQ",
+            "name": "Identify parallel lines",
+            "session": "Wednesday, December 16, 2026 | 2:[credential:Greater Texas Credit Union] - 2:53 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Wednesday, December 16, 2026 | 2:[credential:Greater Texas Credit Union] - 2:53 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "BSJ",
+            "name": "Acute, right, obtuse, straight, and reflex angles",
+            "session": "Monday, December 14, 2026 | 6:[credential:Greater Texas Credit Union] - 6:55 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "R5K",
+            "name": "Acute, right, obtuse, and straight angles",
+            "session": "Monday, December 14, 2026 | 6:[credential:Greater Texas Credit Union] - 6:55 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "94E",
+            "name": "Order numbers up to one million",
+            "session": "Monday, December 14, 2026 | 6:[credential:Greater Texas Credit Union] - 6:55 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "R5K",
+            "name": "Acute, right, obtuse, and straight angles",
+            "session": "Monday, December 7, 2026 | 1:[credential:Greater Texas Credit Union] - 1:31 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Adriana": {
+        "count": 2,
+        "skills": [
+          {
+            "code": "GMP",
+            "name": "Describe relationships among quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 2:47 - 3:19 PM",
+            "flag": ""
+          },
+          {
+            "code": "PCS",
+            "name": "Find equivalent fractions using multiplication",
+            "session": "Thursday, December 17, 2026 | 2:47 - 3:19 PM",
+            "flag": ""
+          },
+          {
+            "code": "VFV",
+            "name": "Understanding exponents",
+            "session": "Wednesday, December 9, 2026 | 8:56 - 9:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Ailyn": {
+        "count": 4,
+        "skills": [
+          {
+            "code": "N72",
+            "name": "Angles as fractions of a circle",
+            "session": "Friday, December 18, 2026 | 8:15 - 8:54 AM",
+            "flag": ""
+          },
+          {
+            "code": "EAH",
+            "name": "Write a fraction as a sum of fractions",
+            "session": "Friday, December 18, 2026 | 8:15 - 8:54 AM",
+            "flag": ""
+          },
+          {
+            "code": "QG2",
+            "name": "Decompose fractions into unit fractions using models",
+            "session": "Thursday, December 17, 2026 | 8:59 - 9:12 AM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Thursday, December 17, 2026 | 8:26 - 8:36 AM",
+            "flag": ""
+          },
+          {
+            "code": "MHU",
+            "name": "Angles greater than, less than, or equal to a right angle",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "DJ9",
+            "name": "Identify parallelograms",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "5WM",
+            "name": "Write a fraction as a sum of unit fractions",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "UEW",
+            "name": "Decompose fractions multiple ways",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "2AH",
+            "name": "Write an improper fraction as a sum of unit fractions",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "9EU",
+            "name": "Write an improper fraction as a sum of fractions",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "82N",
+            "name": "Identify the equivalent fraction",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "TQR",
+            "name": "Find equivalent fractions using area models: one model",
+            "session": "Tuesday, December 15, 2026 | 10:[credential:Greater Texas Credit Union] - 10:40 AM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Alia": {
+        "count": 11,
+        "skills": [
+          {
+            "code": "UQV",
+            "name": "Angles of 90, 180, 270, and 360 degrees",
+            "session": "Friday, December 18, 2026 | 8:14 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "QG2",
+            "name": "Decompose fractions into unit fractions using models",
+            "session": "Friday, December 18, 2026 | 8:14 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "TQR",
+            "name": "Find equivalent fractions using area models: one model",
+            "session": "Thursday, December 17, 2026 | 10:13 - 10:21 AM",
+            "flag": ""
+          },
+          {
+            "code": "9MK",
+            "name": "Points, lines, line segments, rays, and angles",
+            "session": "Thursday, December 17, 2026 | 8:24 - 8:29 AM",
+            "flag": ""
+          },
+          {
+            "code": "WNG",
+            "name": "Fractions of a turn",
+            "session": "Thursday, December 17, 2026 | 8:24 - 8:29 AM",
+            "flag": ""
+          },
+          {
+            "code": "MHU",
+            "name": "Angles greater than, less than, or equal to a right angle",
+            "session": "Thursday, December 17, 2026 | 8:15 - 8:17 AM",
+            "flag": ""
+          },
+          {
+            "code": "MWS",
+            "name": "Count lines of symmetry",
+            "session": "Thursday, December 17, 2026 | 7:54 - 8:04 AM",
+            "flag": ""
+          },
+          {
+            "code": "58M",
+            "name": "Parallel sides in quadrilaterals",
+            "session": "Wednesday, December 16, 2026 | 7:07 - 7:14 PM",
+            "flag": ""
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Wednesday, December 16, 2026 | 7:07 - 7:14 PM",
+            "flag": ""
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Wednesday, December 16, 2026 | 4:48 - 5:06 PM",
+            "flag": ""
+          },
+          {
+            "code": "7QK",
+            "name": "Acute, obtuse, and right triangles",
+            "session": "Wednesday, December 16, 2026 | 4:48 - 5:06 PM",
+            "flag": ""
+          },
+          {
+            "code": "9FD",
+            "name": "Identify lines of symmetry",
+            "session": "Wednesday, December 16, 2026 | 10:37 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "W6Z",
+            "name": "Acute, right, and obtuse angles",
+            "session": "Monday, December 7, 2026 | 1:[credential:Greater Texas Credit Union] - 1:49 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "PMT",
+            "name": "Identify perpendicular lines",
+            "session": "Monday, December 7, 2026 | 1:[credential:Greater Texas Credit Union] - 1:49 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Anthony": {
+        "count": 4,
+        "skills": [
+          {
+            "code": "VJY",
+            "name": "Adjacent angles",
+            "session": "Friday, December 18, 2026 | 8:52 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "MHU",
+            "name": "Angles greater than, less than, or equal to a right angle",
+            "session": "Thursday, December 17, 2026 | 8:01 - 9:12 AM",
+            "flag": ""
+          },
+          {
+            "code": "WNG",
+            "name": "Fractions of a turn",
+            "session": "Wednesday, December 16, 2026 | 5:06 - 5:18 PM",
+            "flag": ""
+          },
+          {
+            "code": "SQF",
+            "name": "Draw lines of symmetry",
+            "session": "Wednesday, December 16, 2026 | 5:06 - 5:18 PM",
+            "flag": ""
+          },
+          {
+            "code": "DSU",
+            "name": "Identify parallel, perpendicular, and intersecting lines",
+            "session": "Thursday, December 10, 2026 | 11:47 AM - 1:04 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "R9K",
+            "name": "Draw angles with a protractor",
+            "session": "Thursday, December 10, 2026 | 11:47 AM - 1:04 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "UQV",
+            "name": "Angles of 90, 180, 270, and 360 degrees",
+            "session": "Thursday, December 10, 2026 | 11:47 AM - 1:04 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "7QK",
+            "name": "Acute, obtuse, and right triangles",
+            "session": "Monday, December 7, 2026 | 1:31 - 1:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Ariel": {
+        "count": 1,
+        "skills": [
+          {
+            "code": "5WM",
+            "name": "Write a fraction as a sum of unit fractions",
+            "session": "Friday, December 18, 2026 | 8:14 - 8:52 AM",
+            "flag": ""
+          },
+          {
+            "code": "8ZQ",
+            "name": "Compare numbers up to one billion",
+            "session": "Thursday, December 17, 2026 | 8:19 - 9:08 AM",
+            "flag": "?"
+          },
+          {
+            "code": "VQG",
+            "name": "Interpret picture graphs - how many in a row or in all",
+            "session": "Thursday, December 17, 2026 | 8:19 - 9:08 AM",
+            "flag": "?"
+          },
+          {
+            "code": "W6Z",
+            "name": "Acute, right, and obtuse angles",
+            "session": "Friday, December 11, 2026 | 11:38 - 11:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "SDQ",
+            "name": "Identify parallel lines",
+            "session": "Thursday, December 10, 2026 | 11:29 AM - 1:04 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "EN6",
+            "name": "Addition word problems - sums to 20",
+            "session": "Thursday, December 10, 2026 | 11:29 AM - 1:04 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "David": {
+        "count": 8,
+        "skills": [
+          {
+            "code": "DJ9",
+            "name": "Identify parallelograms",
+            "session": "Thursday, December 17, 2026 | 8:31 - 8:36 PM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Thursday, December 17, 2026 | 8:31 - 8:36 PM",
+            "flag": ""
+          },
+          {
+            "code": "82T",
+            "name": "Area",
+            "session": "Thursday, December 17, 2026 | 9:53 - 9:55 AM",
+            "flag": ""
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 9:05 - 9:06 AM",
+            "flag": ""
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Thursday, December 17, 2026 | 7:58 - 8:15 AM",
+            "flag": ""
+          },
+          {
+            "code": "MHU",
+            "name": "Angles greater than, less than, or equal to a right angle",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 8:34 PM",
+            "flag": ""
+          },
+          {
+            "code": "WNG",
+            "name": "Fractions of a turn",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 8:34 PM",
+            "flag": ""
+          },
+          {
+            "code": "MWS",
+            "name": "Count lines of symmetry",
+            "session": "Wednesday, December 16, 2026 | 7:56 - 8:34 PM",
+            "flag": ""
+          },
+          {
+            "code": "SQF",
+            "name": "Draw lines of symmetry",
+            "session": "Wednesday, December 16, 2026 | 10:16 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          },
+          {
+            "code": "NCN",
+            "name": "Measure angles with a protractor",
+            "session": "Monday, December 7, 2026 | 1:[credential:Greater Texas Credit Union] - 1:30 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Deyverson": {
+        "count": 12,
+        "skills": [
+          {
+            "code": "YUA",
+            "name": "Angle measures: word problems",
+            "session": "Friday, December 18, 2026 | 8:13 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "GMP",
+            "name": "Describe relationships among quadrilaterals",
+            "session": "Friday, December 18, 2026 | 8:13 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "Q68",
+            "name": "Use fractions to find the measure of an angle",
+            "session": "Thursday, December 17, 2026 | 6:03 - 6:15 PM",
+            "flag": ""
+          },
+          {
+            "code": "VJY",
+            "name": "Adjacent angles",
+            "session": "Thursday, December 17, 2026 | 6:03 - 6:15 PM",
+            "flag": ""
+          },
+          {
+            "code": "MWS",
+            "name": "Count lines of symmetry",
+            "session": "Thursday, December 17, 2026 | 9:51 - 9:57 AM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Thursday, December 17, 2026 | 7:54 - 8:22 AM",
+            "flag": ""
+          },
+          {
+            "code": "DJ9",
+            "name": "Identify parallelograms",
+            "session": "Thursday, December 17, 2026 | 7:54 - 8:22 AM",
+            "flag": ""
+          },
+          {
+            "code": "58M",
+            "name": "Parallel sides in quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 7:54 - 8:22 AM",
+            "flag": ""
+          },
+          {
+            "code": "PTK",
+            "name": "Sides and angles of quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 7:54 - 8:22 AM",
+            "flag": ""
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 7:54 - 8:22 AM",
+            "flag": ""
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Wednesday, December 16, 2026 | 5:14 - 5:18 PM",
+            "flag": ""
+          },
+          {
+            "code": "WNG",
+            "name": "Fractions of a turn",
+            "session": "Wednesday, December 16, 2026 | 5:14 - 5:18 PM",
+            "flag": ""
+          },
+          {
+            "code": "A5G",
+            "name": "Use a protractor to measure angles",
+            "session": "Monday, December 7, 2026 | 1:[credential:Greater Texas Credit Union] - 1:33 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "SDQ",
+            "name": "Identify parallel lines",
+            "session": "Monday, December 7, 2026 | 1:[credential:Greater Texas Credit Union] - 1:33 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Dulce": {
+        "count": 5,
+        "skills": [
+          {
+            "code": "TQR",
+            "name": "Find equivalent fractions using area models: one model",
+            "session": "Friday, December 18, 2026 | 8:44 - 9:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "LUJ",
+            "name": "Estimate angle measurements",
+            "session": "Thursday, December 17, 2026 | 8:04 - 9:06 AM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Thursday, December 17, 2026 | 8:04 - 9:06 AM",
+            "flag": ""
+          },
+          {
+            "code": "R5K",
+            "name": "Acute, right, obtuse, and straight angles",
+            "session": "Thursday, December 17, 2026 | 8:04 - 9:06 AM",
+            "flag": "?"
+          },
+          {
+            "code": "2AH",
+            "name": "Write an improper fraction as a sum of unit fractions",
+            "session": "Thursday, December 17, 2026 | 8:04 - 9:06 AM",
+            "flag": ""
+          },
+          {
+            "code": "9MK",
+            "name": "Points, lines, line segments, rays, and angles",
+            "session": "Wednesday, December 16, 2026 | 5:11 - 5:18 PM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Genesis": {
+        "count": 7,
+        "skills": [
+          {
+            "code": "VJY",
+            "name": "Adjacent angles",
+            "session": "Thursday, December 17, 2026 | 4:05 - 4:29 PM",
+            "flag": ""
+          },
+          {
+            "code": "WNG",
+            "name": "Fractions of a turn",
+            "session": "Thursday, December 17, 2026 | 4:05 - 4:29 PM",
+            "flag": ""
+          },
+          {
+            "code": "58M",
+            "name": "Parallel sides in quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 9:53 - 10:06 AM",
+            "flag": ""
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Thursday, December 17, 2026 | 7:55 - 8:30 AM",
+            "flag": ""
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Thursday, December 17, 2026 | 7:55 - 8:30 AM",
+            "flag": ""
+          },
+          {
+            "code": "DJ9",
+            "name": "Identify parallelograms",
+            "session": "Wednesday, December 16, 2026 | 3:55 - 4:21 PM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Wednesday, December 16, 2026 | 3:55 - 4:21 PM",
+            "flag": ""
+          },
+          {
+            "code": "MWS",
+            "name": "Count lines of symmetry",
+            "session": "Friday, December 18, 2026 | 8:13 - 8:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Javier": {
+        "count": 5,
+        "skills": [
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Friday, December 18, 2026 | 8:41 - 9:01 AM",
+            "flag": ""
+          },
+          {
+            "code": "WNG",
+            "name": "Fractions of a turn",
+            "session": "Friday, December 18, 2026 | 8:41 - 9:01 AM",
+            "flag": ""
+          },
+          {
+            "code": "VJY",
+            "name": "Adjacent angles",
+            "session": "Thursday, December 17, 2026 | 9:54 - 10:07 AM",
+            "flag": ""
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Thursday, December 17, 2026 | 8:05 - 8:44 AM",
+            "flag": ""
+          },
+          {
+            "code": "N72",
+            "name": "Angles as fractions of a circle",
+            "session": "Thursday, December 17, 2026 | 8:05 - 8:44 AM",
+            "flag": ""
+          },
+          {
+            "code": "ME9",
+            "name": "Subtract money up to $1: word problems",
+            "session": "Thursday, December 10, 2026 | 10:38 AM - 1:54 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "GE8",
+            "name": "Divide larger numbers by 1-digit numbers",
+            "session": "Thursday, December 10, 2026 | 10:38 AM - 1:54 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "MLC",
+            "name": "Multiply a 2-digit number by a 2-digit number",
+            "session": "Thursday, December 10, 2026 | 10:38 AM - 1:54 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "URU",
+            "name": "Multiply 2-digit numbers by 2-digit numbers using the distributive property",
+            "session": "Thursday, December 10, 2026 | 10:38 AM - 1:54 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "PMT",
+            "name": "Identify perpendicular lines",
+            "session": "Thursday, December 10, 2026 | 10:38 AM - 1:54 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "GZG",
+            "name": "Multiply a 2-digit number by a 2-digit number: word problems",
+            "session": "Thursday, December 10, 2026 | 10:38 AM - 1:54 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "W6T",
+            "name": "Classify quadrilaterals I",
+            "session": "Thursday, December 10, 2026 | 10:38 AM - 1:54 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "SDQ",
+            "name": "Identify parallel lines",
+            "session": "Thursday, December 10, 2026 | 10:38 AM - 1:54 PM",
+            "flag": "boundary"
+          },
+          {
+            "code": "MGS",
+            "name": "Match unit fractions to models",
+            "session": "Monday, December 7, 2026 | 1:[credential:Greater Texas Credit Union] - 1:36 PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Jorge": {
+        "count": 8,
+        "skills": [
+          {
+            "code": "T7L",
+            "name": "Purchases - do you have enough money - up to $10",
+            "session": "Friday, December 18, 2026 | 8:41 - 9:07 AM",
+            "flag": "?"
+          },
+          {
+            "code": "HTH",
+            "name": "Measure and classify angles",
+            "session": "Friday, December 18, 2026 | 8:41 - 9:07 AM",
+            "flag": "?"
+          },
+          {
+            "code": "JL7",
+            "name": "Parallel, perpendicular, and intersecting lines",
+            "session": "Thursday, December 17, 2026 | 9:56 - 10:03 AM",
+            "flag": "?"
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Thursday, December 17, 2026 | 8:06 - 9:00 AM",
+            "flag": ""
+          },
+          {
+            "code": "N72",
+            "name": "Angles as fractions of a circle",
+            "session": "Thursday, December 17, 2026 | 8:06 - 9:00 AM",
+            "flag": ""
+          },
+          {
+            "code": "NCN",
+            "name": "Measure angles with a protractor",
+            "session": "Thursday, December 17, 2026 | 8:06 - 9:00 AM",
+            "flag": ""
+          },
+          {
+            "code": "R9K",
+            "name": "Draw angles with a protractor",
+            "session": "Wednesday, December 16, 2026 | 6:10 - 7:25 PM",
+            "flag": ""
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Wednesday, December 16, 2026 | 6:10 - 7:25 PM",
+            "flag": ""
+          },
+          {
+            "code": "VJY",
+            "name": "Adjacent angles",
+            "session": "Wednesday, December 16, 2026 | 6:10 - 7:25 PM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Wednesday, December 16, 2026 | 6:10 - 7:25 PM",
+            "flag": ""
+          },
+          {
+            "code": "MHU",
+            "name": "Angles greater than, less than, or equal to a right angle",
+            "session": "Wednesday, December 16, 2026 | 6:10 - 7:25 PM",
+            "flag": ""
+          },
+          {
+            "code": "UQV",
+            "name": "Angles of 90, 180, 270, and 360 degrees",
+            "session": "Thursday, December 10, 2026 | 8:19 - 8:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Mario": {
+        "count": 5,
+        "skills": [
+          {
+            "code": "58M",
+            "name": "Parallel sides in quadrilaterals",
+            "session": "Friday, December 18, 2026 | 8:13 - 8:25 AM",
+            "flag": ""
+          },
+          {
+            "code": "SQF",
+            "name": "Draw lines of symmetry",
+            "session": "Thursday, December 17, 2026 | 8:04 - 8:48 AM",
+            "flag": ""
+          },
+          {
+            "code": "PCS",
+            "name": "Find equivalent fractions using multiplication",
+            "session": "Thursday, December 17, 2026 | 8:04 - 8:48 AM",
+            "flag": ""
+          },
+          {
+            "code": "UQV",
+            "name": "Angles of 90, 180, 270, and 360 degrees",
+            "session": "Wednesday, December 16, 2026 | 4:43 - 4:49 PM",
+            "flag": ""
+          },
+          {
+            "code": "UGT",
+            "name": "Identify trapezoids",
+            "session": "Wednesday, December 16, 2026 | 4:27 - 4:32 PM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Mia": {
+        "count": 1,
+        "skills": [
+          {
+            "code": "7QK",
+            "name": "Acute, obtuse, and right triangles",
+            "session": "Wednesday, December 16, 2026 | 9:08 - 9:15 PM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Richard": {
+        "count": 2,
+        "skills": [
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Wednesday, December 16, 2026 | 2:36 - 2:46 PM",
+            "flag": ""
+          },
+          {
+            "code": "W6Z",
+            "name": "Acute, right, and obtuse angles",
+            "session": "Wednesday, December 16, 2026 | 2:36 - 2:46 PM",
+            "flag": ""
+          },
+          {
+            "code": "2TW",
+            "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+            "session": "Wednesday, December 9, 2026 | 3:55 - 4:[credential:Greater Texas Credit Union] PM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Samara": {
+        "count": 4,
+        "skills": [
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Friday, December 18, 2026 | 8:14 - 8:43 AM",
+            "flag": ""
+          },
+          {
+            "code": "58M",
+            "name": "Parallel sides in quadrilaterals",
+            "session": "Friday, December 18, 2026 | 8:14 - 8:43 AM",
+            "flag": ""
+          },
+          {
+            "code": "82N",
+            "name": "Identify the equivalent fraction",
+            "session": "Wednesday, December 16, 2026 | 8:49 - 8:54 PM",
+            "flag": ""
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Wednesday, December 16, 2026 | 8:49 - 8:54 PM",
+            "flag": ""
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      },
+      "Wilber": {
+        "count": 5,
+        "skills": [
+          {
+            "code": "58M",
+            "name": "Parallel sides in quadrilaterals",
+            "session": "Friday, December 18, 2026 | 8:41 - 9:08 AM",
+            "flag": ""
+          },
+          {
+            "code": "EMG",
+            "name": "Classify quadrilaterals",
+            "session": "Friday, December 18, 2026 | 8:41 - 9:08 AM",
+            "flag": ""
+          },
+          {
+            "code": "KUU",
+            "name": "Identify rhombuses",
+            "session": "Friday, December 18, 2026 | 8:41 - 9:08 AM",
+            "flag": "?"
+          },
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "session": "Thursday, December 17, 2026 | 9:54 - 10:06 AM",
+            "flag": ""
+          },
+          {
+            "code": "YHL",
+            "name": "Match fractions to models",
+            "session": "Thursday, December 17, 2026 | 7:49 - 8:43 AM",
+            "flag": "?"
+          },
+          {
+            "code": "DJ9",
+            "name": "Identify parallelograms",
+            "session": "Thursday, December 17, 2026 | 7:49 - 8:43 AM",
+            "flag": ""
+          },
+          {
+            "code": "9EU",
+            "name": "Write an improper fraction as a sum of fractions",
+            "session": "Thursday, December 17, 2026 | 7:49 - 8:43 AM",
+            "flag": ""
+          },
+          {
+            "code": "2AH",
+            "name": "Write an improper fraction as a sum of unit fractions",
+            "session": "Wednesday, December 16, 2026 | 10:11 - 10:[credential:Greater Texas Credit Union] AM",
+            "flag": "boundary"
+          }
+        ],
+        "card_read_label": "Dec 18 9:07–9:09 a.m. snapshot; minimum",
+        "approximate": false
+      }
+    }
   }
 }
