@@ -10819,5 +10819,115 @@
       }
     },
     "label_read_at": "2026-12-17T20:06:28.011Z"
+  },
+  "homework": {
+    "windowStart": "2026-12-17T14:30:00-06:00",
+    "windowEnd": "2026-12-18T08:40:49-06:00",
+    "classes": {
+      "4B": {},
+      "4C": {
+        "Adriana": {
+          "count": 2,
+          "skills": [
+            {
+              "name": "Describe relationships among quadrilaterals",
+              "code": "GMP",
+              "minutes": "16 min",
+              "session": "Dec 17, 2:47–3:19 p.m."
+            },
+            {
+              "name": "Find equivalent fractions using multiplication",
+              "code": "PCS",
+              "minutes": "14 min",
+              "session": "Dec 17, 2:47–3:19 p.m."
+            }
+          ]
+        },
+        "David": {
+          "count": 2,
+          "skills": [
+            {
+              "name": "Identify parallelograms",
+              "code": "DJ9",
+              "minutes": "1 min",
+              "session": "Dec 17, 8:31–8:36 p.m."
+            },
+            {
+              "name": "Identify rectangles",
+              "code": "GHH",
+              "minutes": "2 min",
+              "session": "Dec 17, 8:31–8:36 p.m."
+            }
+          ]
+        },
+        "Deyverson": {
+          "count": 2,
+          "skills": [
+            {
+              "name": "Use fractions to find the measure of an angle",
+              "code": "Q68",
+              "minutes": "4 min",
+              "session": "Dec 17, 6:03–6:15 p.m."
+            },
+            {
+              "name": "Adjacent angles",
+              "code": "VJY",
+              "minutes": "4 min",
+              "session": "Dec 17, 6:03–6:15 p.m."
+            }
+          ]
+        },
+        "Genesis": {
+          "count": 2,
+          "skills": [
+            {
+              "name": "Adjacent angles",
+              "code": "VJY",
+              "minutes": "15 min",
+              "session": "Dec 17, 4:05–4:29 p.m."
+            },
+            {
+              "name": "Fractions of a turn",
+              "code": "WNG",
+              "minutes": "2 min",
+              "session": "Dec 17, 4:05–4:29 p.m."
+            }
+          ]
+        },
+        "Ailyn": {
+          "count": 1,
+          "skills": [
+            {
+              "name": "Write a fraction as a sum of fractions",
+              "code": "EAH",
+              "minutes": "<1 min",
+              "session": "Dec 18, 8:15–8:30 a.m."
+            }
+          ]
+        },
+        "Mario": {
+          "count": 1,
+          "skills": [
+            {
+              "name": "Parallel sides in quadrilaterals",
+              "code": "58M",
+              "minutes": "6 min",
+              "session": "Dec 18, 8:13–8:25 a.m."
+            }
+          ]
+        },
+        "Samara": {
+          "count": 1,
+          "skills": [
+            {
+              "name": "Parallel sides in quadrilaterals",
+              "code": "58M",
+              "minutes": "4 min",
+              "session": "Dec 18, 8:14–8:27 a.m."
+            }
+          ]
+        }
+      }
+    }
   }
 }
