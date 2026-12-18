@@ -11082,7 +11082,7 @@
           ]
         },
         "Genesis": {
-          "count": 2,
+          "count": 3,
           "skills": [
             {
               "name": "Adjacent angles",
@@ -11095,8 +11095,15 @@
               "code": "WNG",
               "minutes": "2 min",
               "session": "Dec 17, 4:05–4:29 p.m."
+            },
+            {
+              "name": "Count lines of symmetry",
+              "code": "MWS",
+              "minutes": "8 min",
+              "session": "Dec 18, session began 8:13 a.m.; end unreadable"
             }
-          ]
+          ],
+          "note": "Observed minimum; session end unreadable."
         },
         "Ailyn": {
           "count": 1,
