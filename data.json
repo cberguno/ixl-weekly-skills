@@ -1,5 +1,5 @@
 {
-  "refreshed_at": "2026-12-18T07:07:28-06:00",
+  "refreshed_at": "2026-12-18T09:09:11-06:00",
   "start": "December 11, 2026 at 3:00 p.m.",
   "end": "December 18, 2026 at 3:00 p.m.",
   "classes": {
@@ -17490,5 +17490,7 @@
         "approximate": false
       }
     }
-  }
+  },
+  "weekly_refreshed_at": "2026-12-18T07:07:28-06:00",
+  "refreshed_at_note": "End of sequential Monthly and Recess IXL reads; other views retain their own snapshot times."
 }
