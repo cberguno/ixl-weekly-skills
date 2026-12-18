@@ -11173,6 +11173,64 @@
             }
           ],
           "note": "Observed minimum; later work not checked."
+        },
+        "Anthony": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Dulce": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Javier": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Mia": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Richard": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Jorge": {
+          "count": 0,
+          "label": "No marked mastery observed",
+          "skills": [
+            {
+              "name": "Measure and classify angles",
+              "code": "HTH",
+              "minutes": "4 min",
+              "session": "Dec 18, 8:41–8:48 a.m.",
+              "flag": "?"
+            }
+          ],
+          "note": "? = unmarked, excluded from count; later work not checked."
+        },
+        "Wilber": {
+          "count": 0,
+          "label": "No marked mastery observed",
+          "skills": [
+            {
+              "name": "Identify rhombuses",
+              "code": "KUU",
+              "minutes": "1 min",
+              "session": "Dec 18, 8:41–8:49 a.m.",
+              "flag": "?"
+            }
+          ],
+          "note": "? = unmarked, excluded from count; later work not checked."
         }
       }
     }
