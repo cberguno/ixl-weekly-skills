@@ -78,15 +78,9 @@ function renderHomework(){
  for(const [id,c] of [['homework-b','4B'],['homework-c','4C']])$(id).setAttribute('aria-pressed',String(hwClass===c));
  const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
  const part=k=>Number(parts.find(x=>x.type===k).value), prev=new Date(Date.UTC(part('year'),part('month')-1,part('day')-1)).toISOString().slice(0,10);
- const hw=data.homework, matches=hw?.windowStart?.slice(0,16)===prev+'T14:30';
- $('homework-note').textContent=matches?'Snapshot, not live. IXL session clock zone unverified. Counts marked minimum may omit boundary sessions.':'';
- $('homework-grid').replaceChildren(...roster[hwClass].map(name=>{
- const card=document.createElement('article');card.className='tile';card.style.cssText='height:auto;min-height:100px;padding:.8rem;border:2px solid #a83560';
- const title=document.createElement('div');title.className='name';title.textContent=displayName(name);card.append(title);
- const entry=matches?hw.classes?.[hwClass]?.[name]:null;
- const p=document.createElement('p');p.textContent=entry && Array.isArray(entry.skills) && entry.skills.length ? entry.count+' mastered minimum' : 'Unavailable';card.append(p);
- if(entry && Array.isArray(entry.skills) && entry.skills.length){const list=document.createElement('ul');list.className='homework-skills';for(const skill of entry.skills){const li=document.createElement('li');li.textContent=skill.name+' · '+skill.minutes+' · session '+skill.session;list.append(li)}card.append(list)}
- return card}));
+ const windowStart=prev+'T14:30'; const windowEnd=new Date(); // Desired interval; current source remains unverified.
+ $('homework-note').textContent='';
+ $('homework-grid').replaceChildren(...roster[hwClass].map(name=>{const card=document.createElement('article');card.className='tile';card.style.cssText='height:auto;min-height:100px;padding:.8rem;border:2px solid #a83560';const title=document.createElement('div');title.className='name';title.textContent=displayName(name);const status=document.createElement('p');status.textContent='Unavailable';card.append(title,status);return card}));
 }
 const hwIreadyClick=irTab.onclick;irTab.onclick=()=>{hwView.hidden=true;hwTab.setAttribute('aria-pressed','false');hwIreadyClick()};
 hwTab.onclick=()=>{select('homework');hwView.hidden=false;hwTab.setAttribute('aria-pressed','true');renderHomework()};$('homework-b').onclick=()=>{hwClass='4B';renderHomework()};$('homework-c').onclick=()=>{hwClass='4C';renderHomework()};
