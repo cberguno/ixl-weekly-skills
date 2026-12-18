@@ -10848,7 +10848,8 @@
               "minutes": "15 min",
               "session": "Dec 17, 3:46–4:02 p.m."
             }
-          ]
+          ],
+          "note": "Additional 100s in a session crossing 2:30 are not counted; timing unresolved."
         },
         "Arturo": {
           "count": 6,
@@ -10883,7 +10884,8 @@
               "minutes": "1 min",
               "session": "Dec 17, 6:05–6:55 p.m."
             }
-          ]
+          ],
+          "note": "Additional 100s in a session crossing 2:30 are not counted; timing unresolved."
         },
         "Josiah": {
           "count": 2,
@@ -10898,7 +10900,8 @@
               "minutes": "4 min",
               "session": "Dec 17, 3:49–4:11 p.m."
             }
-          ]
+          ],
+          "note": "Additional 100s in a session crossing 2:30 are not counted; timing unresolved."
         },
         "Luis": {
           "count": 1,
@@ -10909,6 +10912,121 @@
               "session": "Dec 17, 5:56–6:46 p.m."
             }
           ]
+        },
+        "Andres Castillo": {
+          "count": 1,
+          "skills": [
+            {
+              "name": "Parallel sides in quadrilaterals",
+              "minutes": "2 min",
+              "session": "Dec 17, 9:10–10:11 p.m.",
+              "flag": ""
+            },
+            {
+              "name": "Squares up to 12 x 12",
+              "minutes": "4 min",
+              "session": "Dec 17, 9:10–10:11 p.m.",
+              "flag": "?"
+            },
+            {
+              "name": "Multiply three or more numbers",
+              "minutes": "6 min",
+              "session": "Dec 17, 9:10–10:11 p.m.",
+              "flag": "?"
+            },
+            {
+              "name": "Add, subtract, multiply, and divide",
+              "minutes": "21 min",
+              "session": "Dec 17, 9:10–10:11 p.m.",
+              "flag": "?"
+            },
+            {
+              "name": "Multiply 1-digit numbers by 2-digit numbers without regrouping",
+              "minutes": "6 min",
+              "session": "Dec 17, 4:06–4:50 p.m.",
+              "flag": "?"
+            }
+          ],
+          "note": "? = unmarked, excluded from count."
+        },
+        "Cesar": {
+          "count": 0,
+          "label": "No marked mastery observed",
+          "skills": [
+            {
+              "name": "Multiply 1-digit numbers by 2-digit numbers without regrouping",
+              "minutes": "4 min",
+              "session": "Dec 17, 6:13–7:24 p.m.",
+              "flag": "?"
+            },
+            {
+              "name": "Convert time units",
+              "minutes": "7 min",
+              "session": "Dec 17, 6:13–7:24 p.m.",
+              "flag": "?"
+            }
+          ],
+          "note": "? = unmarked, excluded from count."
+        },
+        "Anyelin": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Cruz": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Joshua": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Scarlett": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Deyberson": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Melina": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Yareli": {
+          "count": 0,
+          "label": "No mastery observed in window",
+          "skills": [],
+          "note": "Snapshot only; later work not checked."
+        },
+        "Christopher": {
+          "count": 0,
+          "label": "Boundary session: timing unresolved",
+          "skills": [],
+          "note": "4 masteries in a session crossing 2:30; timing unresolved."
+        },
+        "Logan": {
+          "count": 0,
+          "label": "Boundary session: timing unresolved",
+          "skills": [],
+          "note": "3 masteries in a session crossing 2:30; timing unresolved."
+        },
+        "Nicole": {
+          "count": 0,
+          "label": "Boundary session: timing unresolved",
+          "skills": [],
+          "note": "2 masteries in a session crossing 2:30; timing unresolved."
         }
       },
       "4C": {

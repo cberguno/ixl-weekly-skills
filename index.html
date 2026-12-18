@@ -84,8 +84,8 @@ function renderHomework(){
  const card=document.createElement('article');card.className='tile';card.style.cssText='height:auto;min-height:100px;padding:.8rem;border:2px solid #a83560';
  const title=document.createElement('div');title.className='name';title.textContent=displayName(name);card.append(title);
  const entry=matches?hw.classes?.[hwClass]?.[name]:null;
- const p=document.createElement('p');p.textContent=entry && Array.isArray(entry.skills) && entry.skills.length ? entry.count+' mastered minimum' : 'Unavailable';card.append(p);
- if(entry && Array.isArray(entry.skills) && entry.skills.length){const list=document.createElement('ul');list.className='homework-skills';for(const skill of entry.skills){const li=document.createElement('li');li.textContent=skill.name+' · '+skill.minutes+' · session '+skill.session;list.append(li)}card.append(list)}
+ const p=document.createElement('p');p.textContent=entry ? (entry.label || entry.count+' mastered minimum') : 'Unavailable';card.append(p);
+ if(entry && Array.isArray(entry.skills) && entry.skills.length){const list=document.createElement('ul');list.className='homework-skills';for(const skill of entry.skills){const li=document.createElement('li');li.textContent=(skill.flag?skill.flag+' ':'')+skill.name+' · '+skill.minutes+' · session '+skill.session;list.append(li)}card.append(list)} if(entry?.note){const n=document.createElement('p');n.textContent=entry.note;card.append(n)}
  return card}));
 }
 const hwIreadyClick=irTab.onclick;irTab.onclick=()=>{hwView.hidden=true;hwTab.setAttribute('aria-pressed','false');hwIreadyClick()};
