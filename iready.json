@@ -1,505 +1,1389 @@
 {
-  "read_at": "2026-12-16T14:15:52-06:00",
+  "source": "i-Ready Math Student Detail export, December 1–18, 2026",
   "classes": {
     "4B": {
-      "Allison": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-16": 0
+      "Allison": [
+        {
+          "lesson": "Add Within 100 on Number Lines, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "58",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Practice: Add Within 100 on Number Lines, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "14",
+          "attempt": ""
         }
-      },
-      "Andres Castillo": {
-        "daily": {
-          "2026-12-14": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 1
+      ],
+      "Andres Castillo": [
+        {
+          "lesson": "Practice: Addition Using Number Lines",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/16/26",
+          "minutes": "18",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-14": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 1
-        }
-      },
-      "Anyelin": {
-        "daily": {
-          "2026-12-14": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Understand Addition Using Number Lines",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "22",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-14": 1,
-          "2026-12-16": 0
-        }
-      },
-      "Arturo": {
-        "daily": {
-          "2026-12-16": 1
+        {
+          "lesson": "Understand Number Lines",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/14/26",
+          "minutes": "21",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-16": 0
+        {
+          "lesson": "Understand Subtraction Using Number Lines, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "29",
+          "attempt": ""
         }
-      },
-      "Cesar": {
-        "daily": {
-          "2026-12-16": 1
+      ],
+      "Anyelin": [
+        {
+          "lesson": "Practice: Number Partners for 10",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/14/26",
+          "minutes": "15",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-16": 1
+        {
+          "lesson": "Identify Two-Dimensional Shapes",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "12",
+          "attempt": ""
         }
-      },
-      "Christopher": {
-        "daily": {
-          "2026-12-09": 1,
-          "2026-12-14": 1,
-          "2026-12-16": 1
+      ],
+      "Arturo": [
+        {
+          "lesson": "Place Value, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/17/26",
+          "minutes": "32",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-09": 1,
-          "2026-12-14": 1,
-          "2026-12-16": 1
-        }
-      },
-      "Cruz": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Classify and Compare Quadrilaterals",
+          "status": "Completed",
+          "passed": "Not Passed",
+          "score": "50%",
+          "date": "12/16/26",
+          "minutes": "15",
+          "attempt": "2"
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Understand Categories of Shapes",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "19",
+          "attempt": ""
         }
-      },
-      "Deyberson": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-16": 0
+      ],
+      "Cesar": [
+        {
+          "lesson": "Divide Whole Numbers, Part 2",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/15/26",
+          "minutes": "87",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-16": 0
-        }
-      },
-      "Joshua": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Find Equivalent Fractions",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/16/26",
+          "minutes": "31",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Practice: Find Equivalent Fractions",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "18",
+          "attempt": "2"
         }
-      },
-      "Josiah": {
-        "daily": {
-          "2026-12-14": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 1
+      ],
+      "Christopher": [
+        {
+          "lesson": "Add by Breaking Apart Two-Digit Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/09/26",
+          "minutes": "27",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-14": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 1
-        }
-      },
-      "Logan": {
-        "daily": {
-          "2026-12-14": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Add Within 100 on Number Lines, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/16/26",
+          "minutes": "27",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-14": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 1
-        }
-      },
-      "Luis": {
-        "daily": {
-          "2026-12-14": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Practice: Add by Breaking Apart Two-Digit Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/14/26",
+          "minutes": "19",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-14": 1,
-          "2026-12-16": 1
-        }
-      },
-      "Melina": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Practice: Add Within 100 on Number Lines, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "13",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Practice: Identify Two or Four Equal Parts",
+          "status": "Canceled",
+          "passed": "",
+          "score": "",
+          "date": "12/02/26",
+          "minutes": "14",
+          "attempt": ""
         }
-      },
-      "Nicole": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
+      ],
+      "Cruz": [
+        {
+          "lesson": "Add Within 100 on Number Lines, Part 2",
+          "status": "Canceled",
+          "passed": "",
+          "score": "",
+          "date": "12/02/26",
+          "minutes": "51",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
-        }
-      },
-      "Scarlett": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Divide Shapes Into Three Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/15/26",
+          "minutes": "17",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-16": 1
-        }
-      },
-      "Yareli": {
-        "daily": {
-          "2026-12-14": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Divide Shapes Into Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/16/26",
+          "minutes": "18",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-14": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Practice: Identify Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/17/26",
+          "minutes": "14",
+          "attempt": ""
         }
-      }
+      ],
+      "Deyberson": [
+        {
+          "lesson": "Number Partners for 3",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/17/26",
+          "minutes": "36",
+          "attempt": ""
+        },
+        {
+          "lesson": "Number Partners for 4 and 5",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "15",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Add and Subtract Within 5",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/16/26",
+          "minutes": "16",
+          "attempt": ""
+        },
+        {
+          "lesson": "Subtract Within 5",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "38",
+          "attempt": ""
+        }
+      ],
+      "Joshua": [
+        {
+          "lesson": "Practice: Use Mental Math Strategies to Add",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "39",
+          "attempt": ""
+        },
+        {
+          "lesson": "Use Mental Math Strategies to Add",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/16/26",
+          "minutes": "26",
+          "attempt": ""
+        },
+        {
+          "lesson": "Use Mental Math to Add (Near Doubles)",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "57",
+          "attempt": ""
+        }
+      ],
+      "Josiah": [
+        {
+          "lesson": "Draw Scaled Picture Graphs",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "92%",
+          "date": "12/17/26",
+          "minutes": "18",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes Into Three Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/14/26",
+          "minutes": "9",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes Into Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "16",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Identify Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/16/26",
+          "minutes": "9",
+          "attempt": ""
+        }
+      ],
+      "Logan": [
+        {
+          "lesson": "Multiplication Word Problems",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/14/26",
+          "minutes": "16",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiplicative Comparison Word Problems, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "71%",
+          "date": "12/15/26",
+          "minutes": "9",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiplicative Comparison Word Problems, Part 2",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/16/26",
+          "minutes": "14",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Multiplicative Comparison Problems",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "27",
+          "attempt": ""
+        }
+      ],
+      "Luis": [
+        {
+          "lesson": "Multiplication Word Problems",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/16/26",
+          "minutes": "27",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiplicative Comparison Word Problems, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "26",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Solve Problems Using Scaled Bar Graphs",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/15/26",
+          "minutes": "22",
+          "attempt": ""
+        },
+        {
+          "lesson": "Solve Problems Using Scaled Bar Graphs",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/14/26",
+          "minutes": "32",
+          "attempt": ""
+        }
+      ],
+      "Melina": [
+        {
+          "lesson": "Practice: Subtract Within 100 on Number Lines",
+          "status": "Canceled",
+          "passed": "",
+          "score": "",
+          "date": "12/02/26",
+          "minutes": "1",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes Into Three Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/15/26",
+          "minutes": "38",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes Into Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/16/26",
+          "minutes": "23",
+          "attempt": ""
+        }
+      ],
+      "Nicole": [
+        {
+          "lesson": "Practice: Add Within 100 on Number Lines, Part 2",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/15/26",
+          "minutes": "43",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Subtract Within 100 on Number Lines",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "16",
+          "attempt": ""
+        },
+        {
+          "lesson": "Subtract Within 100 on Number Lines",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/16/26",
+          "minutes": "25",
+          "attempt": ""
+        }
+      ],
+      "Scarlett": [
+        {
+          "lesson": "Order Numbers to 120",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "29",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Order Numbers 1 to 20",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/16/26",
+          "minutes": "12",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Subtraction Using Number Lines, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "59",
+          "attempt": ""
+        }
+      ],
+      "Yareli": [
+        {
+          "lesson": "Practice: Compare Fractions",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/14/26",
+          "minutes": "32",
+          "attempt": "2"
+        },
+        {
+          "lesson": "Division Word Problems, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/16/26",
+          "minutes": "24",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Division & Subtraction Word Problems",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "71%",
+          "date": "12/17/26",
+          "minutes": "25",
+          "attempt": ""
+        },
+        {
+          "lesson": "Understand Division, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "26",
+          "attempt": ""
+        }
+      ]
     },
     "4C": {
-      "Aaron": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-04": 2,
-          "2026-12-16": 0
+      "Aaron": [
+        {
+          "lesson": "Break Apart a Number to Multiply, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "88%",
+          "date": "12/15/26",
+          "minutes": "37",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-04": 2,
-          "2026-12-16": 0
-        }
-      },
-      "Adriana": {
-        "daily": {
-          "2026-12-04": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Break Apart a Number to Multiply, Part 2",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "17",
+          "attempt": "2"
         },
-        "passed": {
-          "2026-12-04": 1,
-          "2026-12-16": 0
-        }
-      },
-      "Ailyn": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-04": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Practice: Multiples of 6",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "5",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-04": 0,
-          "2026-12-16": 0
-        }
-      },
-      "Alia": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Practice: Multiply Within 100",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/04/26",
+          "minutes": "10",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-16": 0
-        }
-      },
-      "Anthony": {
-        "daily": {
-          "2026-12-14": 1,
-          "2026-12-15": 1,
-          "2026-12-04": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Practice: Multiplying by 0 and 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/03/26",
+          "minutes": "12",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-14": 1,
-          "2026-12-15": 0,
-          "2026-12-04": 1,
-          "2026-12-16": 0
-        }
-      },
-      "Ariel": {
-        "daily": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Divide Shapes Into Three Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/03/26",
+          "minutes": "8",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 0
-        }
-      },
-      "David": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-14": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Divide Shapes Into Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/03/26",
+          "minutes": "13",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-14": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Practice: Identify Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/04/26",
+          "minutes": "9",
+          "attempt": ""
         }
-      },
-      "Deyverson": {
-        "daily": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-07": 1,
-          "2026-12-16": 1
+      ],
+      "Adriana": [
+        {
+          "lesson": "Division Word Problems, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/17/26",
+          "minutes": "34",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-07": 1,
-          "2026-12-16": 1
-        }
-      },
-      "Dulce": {
-        "daily": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Practice: Division & Subtraction Word Problems",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "5",
+          "attempt": "2"
         },
-        "passed": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Understand Division, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/04/26",
+          "minutes": "16",
+          "attempt": ""
         }
-      },
-      "Genesis": {
-        "daily": {
-          "2026-12-07": 1,
-          "2026-12-15": 2,
-          "2026-12-16": 0
+      ],
+      "Ailyn": [
+        {
+          "lesson": "Draw Scaled Picture Graphs",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/18/26",
+          "minutes": "14",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-07": 1,
-          "2026-12-15": 2,
-          "2026-12-16": 0
-        }
-      },
-      "Javier": {
-        "daily": {
-          "2026-12-04": 2,
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Practice: Tell and Write Time",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/17/26",
+          "minutes": "30",
+          "attempt": "2"
         },
-        "passed": {
-          "2026-12-04": 2,
-          "2026-12-15": 1,
-          "2026-12-16": 1
+        {
+          "lesson": "Tell and Write Time",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/15/26",
+          "minutes": "24",
+          "attempt": "2"
         }
-      },
-      "Jorge": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-04": 1,
-          "2026-12-16": 0
+      ],
+      "Alia": [
+        {
+          "lesson": "Compare Decimals",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "45",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-04": 1,
-          "2026-12-16": 0
-        }
-      },
-      "Mario": {
-        "daily": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Decimals on a Number Line",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/17/26",
+          "minutes": "29",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 0
-        }
-      },
-      "Mia": {
-        "daily": {
-          "2026-12-15": 2,
-          "2026-12-07": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Fractions as Tenths and Hundredths",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "71%",
+          "date": "12/02/26",
+          "minutes": "39",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 2,
-          "2026-12-07": 1,
-          "2026-12-16": 0
-        }
-      },
-      "Richard": {
-        "daily": {
-          "2026-12-16": 0
+        {
+          "lesson": "Understand and Model Decimals",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/03/26",
+          "minutes": "26",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-16": 0
-        }
-      },
-      "Samara": {
-        "daily": {
-          "2026-12-15": 1,
-          "2026-12-04": 2,
-          "2026-12-16": 0
+        {
+          "lesson": "Identify Points, Lines, and Rays",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "75%",
+          "date": "12/18/26",
+          "minutes": "25",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-15": 1,
-          "2026-12-04": 2,
-          "2026-12-16": 0
+        {
+          "lesson": "Measure Angles",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/18/26",
+          "minutes": "32",
+          "attempt": ""
         }
-      },
-      "Wilber": {
-        "daily": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 0
+      ],
+      "Anthony": [
+        {
+          "lesson": "Practice: Add and Subtract Fractions",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/03/26",
+          "minutes": "22",
+          "attempt": ""
         },
-        "passed": {
-          "2026-12-04": 1,
-          "2026-12-15": 1,
-          "2026-12-16": 0
+        {
+          "lesson": "Division Word Problems, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/14/26",
+          "minutes": "32",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Division & Subtraction Word Problems",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "71%",
+          "date": "12/17/26",
+          "minutes": "17",
+          "attempt": "2"
+        },
+        {
+          "lesson": "Understand Division, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/04/26",
+          "minutes": "14",
+          "attempt": ""
+        },
+        {
+          "lesson": "Understand Division, Part 2",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "7",
+          "attempt": ""
         }
-      }
-    }
-  },
-  "unmatched": [],
-  "note": "Math lesson report, Dec 16 snapshot. Completed includes not passed; same lesson retries count once.",
-  "read_at_4B": "2026-12-16T14:15:52-06:00",
-  "read_at_4C": "2026-12-16T14:15:52-06:00",
-  "logan_checked_at": "2026-12-16T13:43:09-06:00",
-  "snapshot_2026_12_17_4C": {
-    "checked_at": "2026-12-17T10:39:00-06:00",
-    "date": "2026-12-17",
-    "subject": "Math",
-    "source": "i-Ready (My Path)",
-    "results": {
-      "Ailyn": {
-        "lesson": "Practice: Tell and Write Time",
-        "status": "Not Passed",
-        "score_percent": 50,
-        "attempt_in_progress": "Second attempt in progress"
-      },
-      "Alia": {
-        "lesson": "Decimals on a Number Line",
-        "status": "Passed",
-        "score_percent": 67
-      },
-      "Anthony": {
-        "lesson": "Practice: Division & Subtraction Word Problems, 2nd attempt",
-        "status": "Passed",
-        "score_percent": 71
-      },
-      "Ariel": {
-        "lesson": "Add To and Put Together Word Problems",
-        "status": "Passed",
-        "score_percent": 67
-      },
-      "Deyverson": {
-        "lesson": "Multiply a Fraction by a Whole Number",
-        "status": "Passed",
-        "score_percent": 100,
-        "second_lesson": {
+      ],
+      "Ariel": [
+        {
+          "lesson": "Practice: Subtract Within 100 on Number Lines",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/04/26",
+          "minutes": "20",
+          "attempt": ""
+        },
+        {
+          "lesson": "\"Add To\" and \"Put Together\" Word Problems",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/17/26",
+          "minutes": "12",
+          "attempt": ""
+        },
+        {
+          "lesson": "Add in Any Order",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "7",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Add and Subtract Within 10",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "18",
+          "attempt": ""
+        }
+      ],
+      "David": [
+        {
+          "lesson": "Decimal Place Value, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "75%",
+          "date": "12/15/26",
+          "minutes": "28",
+          "attempt": ""
+        },
+        {
+          "lesson": "Decimal Place Value, Part 2",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/17/26",
+          "minutes": "31",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiply and Divide Decimals by Powers of 10",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/18/26",
+          "minutes": "38",
+          "attempt": ""
+        },
+        {
+          "lesson": "Understand Powers of 10",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/14/26",
+          "minutes": "53",
+          "attempt": ""
+        }
+      ],
+      "Deyverson": [
+        {
+          "lesson": "Add Mixed Numbers with Like Denominators",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/04/26",
+          "minutes": "16",
+          "attempt": ""
+        },
+        {
+          "lesson": "Decompose Fractions",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/03/26",
+          "minutes": "25",
+          "attempt": ""
+        },
+        {
+          "lesson": "Fractions as Tenths and Hundredths",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/18/26",
+          "minutes": "16",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiply a Fraction by a Whole Number",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "20",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiply a Unit Fraction by a Whole Number",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/16/26",
+          "minutes": "13",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Add and Subtract Mixed Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/15/26",
+          "minutes": "15",
+          "attempt": ""
+        },
+        {
           "lesson": "Practice: Multiply a Fraction by a Whole Number",
-          "score_percent": 100,
-          "status": "Passed"
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "13",
+          "attempt": ""
+        },
+        {
+          "lesson": "Subtract Mixed Numbers with Like Denominators",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/07/26",
+          "minutes": "26",
+          "attempt": ""
+        },
+        {
+          "lesson": "Understand and Model Decimals",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/18/26",
+          "minutes": "16",
+          "attempt": ""
         }
-      },
-      "Genesis": {
-        "lesson": "Practice: Division & Subtraction Word Problems",
-        "status": "Passed",
-        "score_percent": 86,
-        "attempt_in_progress": null,
-        "attempt_label": "Second attempt passed; first attempt not passed, 57%"
-      },
-      "Javier": {
-        "lesson": "Multiplicative Comparison Word Problems, Part 2",
-        "status": "Passed",
-        "score_percent": 71,
-        "second_lesson": {
+      ],
+      "Dulce": [
+        {
+          "lesson": "Multiply by Multiples of 10",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "34",
+          "attempt": ""
+        },
+        {
+          "lesson": "Understand What a Fraction Is",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "10",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes Into Three Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/02/26",
+          "minutes": "9",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes Into Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/04/26",
+          "minutes": "13",
+          "attempt": "2"
+        },
+        {
+          "lesson": "Practice: Identify Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "16",
+          "attempt": ""
+        }
+      ],
+      "Genesis": [
+        {
+          "lesson": "Multiply by Multiples of 10",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/07/26",
+          "minutes": "23",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Subtract on Number Lines (Within 100)",
+          "status": "Canceled",
+          "passed": "",
+          "score": "",
+          "date": "12/02/26",
+          "minutes": "37",
+          "attempt": ""
+        },
+        {
+          "lesson": "Division Word Problems, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "71%",
+          "date": "12/15/26",
+          "minutes": "27",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Division & Subtraction Word Problems",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/17/26",
+          "minutes": "12",
+          "attempt": "2"
+        },
+        {
+          "lesson": "Understand Division, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "15",
+          "attempt": ""
+        },
+        {
+          "lesson": "Understand Division, Part 2",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/18/26",
+          "minutes": "19",
+          "attempt": ""
+        }
+      ],
+      "Javier": [
+        {
+          "lesson": "Practice: Subtract Whole Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "93%",
+          "date": "12/04/26",
+          "minutes": "14",
+          "attempt": ""
+        },
+        {
+          "lesson": "Subtract Whole Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "93%",
+          "date": "12/04/26",
+          "minutes": "28",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiplication Word Problems",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/15/26",
+          "minutes": "25",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiplicative Comparison Word Problems, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/16/26",
+          "minutes": "13",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiplicative Comparison Word Problems, Part 2",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "71%",
+          "date": "12/17/26",
+          "minutes": "21",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiplicative Comparison Word Problems, Part 3",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/18/26",
+          "minutes": "17",
+          "attempt": ""
+        },
+        {
           "lesson": "Practice: Multiplicative Comparison Problems",
-          "status": "Passed",
-          "score_percent": 86
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/17/26",
+          "minutes": "15",
+          "attempt": ""
         }
-      },
-      "Mia": {
-        "lesson": "Build Teen Numbers",
-        "status": "Passed",
-        "score_percent": 100,
-        "second_lesson": {
-          "lesson": "Practice: Build Teen Numbers",
-          "score_percent": 100,
-          "status": "Passed"
+      ],
+      "Jorge": [
+        {
+          "lesson": "Divide Whole Numbers, Part 1",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "17",
+          "attempt": ""
+        },
+        {
+          "lesson": "Multiply Two-Digit Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "86%",
+          "date": "12/15/26",
+          "minutes": "44",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Multiply by One-Digit Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "75%",
+          "date": "12/04/26",
+          "minutes": "16",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Multiply Two-Digit Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "92%",
+          "date": "12/17/26",
+          "minutes": "25",
+          "attempt": ""
         }
-      },
-      "Richard": {
-        "lesson": "Multiply by Multiples of 10",
-        "status": "Passed",
-        "score_percent": 100
-      },
-      "Samara": {
-        "lesson": "Understand Division, Part 1",
-        "status": "Passed",
-        "score_percent": 100
-      },
-      "David": {
-        "lesson": "Decimal Place Value Part 2",
-        "status": "Passed",
-        "score_percent": 86
-      },
-      "Wilber": {
-        "lesson": "Practice: Attributes of Shapes",
-        "status": "Passed",
-        "score_percent": 83,
-        "second_lesson": {
-          "lesson": "Divide Shapes into Two Equal Parts",
-          "status": "Passed",
-          "score_percent": 83
-        }
-      },
-      "Mario": {
-        "lesson": "Practice: Place Value",
-        "status": "Passed",
-        "score_percent": 67,
-        "second_lesson": {
+      ],
+      "Mario": [
+        {
+          "lesson": "Place Value, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/04/26",
+          "minutes": "23",
+          "attempt": ""
+        },
+        {
+          "lesson": "Place Value, Part 2",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "43",
+          "attempt": ""
+        },
+        {
           "lesson": "Practice: Compare Whole Numbers",
-          "status": "Passed",
-          "score_percent": 100
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "9",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Place Value",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/17/26",
+          "minutes": "28",
+          "attempt": ""
+        },
+        {
+          "lesson": "Round Whole Numbers",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "4",
+          "attempt": ""
+        },
+        {
+          "lesson": "Classify and Compare Quadrilaterals",
+          "status": "Canceled",
+          "passed": "",
+          "score": "",
+          "date": "12/02/26",
+          "minutes": "5",
+          "attempt": ""
         }
-      },
-      "Aaron": {
-        "lesson": "Break Apart a Number to Multiply Part 2",
-        "status": "Passed",
-        "score_percent": 100,
-        "attempt_in_progress": null,
-        "attempt_label": "Second attempt passed; first attempt not passed, 57%"
-      },
-      "Adriana": {
-        "lesson": "Division Word Problems Part 1",
-        "status": "Passed",
-        "score_percent": 86
-      },
-      "Jorge": {
-        "lesson": "Practice: Multiply Two-Digit Numbers",
-        "status": "Passed",
-        "score_percent": 92
-      }
-    },
-    "no_completion": [
-      "Dulce"
-    ],
-    "reading_completions": 0,
-    "in_progress": {
-      "Dulce": "Math lesson in progress"
+      ],
+      "Richard": [
+        {
+          "lesson": "Multiply by Multiples of 10",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "38",
+          "attempt": ""
+        },
+        {
+          "lesson": "Break Apart a Number to Multiply, Part 2",
+          "status": "Canceled",
+          "passed": "",
+          "score": "",
+          "date": "12/02/26",
+          "minutes": "37",
+          "attempt": ""
+        },
+        {
+          "lesson": "Understand Division, Part 1",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "3",
+          "attempt": ""
+        }
+      ],
+      "Samara": [
+        {
+          "lesson": "Multiply by Multiples of 10",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "75%",
+          "date": "12/15/26",
+          "minutes": "23",
+          "attempt": "2"
+        },
+        {
+          "lesson": "Division Word Problems, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/18/26",
+          "minutes": "34",
+          "attempt": ""
+        },
+        {
+          "lesson": "Understand Division, Part 1",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "27",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes Into Three Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/03/26",
+          "minutes": "8",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes Into Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/04/26",
+          "minutes": "15",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Identify Two, Three, or Four Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/04/26",
+          "minutes": "8",
+          "attempt": ""
+        }
+      ],
+      "Wilber": [
+        {
+          "lesson": "Add to Subtract Within 100 on Number Lines, Part 2",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/04/26",
+          "minutes": "28",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes into Four Equal Parts",
+          "status": "Completed",
+          "passed": "Not Passed",
+          "score": "33%",
+          "date": "12/18/26",
+          "minutes": "25",
+          "attempt": ""
+        },
+        {
+          "lesson": "Divide Shapes into Two Equal Parts",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/17/26",
+          "minutes": "9",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Attributes of Shapes",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "83%",
+          "date": "12/17/26",
+          "minutes": "13",
+          "attempt": ""
+        },
+        {
+          "lesson": "Understand Attributes of Shapes",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "67%",
+          "date": "12/15/26",
+          "minutes": "19",
+          "attempt": ""
+        }
+      ],
+      "Mia": [
+        {
+          "lesson": "Build Teen Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "17",
+          "attempt": ""
+        },
+        {
+          "lesson": "Identify Teen Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "13",
+          "attempt": ""
+        },
+        {
+          "lesson": "Order Numbers to 120",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/02/26",
+          "minutes": "17",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Build Teen Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/17/26",
+          "minutes": "13",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Identify Teen Numbers",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/15/26",
+          "minutes": "15",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Order Numbers 1 to 20",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/02/26",
+          "minutes": "9",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Order Numbers to 120",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/07/26",
+          "minutes": "20",
+          "attempt": ""
+        }
+      ]
     }
   }
 }

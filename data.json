@@ -1,7 +1,7 @@
 {
-  "refreshed_at": "2026-12-18T09:33:38-06:00",
+  "refreshed_at": "2026-12-18T09:50:31-06:00",
   "start": "December 11, 2026 at 3:30 p.m.",
-  "end": "December 18, 2026 at sequential read 9:32–9:33 a.m. Central",
+  "end": "December 18, 2026 at sequential read 9:46–9:50 a.m. Central",
   "classes": {
     "4B": {
       "Allison": {
@@ -1879,7 +1879,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "7 min",
-            "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+            "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
           },
           {
             "code": "BSJ",
@@ -1935,7 +1935,7 @@
             "category": "S",
             "flag": "",
             "minutes": "4 min",
-            "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+            "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
           },
           {
             "code": "QG2",
@@ -1944,7 +1944,7 @@
             "category": "S",
             "flag": "",
             "minutes": "14 min",
-            "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+            "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
           },
           {
             "code": "WNG",
@@ -1953,7 +1953,7 @@
             "category": "S",
             "flag": "",
             "minutes": "5 min",
-            "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+            "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
           },
           {
             "code": "SQF",
@@ -2105,7 +2105,7 @@
       "Adriana": {
         "session_marker_counts": {
           "S": 10,
-          "F": 0,
+          "F": 1,
           "SF": 0,
           "U": 2
         },
@@ -2117,7 +2117,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "16 min",
-            "session": "Friday, December 18, 2026 | 8:47 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:47 - 9:45 AM"
           },
           {
             "code": "RG2",
@@ -2130,6 +2130,15 @@
           }
         ],
         "qualified_skills": [
+          {
+            "code": "M9W",
+            "name": "Count sides and corners",
+            "grade": "IXL",
+            "category": "F",
+            "flag": "",
+            "minutes": "3 min",
+            "session": "Friday, December 18, 2026 | 8:47 - 9:45 AM"
+          },
           {
             "code": "GMP",
             "name": "Describe relationships among quadrilaterals",
@@ -2382,7 +2391,7 @@
       },
       "Alia": {
         "session_marker_counts": {
-          "S": 21,
+          "S": 22,
           "F": 0,
           "SF": 0,
           "U": 0
@@ -2390,13 +2399,22 @@
         "unmarked_skills": [],
         "qualified_skills": [
           {
+            "code": "2AH",
+            "name": "Write an improper fraction as a sum of unit fractions",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "8 min",
+            "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
+          },
+          {
             "code": "RK8",
             "name": "Measure angles on a circle",
             "grade": "IXL",
             "category": "S",
             "flag": "",
             "minutes": "16 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
           },
           {
             "code": "UQV",
@@ -2405,7 +2423,7 @@
             "category": "S",
             "flag": "",
             "minutes": "3 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
           },
           {
             "code": "QG2",
@@ -2414,7 +2432,7 @@
             "category": "S",
             "flag": "",
             "minutes": "24 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
           },
           {
             "code": "TQR",
@@ -2583,7 +2601,7 @@
       },
       "Anthony": {
         "session_marker_counts": {
-          "S": 14,
+          "S": 15,
           "F": 4,
           "SF": 1,
           "U": 9
@@ -2673,13 +2691,22 @@
         ],
         "qualified_skills": [
           {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "2 min",
+            "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
+          },
+          {
             "code": "DJ9",
             "name": "Identify parallelograms",
             "grade": "IXL",
             "category": "S",
             "flag": "",
             "minutes": "2 min",
-            "session": "Friday, December 18, 2026 | 8:52 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
           },
           {
             "code": "VJY",
@@ -2688,7 +2715,7 @@
             "category": "SF",
             "flag": "",
             "minutes": "12 min",
-            "session": "Friday, December 18, 2026 | 8:52 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
           },
           {
             "code": "MHU",
@@ -2848,7 +2875,7 @@
       },
       "Ariel": {
         "session_marker_counts": {
-          "S": 6,
+          "S": 7,
           "F": 2,
           "SF": 0,
           "U": 3
@@ -2883,6 +2910,15 @@
           }
         ],
         "qualified_skills": [
+          {
+            "code": "QG2",
+            "name": "Decompose fractions into unit fractions using models",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "31 min",
+            "session": "Friday, December 18, 2026 | 8:57 - 9:46 AM"
+          },
           {
             "code": "5WM",
             "name": "Write a fraction as a sum of unit fractions",
@@ -3208,11 +3244,20 @@
       "Deyverson": {
         "session_marker_counts": {
           "S": 27,
-          "F": 0,
+          "F": 1,
           "SF": 0,
-          "U": 7
+          "U": 8
         },
         "unmarked_skills": [
+          {
+            "code": "XFF",
+            "name": "Evaluate powers",
+            "grade": "IXL",
+            "category": "U",
+            "flag": "?",
+            "minutes": "4 min",
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
+          },
           {
             "code": "L6A",
             "name": "Which figure is being described?",
@@ -3220,7 +3265,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "2 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "BMV",
@@ -3229,7 +3274,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "5 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "9RJ",
@@ -3238,7 +3283,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "3 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "AWM",
@@ -3279,13 +3324,22 @@
         ],
         "qualified_skills": [
           {
+            "code": "6P7",
+            "name": "Convert fractions and mixed numbers to decimals - denominators of 10 and 100",
+            "grade": "IXL",
+            "category": "F",
+            "flag": "",
+            "minutes": "4 min",
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
+          },
+          {
             "code": "CKN",
             "name": "Pick all the names for a quadrilateral",
             "grade": "IXL",
             "category": "S",
             "flag": "",
             "minutes": "3 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "YUA",
@@ -3294,7 +3348,7 @@
             "category": "S",
             "flag": "",
             "minutes": "10 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "GMP",
@@ -3303,7 +3357,7 @@
             "category": "S",
             "flag": "",
             "minutes": "9 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "Q68",
@@ -3526,7 +3580,7 @@
       },
       "Dulce": {
         "session_marker_counts": {
-          "S": 14,
+          "S": 15,
           "F": 0,
           "SF": 0,
           "U": 3
@@ -3562,13 +3616,22 @@
         ],
         "qualified_skills": [
           {
+            "code": "PMT",
+            "name": "Identify perpendicular lines",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "5 min",
+            "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
+          },
+          {
             "code": "9EU",
             "name": "Write an improper fraction as a sum of fractions",
             "grade": "IXL",
             "category": "S",
             "flag": "",
             "minutes": "8 min",
-            "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
           },
           {
             "code": "EAH",
@@ -3577,7 +3640,7 @@
             "category": "S",
             "flag": "",
             "minutes": "12 min",
-            "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
           },
           {
             "code": "TQR",
@@ -3586,7 +3649,7 @@
             "category": "S",
             "flag": "",
             "minutes": "2 min",
-            "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
           },
           {
             "code": "LUJ",
@@ -3896,9 +3959,18 @@
           "S": 17,
           "F": 0,
           "SF": 1,
-          "U": 3
+          "U": 4
         },
         "unmarked_skills": [
+          {
+            "code": "GZ9",
+            "name": "Measure angles with a protractor",
+            "grade": "IXL",
+            "category": "U",
+            "flag": "?",
+            "minutes": "2 min",
+            "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
+          },
           {
             "code": "8K7",
             "name": "Multiply 2-digit numbers by 2-digit numbers using area models",
@@ -3935,7 +4007,7 @@
             "category": "S",
             "flag": "",
             "minutes": "4 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
           },
           {
             "code": "WNG",
@@ -3944,7 +4016,7 @@
             "category": "S",
             "flag": "",
             "minutes": "1 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
           },
           {
             "code": "VJY",
@@ -4491,12 +4563,21 @@
       "Richard": {
         "session_marker_counts": {
           "S": 9,
-          "F": 0,
+          "F": 1,
           "SF": 1,
           "U": 0
         },
         "unmarked_skills": [],
         "qualified_skills": [
+          {
+            "code": "NLE",
+            "name": "Show fractions: area models",
+            "grade": "IXL",
+            "category": "F",
+            "flag": "",
+            "minutes": "4 min",
+            "session": "Friday, December 18, 2026 | 8:52 - 9:46 AM"
+          },
           {
             "code": "UEW",
             "name": "Decompose fractions multiple ways",
@@ -4504,7 +4585,7 @@
             "category": "SF",
             "flag": "",
             "minutes": "3 min",
-            "session": "Friday, December 18, 2026 | 8:52 - 9:29 AM"
+            "session": "Friday, December 18, 2026 | 8:52 - 9:46 AM"
           },
           {
             "code": "GHH",
@@ -4592,7 +4673,7 @@
       },
       "Samara": {
         "session_marker_counts": {
-          "S": 14,
+          "S": 15,
           "F": 0,
           "SF": 0,
           "U": 0
@@ -4600,13 +4681,22 @@
         "unmarked_skills": [],
         "qualified_skills": [
           {
+            "code": "UQV",
+            "name": "Angles of 90, 180, 270, and 360 degrees",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "5 min",
+            "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
+          },
+          {
             "code": "EMG",
             "name": "Classify quadrilaterals",
             "grade": "IXL",
             "category": "S",
             "flag": "",
             "minutes": "16 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
           },
           {
             "code": "58M",
@@ -4615,7 +4705,7 @@
             "category": "S",
             "flag": "",
             "minutes": "4 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
           },
           {
             "code": "82N",
@@ -4743,7 +4833,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "1 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
           },
           {
             "code": "YHL",
@@ -4772,7 +4862,7 @@
             "category": "S",
             "flag": "",
             "minutes": "1 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
           },
           {
             "code": "EMG",
@@ -4781,7 +4871,7 @@
             "category": "S",
             "flag": "",
             "minutes": "5 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
           },
           {
             "code": "GHH",
@@ -4863,9 +4953,19 @@
           "S": 7,
           "F": 4,
           "SF": 3,
-          "U": 0
+          "U": 1
         },
-        "unmarked_skills": [],
+        "unmarked_skills": [
+          {
+            "code": "TDE",
+            "name": "Compare fractions with like denominators using models",
+            "grade": "IXL",
+            "category": "U",
+            "flag": "?",
+            "minutes": "2 min",
+            "session": "Friday, December 18, 2026 | 9:37 - 9:46 AM"
+          }
+        ],
         "qualified_skills": [
           {
             "code": "DJ9",
@@ -7363,17 +7463,26 @@
   },
   "monthly_skills": {
     "start": "December 1, 2026",
-    "through": "December 18, 2026; sequential reads 9:32–9:33 a.m. Central",
+    "through": "December 18, 2026; sequential reads 9:46–9:50 a.m. Central",
     "classes": {
       "4C": {
         "Deyverson": {
           "session_marker_counts": {
             "S": 55,
-            "F": 2,
+            "F": 3,
             "SF": 2,
-            "U": 16
+            "U": 17
           },
           "unmarked_skills": [
+            {
+              "code": "XFF",
+              "name": "Evaluate powers",
+              "grade": "IXL",
+              "category": "U",
+              "flag": "?",
+              "minutes": "4 min",
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
+            },
             {
               "code": "L6A",
               "name": "Which figure is being described?",
@@ -7381,7 +7490,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "BMV",
@@ -7390,7 +7499,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "9RJ",
@@ -7399,7 +7508,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "AWM",
@@ -7521,13 +7630,22 @@
           ],
           "qualified_skills": [
             {
+              "code": "6P7",
+              "name": "Convert fractions and mixed numbers to decimals - denominators of 10 and 100",
+              "grade": "IXL",
+              "category": "F",
+              "flag": "",
+              "minutes": "4 min",
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
+            },
+            {
               "code": "CKN",
               "name": "Pick all the names for a quadrilateral",
               "grade": "IXL",
               "category": "S",
               "flag": "",
               "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "YUA",
@@ -7536,7 +7654,7 @@
               "category": "S",
               "flag": "",
               "minutes": "10 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "GMP",
@@ -7545,7 +7663,7 @@
               "category": "S",
               "flag": "",
               "minutes": "9 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "Q68",
@@ -8059,9 +8177,18 @@
             "S": 37,
             "F": 4,
             "SF": 1,
-            "U": 14
+            "U": 15
           },
           "unmarked_skills": [
+            {
+              "code": "GZ9",
+              "name": "Measure angles with a protractor",
+              "grade": "IXL",
+              "category": "U",
+              "flag": "?",
+              "minutes": "2 min",
+              "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
+            },
             {
               "code": "8K7",
               "name": "Multiply 2-digit numbers by 2-digit numbers using area models",
@@ -8197,7 +8324,7 @@
               "category": "S",
               "flag": "",
               "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
             },
             {
               "code": "WNG",
@@ -8206,7 +8333,7 @@
               "category": "S",
               "flag": "",
               "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
             },
             {
               "code": "VJY",
@@ -9090,7 +9217,7 @@
         },
         "Anthony": {
           "session_marker_counts": {
-            "S": 28,
+            "S": 29,
             "F": 8,
             "SF": 2,
             "U": 14
@@ -9225,13 +9352,22 @@
           ],
           "qualified_skills": [
             {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "2 min",
+              "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
+            },
+            {
               "code": "DJ9",
               "name": "Identify parallelograms",
               "grade": "IXL",
               "category": "S",
               "flag": "",
               "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
             },
             {
               "code": "VJY",
@@ -9240,7 +9376,7 @@
               "category": "SF",
               "flag": "",
               "minutes": "12 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
             },
             {
               "code": "MHU",
@@ -10047,7 +10183,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "7 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+              "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
             },
             {
               "code": "BSJ",
@@ -10157,7 +10293,7 @@
               "category": "S",
               "flag": "",
               "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+              "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
             },
             {
               "code": "QG2",
@@ -10166,7 +10302,7 @@
               "category": "S",
               "flag": "",
               "minutes": "14 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+              "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
             },
             {
               "code": "WNG",
@@ -10175,7 +10311,7 @@
               "category": "S",
               "flag": "",
               "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+              "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
             },
             {
               "code": "SQF",
@@ -11202,7 +11338,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
             },
             {
               "code": "YHL",
@@ -11267,7 +11403,7 @@
               "category": "S",
               "flag": "",
               "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
             },
             {
               "code": "EMG",
@@ -11276,7 +11412,7 @@
               "category": "S",
               "flag": "",
               "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
             },
             {
               "code": "GHH",
@@ -11773,7 +11909,7 @@
         },
         "Samara": {
           "session_marker_counts": {
-            "S": 21,
+            "S": 22,
             "F": 4,
             "SF": 2,
             "U": 0
@@ -11781,13 +11917,22 @@
           "unmarked_skills": [],
           "qualified_skills": [
             {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "5 min",
+              "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
+            },
+            {
               "code": "EMG",
               "name": "Classify quadrilaterals",
               "grade": "IXL",
               "category": "S",
               "flag": "",
               "minutes": "16 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
             },
             {
               "code": "58M",
@@ -11796,7 +11941,7 @@
               "category": "S",
               "flag": "",
               "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
             },
             {
               "code": "82N",
@@ -12028,7 +12173,7 @@
         },
         "Ariel": {
           "session_marker_counts": {
-            "S": 14,
+            "S": 15,
             "F": 6,
             "SF": 0,
             "U": 3
@@ -12063,6 +12208,15 @@
             }
           ],
           "qualified_skills": [
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "31 min",
+              "session": "Friday, December 18, 2026 | 8:57 - 9:46 AM"
+            },
             {
               "code": "5WM",
               "name": "Write a fraction as a sum of unit fractions",
@@ -12248,7 +12402,7 @@
         },
         "Dulce": {
           "session_marker_counts": {
-            "S": 19,
+            "S": 20,
             "F": 3,
             "SF": 0,
             "U": 3
@@ -12284,13 +12438,22 @@
           ],
           "qualified_skills": [
             {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "5 min",
+              "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
+            },
+            {
               "code": "9EU",
               "name": "Write an improper fraction as a sum of fractions",
               "grade": "IXL",
               "category": "S",
               "flag": "",
               "minutes": "8 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
             },
             {
               "code": "EAH",
@@ -12299,7 +12462,7 @@
               "category": "S",
               "flag": "",
               "minutes": "12 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
             },
             {
               "code": "TQR",
@@ -12308,7 +12471,7 @@
               "category": "S",
               "flag": "",
               "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
             },
             {
               "code": "LUJ",
@@ -12487,7 +12650,7 @@
         "Adriana": {
           "session_marker_counts": {
             "S": 14,
-            "F": 3,
+            "F": 4,
             "SF": 1,
             "U": 4
           },
@@ -12499,7 +12662,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "16 min",
-              "session": "Friday, December 18, 2026 | 8:47 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:47 - 9:45 AM"
             },
             {
               "code": "RG2",
@@ -12530,6 +12693,15 @@
             }
           ],
           "qualified_skills": [
+            {
+              "code": "M9W",
+              "name": "Count sides and corners",
+              "grade": "IXL",
+              "category": "F",
+              "flag": "",
+              "minutes": "3 min",
+              "session": "Friday, December 18, 2026 | 8:47 - 9:45 AM"
+            },
             {
               "code": "GMP",
               "name": "Describe relationships among quadrilaterals",
@@ -12697,7 +12869,7 @@
         },
         "Alia": {
           "session_marker_counts": {
-            "S": 28,
+            "S": 29,
             "F": 1,
             "SF": 0,
             "U": 0
@@ -12705,13 +12877,22 @@
           "unmarked_skills": [],
           "qualified_skills": [
             {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "8 min",
+              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
+            },
+            {
               "code": "RK8",
               "name": "Measure angles on a circle",
               "grade": "IXL",
               "category": "S",
               "flag": "",
               "minutes": "16 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
             },
             {
               "code": "UQV",
@@ -12720,7 +12901,7 @@
               "category": "S",
               "flag": "",
               "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
             },
             {
               "code": "QG2",
@@ -12729,7 +12910,7 @@
               "category": "S",
               "flag": "",
               "minutes": "24 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
             },
             {
               "code": "TQR",
@@ -12973,9 +13154,19 @@
             "S": 9,
             "F": 8,
             "SF": 3,
-            "U": 0
+            "U": 1
           },
-          "unmarked_skills": [],
+          "unmarked_skills": [
+            {
+              "code": "TDE",
+              "name": "Compare fractions with like denominators using models",
+              "grade": "IXL",
+              "category": "U",
+              "flag": "?",
+              "minutes": "2 min",
+              "session": "Friday, December 18, 2026 | 9:37 - 9:46 AM"
+            }
+          ],
           "qualified_skills": [
             {
               "code": "DJ9",
@@ -13163,7 +13354,7 @@
         "Richard": {
           "session_marker_counts": {
             "S": 11,
-            "F": 0,
+            "F": 1,
             "SF": 2,
             "U": 2
           },
@@ -13189,13 +13380,22 @@
           ],
           "qualified_skills": [
             {
+              "code": "NLE",
+              "name": "Show fractions: area models",
+              "grade": "IXL",
+              "category": "F",
+              "flag": "",
+              "minutes": "4 min",
+              "session": "Friday, December 18, 2026 | 8:52 - 9:46 AM"
+            },
+            {
               "code": "UEW",
               "name": "Decompose fractions multiple ways",
               "grade": "IXL",
               "category": "SF",
               "flag": "",
               "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 9:29 AM"
+              "session": "Friday, December 18, 2026 | 8:52 - 9:46 AM"
             },
             {
               "code": "GHH",
@@ -18202,11 +18402,12 @@
   },
   "homework": {
     "windowStart": "2026-12-17T14:30:00-06:00",
-    "windowEnd": "2026-12-18T09:33:38-06:00",
+    "windowEnd": "2026-12-18T09:50:31-06:00",
     "classes": {
       "4B": {
         "Allison": {
           "count": 4,
+          "label": "Unavailable",
           "skills": [
             {
               "code": "DJ9",
@@ -18263,6 +18464,7 @@
         },
         "Arturo": {
           "count": 6,
+          "label": "Unavailable",
           "skills": [
             {
               "code": "DSU",
@@ -18344,6 +18546,7 @@
         },
         "Josiah": {
           "count": 2,
+          "label": "Unavailable",
           "skills": [
             {
               "code": "BXV",
@@ -18389,6 +18592,7 @@
         },
         "Luis": {
           "count": 1,
+          "label": "1 mastered minimum",
           "skills": [
             {
               "code": "KVR",
@@ -18413,6 +18617,7 @@
         },
         "Andres Castillo": {
           "count": 1,
+          "label": "1 mastered minimum",
           "skills": [
             {
               "code": "PZ9",
@@ -18464,6 +18669,7 @@
         },
         "Cesar": {
           "count": 1,
+          "label": "1 mastered minimum",
           "skills": [
             {
               "code": "A5X",
@@ -18488,6 +18694,7 @@
         },
         "Anyelin": {
           "count": 0,
+          "label": "Unavailable",
           "skills": [
             {
               "code": "BXV",
@@ -18501,36 +18708,43 @@
         },
         "Cruz": {
           "count": 0,
+          "label": "0 mastered minimum",
           "skills": [],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Joshua": {
           "count": 0,
+          "label": "0 mastered minimum",
           "skills": [],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Scarlett": {
           "count": 0,
+          "label": "0 mastered minimum",
           "skills": [],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Deyberson": {
           "count": 0,
+          "label": "0 mastered minimum",
           "skills": [],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Melina": {
           "count": 0,
+          "label": "0 mastered minimum",
           "skills": [],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Yareli": {
           "count": 0,
+          "label": "0 mastered minimum",
           "skills": [],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Christopher": {
           "count": 0,
+          "label": "Unavailable",
           "skills": [
             {
               "code": "EAH",
@@ -18565,6 +18779,7 @@
         },
         "Logan": {
           "count": 0,
+          "label": "Unavailable",
           "skills": [
             {
               "code": "GDW",
@@ -18592,6 +18807,7 @@
         },
         "Nicole": {
           "count": 0,
+          "label": "Unavailable",
           "skills": [
             {
               "code": "GDW",
@@ -18613,8 +18829,18 @@
       },
       "4C": {
         "Adriana": {
-          "count": 2,
+          "count": 3,
+          "label": "3 mastered minimum",
           "skills": [
+            {
+              "code": "M9W",
+              "name": "Count sides and corners",
+              "grade": "IXL",
+              "category": "F",
+              "flag": "",
+              "minutes": "3 min",
+              "session": "Friday, December 18, 2026 | 8:47 - 9:45 AM"
+            },
             {
               "code": "QNV",
               "name": "Subtract two numbers up to six digits without regrouping",
@@ -18622,7 +18848,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "16 min",
-              "session": "Friday, December 18, 2026 | 8:47 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:47 - 9:45 AM"
             },
             {
               "code": "GMP",
@@ -18647,6 +18873,7 @@
         },
         "David": {
           "count": 2,
+          "label": "2 mastered minimum",
           "skills": [
             {
               "code": "DJ9",
@@ -18670,8 +18897,27 @@
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Deyverson": {
-          "count": 5,
+          "count": 6,
+          "label": "6 mastered minimum",
           "skills": [
+            {
+              "code": "XFF",
+              "name": "Evaluate powers",
+              "grade": "IXL",
+              "category": "U",
+              "flag": "?",
+              "minutes": "4 min",
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
+            },
+            {
+              "code": "6P7",
+              "name": "Convert fractions and mixed numbers to decimals - denominators of 10 and 100",
+              "grade": "IXL",
+              "category": "F",
+              "flag": "",
+              "minutes": "4 min",
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
+            },
             {
               "code": "L6A",
               "name": "Which figure is being described?",
@@ -18679,7 +18925,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "BMV",
@@ -18688,7 +18934,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "9RJ",
@@ -18697,7 +18943,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "CKN",
@@ -18706,7 +18952,7 @@
               "category": "S",
               "flag": "",
               "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "YUA",
@@ -18715,7 +18961,7 @@
               "category": "S",
               "flag": "",
               "minutes": "10 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "GMP",
@@ -18724,7 +18970,7 @@
               "category": "S",
               "flag": "",
               "minutes": "9 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
             },
             {
               "code": "Q68",
@@ -18749,6 +18995,7 @@
         },
         "Genesis": {
           "count": 3,
+          "label": "3 mastered minimum",
           "skills": [
             {
               "code": "MWS",
@@ -18782,6 +19029,7 @@
         },
         "Ailyn": {
           "count": 2,
+          "label": "2 mastered minimum",
           "skills": [
             {
               "code": "N72",
@@ -18806,6 +19054,7 @@
         },
         "Mario": {
           "count": 1,
+          "label": "1 mastered minimum",
           "skills": [
             {
               "code": "58M",
@@ -18820,8 +19069,18 @@
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Samara": {
-          "count": 2,
+          "count": 3,
+          "label": "3 mastered minimum",
           "skills": [
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "5 min",
+              "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
+            },
             {
               "code": "EMG",
               "name": "Classify quadrilaterals",
@@ -18829,7 +19088,7 @@
               "category": "S",
               "flag": "",
               "minutes": "16 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
             },
             {
               "code": "58M",
@@ -18838,14 +19097,24 @@
               "category": "S",
               "flag": "",
               "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
             }
           ],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Alia": {
-          "count": 3,
+          "count": 4,
+          "label": "4 mastered minimum",
           "skills": [
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "8 min",
+              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
+            },
             {
               "code": "RK8",
               "name": "Measure angles on a circle",
@@ -18853,7 +19122,7 @@
               "category": "S",
               "flag": "",
               "minutes": "16 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
             },
             {
               "code": "UQV",
@@ -18862,7 +19131,7 @@
               "category": "S",
               "flag": "",
               "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
             },
             {
               "code": "QG2",
@@ -18871,14 +19140,24 @@
               "category": "S",
               "flag": "",
               "minutes": "24 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
             }
           ],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Ariel": {
-          "count": 1,
+          "count": 2,
+          "label": "2 mastered minimum",
           "skills": [
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "31 min",
+              "session": "Friday, December 18, 2026 | 8:57 - 9:46 AM"
+            },
             {
               "code": "5WM",
               "name": "Write a fraction as a sum of unit fractions",
@@ -18893,6 +19172,7 @@
         },
         "Aaron": {
           "count": 3,
+          "label": "3 mastered minimum",
           "skills": [
             {
               "code": "DJ9",
@@ -18901,7 +19181,7 @@
               "category": "S",
               "flag": "",
               "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+              "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
             },
             {
               "code": "QG2",
@@ -18910,7 +19190,7 @@
               "category": "S",
               "flag": "",
               "minutes": "14 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+              "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
             },
             {
               "code": "2BX",
@@ -18919,7 +19199,7 @@
               "category": "U",
               "flag": "?",
               "minutes": "7 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+              "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
             },
             {
               "code": "WNG",
@@ -18928,14 +19208,24 @@
               "category": "S",
               "flag": "",
               "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+              "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
             }
           ],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Anthony": {
-          "count": 2,
+          "count": 3,
+          "label": "3 mastered minimum",
           "skills": [
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "2 min",
+              "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
+            },
             {
               "code": "DJ9",
               "name": "Identify parallelograms",
@@ -18943,7 +19233,7 @@
               "category": "S",
               "flag": "",
               "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
             },
             {
               "code": "VJY",
@@ -18952,14 +19242,24 @@
               "category": "SF",
               "flag": "",
               "minutes": "12 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
             }
           ],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Dulce": {
-          "count": 3,
+          "count": 4,
+          "label": "4 mastered minimum",
           "skills": [
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "IXL",
+              "category": "S",
+              "flag": "",
+              "minutes": "5 min",
+              "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
+            },
             {
               "code": "9EU",
               "name": "Write an improper fraction as a sum of fractions",
@@ -18967,7 +19267,7 @@
               "category": "S",
               "flag": "",
               "minutes": "8 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
             },
             {
               "code": "EAH",
@@ -18976,7 +19276,7 @@
               "category": "S",
               "flag": "",
               "minutes": "12 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
             },
             {
               "code": "TQR",
@@ -18985,14 +19285,24 @@
               "category": "S",
               "flag": "",
               "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+              "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
             }
           ],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Javier": {
           "count": 2,
+          "label": "2 mastered minimum",
           "skills": [
+            {
+              "code": "GZ9",
+              "name": "Measure angles with a protractor",
+              "grade": "IXL",
+              "category": "U",
+              "flag": "?",
+              "minutes": "2 min",
+              "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
+            },
             {
               "code": "EMG",
               "name": "Classify quadrilaterals",
@@ -19000,7 +19310,7 @@
               "category": "S",
               "flag": "",
               "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
             },
             {
               "code": "WNG",
@@ -19009,14 +19319,24 @@
               "category": "S",
               "flag": "",
               "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:32 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
             }
           ],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Mia": {
           "count": 1,
+          "label": "1 mastered minimum",
           "skills": [
+            {
+              "code": "TDE",
+              "name": "Compare fractions with like denominators using models",
+              "grade": "IXL",
+              "category": "U",
+              "flag": "?",
+              "minutes": "2 min",
+              "session": "Friday, December 18, 2026 | 9:37 - 9:46 AM"
+            },
             {
               "code": "DJ9",
               "name": "Identify parallelograms",
@@ -19030,8 +19350,18 @@
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Richard": {
-          "count": 1,
+          "count": 2,
+          "label": "2 mastered minimum",
           "skills": [
+            {
+              "code": "NLE",
+              "name": "Show fractions: area models",
+              "grade": "IXL",
+              "category": "F",
+              "flag": "",
+              "minutes": "4 min",
+              "session": "Friday, December 18, 2026 | 8:52 - 9:46 AM"
+            },
             {
               "code": "UEW",
               "name": "Decompose fractions multiple ways",
@@ -19039,13 +19369,14 @@
               "category": "SF",
               "flag": "",
               "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 9:29 AM"
+              "session": "Friday, December 18, 2026 | 8:52 - 9:46 AM"
             }
           ],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         },
         "Jorge": {
           "count": 0,
+          "label": "0 mastered minimum",
           "skills": [
             {
               "code": "T7L",
@@ -19070,6 +19401,7 @@
         },
         "Wilber": {
           "count": 2,
+          "label": "2 mastered minimum",
           "skills": [
             {
               "code": "58M",
@@ -19078,7 +19410,7 @@
               "category": "S",
               "flag": "",
               "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
             },
             {
               "code": "EMG",
@@ -19087,7 +19419,7 @@
               "category": "S",
               "flag": "",
               "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
             },
             {
               "code": "KUU",
@@ -19096,19 +19428,20 @@
               "category": "U",
               "flag": "?",
               "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+              "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
             }
           ],
           "note": "Observed minimum; unmarked ? and boundary or unread-time sessions excluded. Session end time is not mastery time."
         }
       }
     },
-    "readRange": "December 18, 9:32–9:33 a.m. Central sequential"
+    "readRange": "December 18, 9:46–9:50 a.m. Central sequential"
   },
   "recess_usage": {
     "4B": {
       "Yareli": {
         "count": 3,
+        "label": "Unavailable",
         "skills": [
           {
             "code": "SDQ",
@@ -19159,11 +19492,12 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Andres Castillo": {
         "count": 14,
+        "label": "14 mastered minimum",
         "skills": [
           {
             "code": "PZ9",
@@ -19328,11 +19662,12 @@
             "session": "Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Cesar": {
         "count": 4,
+        "label": "4 mastered minimum",
         "skills": [
           {
             "code": "A5X",
@@ -19389,11 +19724,12 @@
             "session": "Wednesday, December 16, 2026 | 4:51 - 5:10 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Scarlett": {
         "count": 1,
+        "label": "Unavailable",
         "skills": [
           {
             "code": "LKC",
@@ -19441,11 +19777,12 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Christopher": {
         "count": 4,
+        "label": "4 mastered minimum",
         "skills": [
           {
             "code": "EAH",
@@ -19484,11 +19821,12 @@
             "session": "Thursday, December 17, 2026 | 1:35 - 2:32 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Cruz": {
         "count": 4,
+        "label": "4 mastered minimum",
         "skills": [
           {
             "code": "TQR",
@@ -19527,11 +19865,12 @@
             "session": "Thursday, December 17, 2026 | 11:52 - 11:56 AM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Anyelin": {
         "count": 4,
+        "label": "4 mastered minimum",
         "skills": [
           {
             "code": "MLC",
@@ -19570,11 +19909,12 @@
             "session": "Thursday, December 17, 2026 | 1:unreadable - 1:35 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Logan": {
         "count": 4,
+        "label": "Unavailable",
         "skills": [
           {
             "code": "GDW",
@@ -19637,11 +19977,12 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Arturo": {
         "count": 14,
+        "label": "14 mastered minimum",
         "skills": [
           {
             "code": "DSU",
@@ -19770,11 +20111,12 @@
             "session": "Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Josiah": {
         "count": 6,
+        "label": "6 mastered minimum",
         "skills": [
           {
             "code": "BXV",
@@ -19831,17 +20173,19 @@
             "session": "Thursday, December 17, 2026 | 11:51 - 11:57 AM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Deyberson": {
         "count": 0,
+        "label": "0 mastered minimum",
         "skills": [],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Nicole": {
         "count": 2,
+        "label": "2 mastered minimum",
         "skills": [
           {
             "code": "GDW",
@@ -19862,11 +20206,12 @@
             "session": "Thursday, December 17, 2026 | 2:11 - 2:50 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Joshua": {
         "count": 2,
+        "label": "2 mastered minimum",
         "skills": [
           {
             "code": "MLC",
@@ -19887,11 +20232,12 @@
             "session": "Wednesday, December 16, 2026 | 9:20 - 10:47 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Melina": {
         "count": 0,
+        "label": "Unavailable",
         "skills": [
           {
             "code": "GDW",
@@ -19900,11 +20246,12 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Allison": {
         "count": 6,
+        "label": "6 mastered minimum",
         "skills": [
           {
             "code": "DJ9",
@@ -19961,11 +20308,12 @@
             "session": "Thursday, December 17, 2026 | 1:54 - 2:43 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Luis": {
         "count": 2,
+        "label": "Unavailable",
         "skills": [
           {
             "code": "KVR",
@@ -20037,13 +20385,14 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       }
     },
     "4C": {
       "Aaron": {
         "count": 11,
+        "label": "Unavailable",
         "skills": [
           {
             "code": "DJ9",
@@ -20052,7 +20401,7 @@
             "category": "S",
             "flag": "",
             "minutes": "4 min",
-            "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+            "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
           },
           {
             "code": "QG2",
@@ -20061,7 +20410,7 @@
             "category": "S",
             "flag": "",
             "minutes": "14 min",
-            "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+            "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
           },
           {
             "code": "2BX",
@@ -20070,7 +20419,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "7 min",
-            "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+            "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
           },
           {
             "code": "WNG",
@@ -20079,7 +20428,7 @@
             "category": "S",
             "flag": "",
             "minutes": "5 min",
-            "session": "Friday, December 18, 2026 | 8:16 - 9:30 AM"
+            "session": "Friday, December 18, 2026 | 8:16 - 9:unreadable AM"
           },
           {
             "code": "BSJ",
@@ -20202,12 +20551,22 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Adriana": {
-        "count": 2,
+        "count": 3,
+        "label": "3 mastered minimum",
         "skills": [
+          {
+            "code": "M9W",
+            "name": "Count sides and corners",
+            "grade": "IXL",
+            "category": "F",
+            "flag": "",
+            "minutes": "3 min",
+            "session": "Friday, December 18, 2026 | 8:47 - 9:45 AM"
+          },
           {
             "code": "QNV",
             "name": "Subtract two numbers up to six digits without regrouping",
@@ -20215,7 +20574,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "16 min",
-            "session": "Friday, December 18, 2026 | 8:47 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:47 - 9:45 AM"
           },
           {
             "code": "GMP",
@@ -20236,11 +20595,12 @@
             "session": "Thursday, December 17, 2026 | 2:47 - 3:19 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Ailyn": {
         "count": 4,
+        "label": "Unavailable",
         "skills": [
           {
             "code": "N72",
@@ -20327,12 +20687,22 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Alia": {
-        "count": 12,
+        "count": 13,
+        "label": "Unavailable",
         "skills": [
+          {
+            "code": "2AH",
+            "name": "Write an improper fraction as a sum of unit fractions",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "8 min",
+            "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
+          },
           {
             "code": "RK8",
             "name": "Measure angles on a circle",
@@ -20340,7 +20710,7 @@
             "category": "S",
             "flag": "",
             "minutes": "16 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
           },
           {
             "code": "UQV",
@@ -20349,7 +20719,7 @@
             "category": "S",
             "flag": "",
             "minutes": "3 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
           },
           {
             "code": "QG2",
@@ -20358,7 +20728,7 @@
             "category": "S",
             "flag": "",
             "minutes": "24 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM"
           },
           {
             "code": "TQR",
@@ -20448,12 +20818,22 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Anthony": {
-        "count": 5,
+        "count": 6,
+        "label": "6 mastered minimum",
         "skills": [
+          {
+            "code": "GHH",
+            "name": "Identify rectangles",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "2 min",
+            "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
+          },
           {
             "code": "DJ9",
             "name": "Identify parallelograms",
@@ -20461,7 +20841,7 @@
             "category": "S",
             "flag": "",
             "minutes": "2 min",
-            "session": "Friday, December 18, 2026 | 8:52 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
           },
           {
             "code": "VJY",
@@ -20470,7 +20850,7 @@
             "category": "SF",
             "flag": "",
             "minutes": "12 min",
-            "session": "Friday, December 18, 2026 | 8:52 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:52 - 9:45 AM"
           },
           {
             "code": "MHU",
@@ -20500,12 +20880,22 @@
             "session": "Wednesday, December 16, 2026 | 5:06 - 5:18 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Ariel": {
-        "count": 1,
+        "count": 2,
+        "label": "2 mastered minimum",
         "skills": [
+          {
+            "code": "QG2",
+            "name": "Decompose fractions into unit fractions using models",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "31 min",
+            "session": "Friday, December 18, 2026 | 8:57 - 9:46 AM"
+          },
           {
             "code": "5WM",
             "name": "Write a fraction as a sum of unit fractions",
@@ -20534,11 +20924,12 @@
             "session": "Thursday, December 17, 2026 | 8:19 - 9:08 AM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "David": {
         "count": 8,
+        "label": "Unavailable",
         "skills": [
           {
             "code": "DJ9",
@@ -20619,12 +21010,31 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Deyverson": {
-        "count": 13,
+        "count": 14,
+        "label": "14 mastered minimum",
         "skills": [
+          {
+            "code": "XFF",
+            "name": "Evaluate powers",
+            "grade": "IXL",
+            "category": "U",
+            "flag": "?",
+            "minutes": "4 min",
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
+          },
+          {
+            "code": "6P7",
+            "name": "Convert fractions and mixed numbers to decimals - denominators of 10 and 100",
+            "grade": "IXL",
+            "category": "F",
+            "flag": "",
+            "minutes": "4 min",
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
+          },
           {
             "code": "L6A",
             "name": "Which figure is being described?",
@@ -20632,7 +21042,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "2 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "BMV",
@@ -20641,7 +21051,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "5 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "9RJ",
@@ -20650,7 +21060,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "3 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "CKN",
@@ -20659,7 +21069,7 @@
             "category": "S",
             "flag": "",
             "minutes": "3 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "YUA",
@@ -20668,7 +21078,7 @@
             "category": "S",
             "flag": "",
             "minutes": "10 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "GMP",
@@ -20677,7 +21087,7 @@
             "category": "S",
             "flag": "",
             "minutes": "9 min",
-            "session": "Friday, December 18, 2026 | 8:13 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:13 - 9:45 AM"
           },
           {
             "code": "Q68",
@@ -20770,12 +21180,22 @@
             "session": "Wednesday, December 16, 2026 | 5:14 - 5:18 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Dulce": {
-        "count": 7,
+        "count": 8,
+        "label": "8 mastered minimum",
         "skills": [
+          {
+            "code": "PMT",
+            "name": "Identify perpendicular lines",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "5 min",
+            "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
+          },
           {
             "code": "9EU",
             "name": "Write an improper fraction as a sum of fractions",
@@ -20783,7 +21203,7 @@
             "category": "S",
             "flag": "",
             "minutes": "8 min",
-            "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
           },
           {
             "code": "EAH",
@@ -20792,7 +21212,7 @@
             "category": "S",
             "flag": "",
             "minutes": "12 min",
-            "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
           },
           {
             "code": "TQR",
@@ -20801,7 +21221,7 @@
             "category": "S",
             "flag": "",
             "minutes": "2 min",
-            "session": "Friday, December 18, 2026 | 8:44 - 9:31 AM"
+            "session": "Friday, December 18, 2026 | 8:44 - 9:46 AM"
           },
           {
             "code": "LUJ",
@@ -20849,11 +21269,12 @@
             "session": "Wednesday, December 16, 2026 | 5:11 - 5:18 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Genesis": {
         "count": 8,
+        "label": "8 mastered minimum",
         "skills": [
           {
             "code": "MWS",
@@ -20928,12 +21349,22 @@
             "session": "Wednesday, December 16, 2026 | 3:55 - 4:21 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Javier": {
         "count": 5,
+        "label": "5 mastered minimum",
         "skills": [
+          {
+            "code": "GZ9",
+            "name": "Measure angles with a protractor",
+            "grade": "IXL",
+            "category": "U",
+            "flag": "?",
+            "minutes": "2 min",
+            "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
+          },
           {
             "code": "EMG",
             "name": "Classify quadrilaterals",
@@ -20941,7 +21372,7 @@
             "category": "S",
             "flag": "",
             "minutes": "4 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
           },
           {
             "code": "WNG",
@@ -20950,7 +21381,7 @@
             "category": "S",
             "flag": "",
             "minutes": "1 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM"
           },
           {
             "code": "VJY",
@@ -20980,11 +21411,12 @@
             "session": "Thursday, December 17, 2026 | 8:05 - 8:44 AM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Jorge": {
         "count": 8,
+        "label": "8 mastered minimum",
         "skills": [
           {
             "code": "T7L",
@@ -21086,11 +21518,12 @@
             "session": "Wednesday, December 16, 2026 | 6:10 - 7:25 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Mario": {
         "count": 5,
+        "label": "5 mastered minimum",
         "skills": [
           {
             "code": "58M",
@@ -21138,12 +21571,22 @@
             "session": "Wednesday, December 16, 2026 | 4:27 - 4:32 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Mia": {
         "count": 2,
+        "label": "2 mastered minimum",
         "skills": [
+          {
+            "code": "TDE",
+            "name": "Compare fractions with like denominators using models",
+            "grade": "IXL",
+            "category": "U",
+            "flag": "?",
+            "minutes": "2 min",
+            "session": "Friday, December 18, 2026 | 9:37 - 9:46 AM"
+          },
           {
             "code": "DJ9",
             "name": "Identify parallelograms",
@@ -21163,12 +21606,22 @@
             "session": "Wednesday, December 16, 2026 | 9:08 - 9:15 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Richard": {
-        "count": 3,
+        "count": 4,
+        "label": "4 mastered minimum",
         "skills": [
+          {
+            "code": "NLE",
+            "name": "Show fractions: area models",
+            "grade": "IXL",
+            "category": "F",
+            "flag": "",
+            "minutes": "4 min",
+            "session": "Friday, December 18, 2026 | 8:52 - 9:46 AM"
+          },
           {
             "code": "UEW",
             "name": "Decompose fractions multiple ways",
@@ -21176,7 +21629,7 @@
             "category": "SF",
             "flag": "",
             "minutes": "3 min",
-            "session": "Friday, December 18, 2026 | 8:52 - 9:29 AM"
+            "session": "Friday, December 18, 2026 | 8:52 - 9:46 AM"
           },
           {
             "code": "GHH",
@@ -21197,12 +21650,22 @@
             "session": "Wednesday, December 16, 2026 | 2:36 - 2:46 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Samara": {
-        "count": 4,
+        "count": 5,
+        "label": "5 mastered minimum",
         "skills": [
+          {
+            "code": "UQV",
+            "name": "Angles of 90, 180, 270, and 360 degrees",
+            "grade": "IXL",
+            "category": "S",
+            "flag": "",
+            "minutes": "5 min",
+            "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
+          },
           {
             "code": "EMG",
             "name": "Classify quadrilaterals",
@@ -21210,7 +21673,7 @@
             "category": "S",
             "flag": "",
             "minutes": "16 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
           },
           {
             "code": "58M",
@@ -21219,7 +21682,7 @@
             "category": "S",
             "flag": "",
             "minutes": "4 min",
-            "session": "Friday, December 18, 2026 | 8:14 - 9:32 AM"
+            "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM"
           },
           {
             "code": "82N",
@@ -21240,11 +21703,12 @@
             "session": "Wednesday, December 16, 2026 | 8:49 - 8:54 PM"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       },
       "Wilber": {
         "count": 5,
+        "label": "Unavailable",
         "skills": [
           {
             "code": "58M",
@@ -21253,7 +21717,7 @@
             "category": "S",
             "flag": "",
             "minutes": "1 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
           },
           {
             "code": "EMG",
@@ -21262,7 +21726,7 @@
             "category": "S",
             "flag": "",
             "minutes": "5 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
           },
           {
             "code": "KUU",
@@ -21271,7 +21735,7 @@
             "category": "U",
             "flag": "?",
             "minutes": "1 min",
-            "session": "Friday, December 18, 2026 | 8:41 - 9:27 AM"
+            "session": "Friday, December 18, 2026 | 8:41 - 9:45 AM"
           },
           {
             "code": "GHH",
@@ -21316,11 +21780,11 @@
             "flag": "boundary"
           }
         ],
-        "card_read_label": "Dec 18 9:32–9:33 a.m. snapshot; minimum",
+        "card_read_label": "Dec 18 9:46–9:50 a.m. snapshot; minimum",
         "approximate": false
       }
     }
   },
-  "weekly_refreshed_at": "2026-12-18T09:33:38-06:00",
-  "refreshed_at_note": "End of sequential IXL Student Usage reads. i-Ready not refreshed."
+  "weekly_refreshed_at": "2026-12-18T09:50:31-06:00",
+  "refreshed_at_note": "End of sequential IXL Student Usage reads. i-Ready Math separately refreshed from December export."
 }
