@@ -11154,6 +11154,18 @@
             }
           ],
           "note": "Observed minimum; session may continue."
+        },
+        "Aaron": {
+          "count": 1,
+          "skills": [
+            {
+              "name": "Fractions of a turn",
+              "code": "WNG",
+              "minutes": "5 min",
+              "session": "Dec 18, 8:16–8:22 a.m."
+            }
+          ],
+          "note": "Observed minimum; later work not checked."
         }
       }
     }
