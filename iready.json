@@ -1,5 +1,6 @@
 {
   "source": "i-Ready Math Student Detail export, December 1–18, 2026",
+  "checked_at": "2026-12-18T10:18:50-06:00",
   "classes": {
     "4B": {
       "Allison": [
@@ -552,11 +553,20 @@
         },
         {
           "lesson": "Practice: Multiples of 6",
+          "status": "Completed",
+          "passed": "Passed",
+          "score": "100%",
+          "date": "12/18/26",
+          "minutes": "21",
+          "attempt": ""
+        },
+        {
+          "lesson": "Practice: Multiples of 7",
           "status": "In Progress",
           "passed": "",
           "score": "",
           "date": "",
-          "minutes": "5",
+          "minutes": "4",
           "attempt": ""
         },
         {
@@ -621,7 +631,7 @@
           "passed": "",
           "score": "",
           "date": "",
-          "minutes": "5",
+          "minutes": "16",
           "attempt": "2"
         },
         {
@@ -762,7 +772,7 @@
           "passed": "",
           "score": "",
           "date": "",
-          "minutes": "7",
+          "minutes": "18",
           "attempt": ""
         }
       ],
@@ -941,7 +951,7 @@
           "passed": "",
           "score": "",
           "date": "",
-          "minutes": "10",
+          "minutes": "21",
           "attempt": ""
         },
         {
@@ -1100,7 +1110,7 @@
           "passed": "",
           "score": "",
           "date": "",
-          "minutes": "17",
+          "minutes": "29",
           "attempt": ""
         },
         {
@@ -1174,7 +1184,7 @@
           "passed": "",
           "score": "",
           "date": "",
-          "minutes": "4",
+          "minutes": "22",
           "attempt": ""
         },
         {
@@ -1212,7 +1222,7 @@
           "passed": "",
           "score": "",
           "date": "",
-          "minutes": "3",
+          "minutes": "11",
           "attempt": ""
         }
       ],
@@ -1284,12 +1294,12 @@
         },
         {
           "lesson": "Divide Shapes into Four Equal Parts",
-          "status": "Completed",
-          "passed": "Not Passed",
-          "score": "33%",
-          "date": "12/18/26",
-          "minutes": "25",
-          "attempt": ""
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "18",
+          "attempt": "2"
         },
         {
           "lesson": "Divide Shapes into Two Equal Parts",
@@ -1336,6 +1346,15 @@
           "score": "100%",
           "date": "12/15/26",
           "minutes": "13",
+          "attempt": ""
+        },
+        {
+          "lesson": "Identify Two-Digit Numbers",
+          "status": "In Progress",
+          "passed": "",
+          "score": "",
+          "date": "",
+          "minutes": "7",
           "attempt": ""
         },
         {
