@@ -8989,1184 +8989,187 @@
     ]
   },
   "homework": {
-    "windowStart": "Dec 16, 2:30 p.m.",
-    "windowEnd": "Dec 17, 10:45 a.m.",
-    "readRange": "Dec 17 about 10:45 a.m. Central",
+    "windowStart": "2026-12-17T14:30:00-06:00",
+    "windowEnd": "2026-12-18T08:35:41-06:00",
+    "readRange": "Dec 18 approximately 8:30–8:35 a.m. Central; individual IXL reads occurred before windowEnd. IXL report clock zone unverified.",
     "classes": {
       "4B": {
         "Allison": {
-          "count": 0,
-          "status": "red",
-          "minutes": 0,
-          "under": 0,
-          "skills_practiced": [],
-          "boundary": [],
-          "session_times": [],
-          "missing": false
+          "complete": false,
+          "count": 4,
+          "skills": [
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "minutes": "5 min",
+              "session": "Dec 17, 8:52–10:24 p.m.",
+              "eligibility": "teacher-suggested"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "minutes": "8 min",
+              "session": "Dec 17, 8:52–10:24 p.m.",
+              "eligibility": "teacher-suggested"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "minutes": "2 min",
+              "session": "Dec 17, 8:52–10:24 p.m.",
+              "eligibility": "teacher-suggested"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "minutes": "15 min",
+              "session": "Dec 17, 3:46–4:02 p.m.",
+              "eligibility": "teacher-suggested"
+            }
+          ]
         },
         "Andres Castillo": {
-          "count": 11,
-          "status": "green",
-          "minutes": 107,
-          "under": 21,
-          "skills_practiced": [
-            {
-              "name": "Identify rectangles",
-              "grade": "4th (PP.5)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "5 min in Thursday, December 17, 2026 | 8:06 - 8:17 AM"
-              ]
-            },
-            {
-              "name": "Identify lines of symmetry",
-              "grade": "4th (QQ.1)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "3 min in Thursday, December 17, 2026 | 8:06 - 8:17 AM"
-              ]
-            },
-            {
-              "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
-              "grade": "4th (J.7)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "15 min in Wednesday, December 16, 2026 | 10:04 - 10:30 PM"
-              ]
-            },
-            {
-              "name": "Identify trapezoids",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "9 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
-              ]
-            },
-            {
-              "name": "Estimate angle measurements",
-              "grade": "4th (NN.9)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "6 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
-              ]
-            },
-            {
-              "name": "Decompose fractions into unit fractions using models",
-              "grade": "4th (W.1)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "6 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
-              ]
-            },
-            {
-              "name": "Identify perpendicular lines",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "2 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
-              ]
-            },
-            {
-              "name": "Classify quadrilaterals",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "24 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
-              ]
-            },
-            {
-              "name": "Find equivalent fractions using area models: one model",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "22 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
-              ]
-            },
-            {
-              "name": "Multiply a 2-digit number by a 2-digit number",
-              "grade": "4th (K.10)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "11 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
-              ]
-            },
-            {
-              "name": "Identify parallel lines",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "2 min in Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
-              ]
-            }
-          ],
-          "boundary": [],
-          "session_times": [
-            "Thursday, December 17, 2026 | 8:06 - 8:17 AM",
-            "Wednesday, December 16, 2026 | 10:04 - 10:30 PM",
-            "Wednesday, December 16, 2026 | 7:08 - 9:04 PM"
-          ],
-          "missing": false
+          "unavailable": true
         },
         "Anyelin": {
-          "count": 0,
-          "status": "red",
-          "minutes": 0,
-          "under": 0,
-          "skills_practiced": [],
-          "boundary": [],
-          "session_times": [],
-          "missing": false
+          "unavailable": true
         },
         "Arturo": {
-          "count": 4,
-          "status": "green",
-          "minutes": 25,
-          "under": 2,
-          "skills_practiced": [
+          "complete": false,
+          "count": 6,
+          "skills": [
             {
-              "name": "Identify trapezoids",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "6 min in Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
-              ]
+              "code": "DSU",
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "minutes": "16 min",
+              "session": "Dec 17, 6:05–6:55 p.m.",
+              "eligibility": "teacher-suggested"
             },
             {
-              "name": "Identify rectangles",
-              "grade": "4th (PP.5)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "2 min in Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
-              ]
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "minutes": "7 min",
+              "session": "Dec 17, 6:05–6:55 p.m.",
+              "eligibility": "teacher-suggested"
             },
             {
-              "name": "Angles of 90, 180, 270, and 360 degrees",
-              "grade": "4th (NN.5)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "6 min in Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
-              ]
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "minutes": "2 min",
+              "session": "Dec 17, 6:05–6:55 p.m.",
+              "eligibility": "teacher-suggested"
             },
             {
-              "name": "Multiply a 2-digit number by a 2-digit number",
-              "grade": "4th (K.10)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "11 min in Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
-              ]
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "minutes": "<1 min",
+              "session": "Dec 17, 6:05–6:55 p.m.",
+              "eligibility": "teacher-suggested"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "minutes": "6 min",
+              "session": "Dec 17, 6:05–6:55 p.m.",
+              "eligibility": "teacher-suggested"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "minutes": "1 min",
+              "session": "Dec 17, 6:05–6:55 p.m.",
+              "eligibility": "teacher-suggested"
             }
-          ],
-          "boundary": [],
-          "session_times": [
-            "Wednesday, December 16, 2026 | 5:57 - 6:31 PM"
-          ],
-          "missing": false
+          ]
         },
         "Cesar": {
-          "count": 1,
-          "status": "red",
-          "minutes": 12,
-          "under": 2,
-          "skills_practiced": [
-            {
-              "name": "Create figures with a given area",
-              "grade": "3rd (OO.7)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "3 min in Wednesday, December 16, 2026 | 4:51 - 5:10 PM"
-              ]
-            }
-          ],
-          "boundary": [],
-          "session_times": [
-            "Wednesday, December 16, 2026 | 4:51 - 5:10 PM"
-          ],
-          "missing": false
+          "unavailable": true
         },
         "Christopher": {
-          "count": 0,
-          "status": "red",
-          "minutes": 0,
-          "under": 0,
-          "skills_practiced": [],
-          "boundary": [],
-          "session_times": [],
-          "missing": false
+          "unavailable": true
         },
         "Cruz": {
-          "count": 0,
-          "status": "red",
-          "minutes": 0,
-          "under": 0,
-          "skills_practiced": [],
-          "boundary": [],
-          "session_times": [],
-          "missing": false
+          "unavailable": true
         },
         "Deyberson": {
-          "count": 0,
-          "status": "unknown",
-          "minutes": 0,
-          "under": 0,
-          "skills_practiced": [],
-          "boundary": [
-            "A skill session 2:08–2:49 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
-          ],
-          "session_times": [],
-          "missing": false
+          "unavailable": true
         },
         "Joshua": {
-          "count": 2,
-          "status": "green",
-          "minutes": 55,
-          "under": 0,
-          "skills_practiced": [
-            {
-              "name": "Multiply a 2-digit number by a 2-digit number",
-              "grade": "4th (K.10)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "53 min in Wednesday, December 16, 2026 | 9:20 - 10:47 PM"
-              ]
-            },
-            {
-              "name": "Multiplication facts to 12",
-              "grade": "4th (G.3)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "2 min in Wednesday, December 16, 2026 | 9:20 - 10:47 PM"
-              ]
-            }
-          ],
-          "boundary": [],
-          "session_times": [
-            "Wednesday, December 16, 2026 | 9:20 - 10:47 PM"
-          ],
-          "missing": false
+          "unavailable": true
         },
         "Josiah": {
-          "count": 0,
-          "status": "red",
-          "minutes": 0,
-          "under": 0,
-          "skills_practiced": [],
-          "boundary": [],
-          "session_times": [],
-          "missing": false
+          "unavailable": true
         },
         "Logan": {
-          "count": 1,
-          "status": "red",
-          "minutes": 1,
-          "under": 2,
-          "skills_practiced": [
-            {
-              "name": "Multiplication facts to 12",
-              "grade": "4th (G.3)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "<1 min in Wednesday, December 16, 2026 | 3:53 - 3:56 PM"
-              ]
-            }
-          ],
-          "boundary": [],
-          "session_times": [
-            "Wednesday, December 16, 2026 | 3:53 - 3:56 PM"
-          ],
-          "missing": false
+          "unavailable": true
         },
         "Luis": {
-          "count": 2,
-          "status": "green",
-          "minutes": 15,
-          "under": 2,
-          "skills_practiced": [
-            {
-              "name": "Adjacent angles",
-              "grade": "4th (NN.10)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "2 min in Wednesday, December 16, 2026 | 4:06 - 4:28 PM"
-              ]
-            },
-            {
-              "name": "Measure and classify angles",
-              "grade": "6th (DD.2)",
-              "eligibility": "eligibility unknown, not counted",
-              "mastered": true,
-              "mastery_minutes": [
-                "3 min in Wednesday, December 16, 2026 | 4:06 - 4:28 PM"
-              ]
-            },
-            {
-              "name": "Acute, obtuse, and right triangles",
-              "grade": "5th (PP.1)",
-              "eligibility": "eligibility unknown, not counted",
-              "mastered": true,
-              "mastery_minutes": [
-                "1 min in Wednesday, December 16, 2026 | 4:06 - 4:28 PM"
-              ]
-            },
-            {
-              "name": "Draw lines of symmetry",
-              "grade": "4th (QQ.2)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "9 min in Wednesday, December 16, 2026 | 4:06 - 4:28 PM"
-              ]
-            },
-            {
-              "name": "Classify angles",
-              "grade": "G",
-              "eligibility": "eligibility unknown, not counted",
-              "mastered": true,
-              "mastery_minutes": [
-                "<1 min in Wednesday, December 16, 2026 | 4:03 - 4:04 PM"
-              ]
-            }
-          ],
-          "boundary": [],
-          "session_times": [
-            "Wednesday, December 16, 2026 | 4:06 - 4:28 PM",
-            "Wednesday, December 16, 2026 | 4:03 - 4:04 PM"
-          ],
-          "missing": false
+          "unavailable": true
         },
         "Melina": {
-          "count": 0,
-          "status": "unknown",
-          "minutes": 0,
-          "under": 0,
-          "skills_practiced": [],
-          "boundary": [
-            "A skill session 2:17–2:31 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
-          ],
-          "session_times": [],
-          "missing": false
+          "unavailable": true
         },
         "Nicole": {
-          "count": 0,
-          "status": "red",
-          "minutes": 0,
-          "under": 0,
-          "skills_practiced": [],
-          "boundary": [],
-          "session_times": [],
-          "missing": false
+          "unavailable": true
         },
         "Scarlett": {
-          "count": 0,
-          "status": "unknown",
-          "minutes": 0,
-          "under": 0,
-          "skills_practiced": [],
-          "boundary": [
-            "A skill session 2:16–2:33 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
-          ],
-          "session_times": [],
-          "missing": false
+          "unavailable": true
         },
         "Yareli": {
-          "count": 3,
-          "status": "green",
-          "minutes": 22,
-          "under": 1,
-          "skills_practiced": [
-            {
-              "name": "Identify parallel lines",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "1 min in Thursday, December 17, 2026 | 11:57 - 11:59 AM"
-              ]
-            },
-            {
-              "name": "Acute, right, and obtuse angles",
-              "grade": "4th",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "4 min in Wednesday, December 16, 2026 | 6:38 - 7:03 PM"
-              ]
-            },
-            {
-              "name": "Decompose fractions into unit fractions using models",
-              "grade": "4th (W.1)",
-              "eligibility": "dashboard or recommendation",
-              "mastered": true,
-              "mastery_minutes": [
-                "5 min in Wednesday, December 16, 2026 | 6:38 - 7:03 PM"
-              ]
-            },
-            {
-              "name": "Add two multi-digit numbers",
-              "grade": "4th (D.3)",
-              "eligibility": "eligibility unknown, not counted",
-              "mastered": true,
-              "mastery_minutes": [
-                "12 min in Wednesday, December 16, 2026 | 6:38 - 7:03 PM"
-              ]
-            }
-          ],
-          "boundary": [
-            "A skill session 2:18–2:31 p.m. displayed crosses 2:30; post-cutoff activity and any mastery timing cannot be determined"
-          ],
-          "session_times": [
-            "Thursday, December 17, 2026 | 11:57 - 11:59 AM",
-            "Wednesday, December 16, 2026 | 6:38 - 7:03 PM"
-          ],
-          "missing": false
+          "unavailable": true
         }
       },
       "4C": {
         "Aaron": {
-          "status": "unknown",
-          "count": 1,
-          "unknown": [
-            {
-              "code": "R5K",
-              "name": "Acute, right, obtuse, and straight angles"
-            },
-            {
-              "code": "BSJ",
-              "name": "Acute, right, obtuse, straight, and reflex angles"
-            },
-            {
-              "code": "8ZQ",
-              "name": "Compare numbers up to one billion"
-            },
-            {
-              "code": "9FD",
-              "name": "Identify lines of symmetry"
-            },
-            {
-              "code": "6Y2",
-              "name": "Compare numbers up to one million"
-            },
-            {
-              "code": "SDQ",
-              "name": "Identify parallel lines"
-            },
-            {
-              "code": "UGT",
-              "name": "Identify trapezoids"
-            },
-            {
-              "code": "TQR",
-              "name": "Find equivalent fractions using area models: one model"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            }
-          ],
-          "skills": [
-            {
-              "code": "7QK",
-              "name": "Acute, obtuse, and right triangles"
-            }
-          ]
+          "unavailable": true
         },
         "Adriana": {
-          "status": "green",
-          "count": 2,
-          "unknown": [
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            }
-          ],
-          "skills": [
-            {
-              "code": "TQR",
-              "name": "Find equivalent fractions using area models: one model"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            }
-          ]
+          "unavailable": true
         },
         "Ailyn": {
-          "status": "green",
-          "count": 3,
-          "unknown": [
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "82N",
-              "name": "Identify the equivalent fraction"
-            }
-          ],
-          "skills": [
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
-            },
-            {
-              "code": "EMG",
-              "name": "Classify quadrilaterals"
-            },
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms"
-            }
-          ]
+          "unavailable": true
         },
         "Alia": {
-          "status": "green",
-          "count": 3,
-          "unknown": [
-            {
-              "code": "7QK",
-              "name": "Acute, obtuse, and right triangles"
-            },
-            {
-              "code": "9FD",
-              "name": "Identify lines of symmetry"
-            },
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms"
-            },
-            {
-              "code": "PCS",
-              "name": "Find equivalent fractions using multiplication"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            }
-          ],
-          "skills": [
-            {
-              "code": "58M",
-              "name": "Parallel sides in quadrilaterals"
-            },
-            {
-              "code": "EMG",
-              "name": "Classify quadrilaterals"
-            },
-            {
-              "code": "UGT",
-              "name": "Identify trapezoids"
-            }
-          ]
+          "unavailable": true
         },
         "Anthony": {
-          "status": "green",
-          "count": 4,
-          "unknown": [
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "PCS",
-              "name": "Find equivalent fractions using multiplication"
-            }
-          ],
-          "skills": [
-            {
-              "code": "WNG",
-              "name": "Fractions of a turn"
-            },
-            {
-              "code": "SQF",
-              "name": "Draw lines of symmetry"
-            },
-            {
-              "code": "EMG",
-              "name": "Classify quadrilaterals"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            }
-          ]
+          "unavailable": true
         },
         "Ariel": {
-          "status": "unknown",
-          "count": 0,
-          "unknown": [
-            {
-              "code": "HB9",
-              "name": "Line symmetry"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            },
-            {
-              "code": "TQR",
-              "name": "Find equivalent fractions using area models: one model"
-            },
-            {
-              "code": "BXV",
-              "name": "Find equivalent fractions using area models: two models"
-            }
-          ],
-          "skills": []
+          "unavailable": true
         },
         "David": {
-          "status": "green",
-          "count": 3,
-          "unknown": [
-            {
-              "code": "SQF",
-              "name": "Draw lines of symmetry"
-            },
-            {
-              "code": "TQR",
-              "name": "Find equivalent fractions using area models: one model"
-            },
-            {
-              "code": "BXV",
-              "name": "Find equivalent fractions using area models: two models"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            }
-          ],
-          "skills": [
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
-            },
-            {
-              "code": "WNG",
-              "name": "Fractions of a turn"
-            },
-            {
-              "code": "MWS",
-              "name": "Count lines of symmetry"
-            }
-          ]
+          "unavailable": true
         },
         "Deyverson": {
-          "status": "green",
-          "count": 4,
-          "unknown": [
-            {
-              "code": "AWM",
-              "name": "Name angles"
-            },
-            {
-              "code": "JHE",
-              "name": "Make halves, thirds, fourths, sixths, and eighths"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            }
-          ],
-          "skills": [
-            {
-              "code": "UGT",
-              "name": "Identify trapezoids"
-            },
-            {
-              "code": "WNG",
-              "name": "Fractions of a turn"
-            },
-            {
-              "code": "RRM",
-              "name": "Draw quadrilaterals"
-            },
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
-            }
-          ]
+          "unavailable": true
         },
         "Dulce": {
-          "status": "green",
-          "count": 2,
-          "unknown": [
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "82N",
-              "name": "Identify the equivalent fraction"
-            }
-          ],
-          "skills": [
-            {
-              "code": "9MK",
-              "name": "Points, lines, line segments, rays, and angles"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            }
-          ]
+          "unavailable": true
         },
         "Genesis": {
-          "status": "green",
-          "count": 2,
-          "unknown": [
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
-            },
-            {
-              "code": "7QM",
-              "name": "Graph fractions on number lines"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            }
-          ],
-          "skills": [
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms"
-            },
-            {
-              "code": "GHH",
-              "name": "Identify rectangles"
-            }
-          ]
+          "unavailable": true
         },
         "Javier": {
-          "status": "green",
-          "count": 3,
-          "unknown": [
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            }
-          ],
-          "skills": [
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms"
-            },
-            {
-              "code": "GHH",
-              "name": "Identify rectangles"
-            },
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
-            }
-          ]
+          "unavailable": true
         },
         "Jorge": {
-          "status": "green",
-          "count": 2,
-          "unknown": [
-            {
-              "code": "VJY",
-              "name": "Adjacent angles"
-            },
-            {
-              "code": "GHH",
-              "name": "Identify rectangles"
-            },
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
-            },
-            {
-              "code": "A46",
-              "name": "Count halves, fourths, and eighths beyond one whole"
-            },
-            {
-              "code": "KUU",
-              "name": "Identify rhombuses"
-            },
-            {
-              "code": "XAE",
-              "name": "Identify rectangles"
-            },
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            }
-          ],
-          "skills": [
-            {
-              "code": "R9K",
-              "name": "Draw angles with a protractor"
-            },
-            {
-              "code": "EMG",
-              "name": "Classify quadrilaterals"
-            }
-          ]
+          "unavailable": true
         },
         "Mario": {
-          "status": "green",
-          "count": 2,
-          "unknown": [
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            },
-            {
-              "code": "82N",
-              "name": "Identify the equivalent fraction"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            }
-          ],
-          "skills": [
-            {
-              "code": "UQV",
-              "name": "Angles of 90, 180, 270, and 360 degrees"
-            },
-            {
-              "code": "UGT",
-              "name": "Identify trapezoids"
-            }
-          ]
+          "unavailable": true
         },
         "Richard": {
-          "status": "green",
-          "count": 2,
-          "unknown": [
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle"
-            },
-            {
-              "code": "BXV",
-              "name": "Find equivalent fractions using area models: two models"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            }
-          ],
-          "skills": [
-            {
-              "code": "GHH",
-              "name": "Identify rectangles"
-            },
-            {
-              "code": "W6Z",
-              "name": "Acute, right, and obtuse angles"
-            }
-          ]
+          "unavailable": true
         },
         "Samara": {
-          "status": "green",
-          "count": 3,
-          "unknown": [
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "PCS",
-              "name": "Find equivalent fractions using multiplication"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            }
-          ],
-          "skills": [
-            {
-              "code": "82N",
-              "name": "Identify the equivalent fraction"
-            },
-            {
-              "code": "GHH",
-              "name": "Identify rectangles"
-            },
-            {
-              "code": "UGT",
-              "name": "Identify trapezoids"
-            }
-          ]
+          "unavailable": true
         },
         "Wilber": {
-          "status": "unknown",
-          "count": 1,
-          "unknown": [
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            }
-          ],
-          "skills": [
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            }
-          ]
+          "unavailable": true
         },
         "Mia": {
-          "status": "green",
-          "count": 2,
-          "unknown": [
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways"
-            },
-            {
-              "code": "99A",
-              "name": "Decompose fractions into unit fractions"
-            },
-            {
-              "code": "YHL",
-              "name": "Match fractions to models"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions"
-            },
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions"
-            }
-          ],
-          "skills": [
-            {
-              "code": "7QK",
-              "name": "Acute, obtuse, and right triangles"
-            },
-            {
-              "code": "W6Z",
-              "name": "Acute, right, and obtuse angles"
-            }
-          ]
+          "unavailable": true
         }
       }
     }
