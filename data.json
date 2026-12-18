@@ -10824,7 +10824,93 @@
     "windowStart": "2026-12-17T14:30:00-06:00",
     "windowEnd": "2026-12-18T08:40:49-06:00",
     "classes": {
-      "4B": {},
+      "4B": {
+        "Allison": {
+          "count": 4,
+          "skills": [
+            {
+              "name": "Identify parallelograms",
+              "minutes": "5 min",
+              "session": "Dec 17, 8:52–10:24 p.m."
+            },
+            {
+              "name": "Find equivalent fractions using area models: two models",
+              "minutes": "8 min",
+              "session": "Dec 17, 8:52–10:24 p.m."
+            },
+            {
+              "name": "Identify rectangles",
+              "minutes": "2 min",
+              "session": "Dec 17, 8:52–10:24 p.m."
+            },
+            {
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "minutes": "15 min",
+              "session": "Dec 17, 3:46–4:02 p.m."
+            }
+          ]
+        },
+        "Arturo": {
+          "count": 6,
+          "skills": [
+            {
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "minutes": "16 min",
+              "session": "Dec 17, 6:05–6:55 p.m."
+            },
+            {
+              "name": "Classify quadrilaterals",
+              "minutes": "7 min",
+              "session": "Dec 17, 6:05–6:55 p.m."
+            },
+            {
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "minutes": "2 min",
+              "session": "Dec 17, 6:05–6:55 p.m."
+            },
+            {
+              "name": "Identify parallel lines",
+              "minutes": "<1 min",
+              "session": "Dec 17, 6:05–6:55 p.m."
+            },
+            {
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "minutes": "6 min",
+              "session": "Dec 17, 6:05–6:55 p.m."
+            },
+            {
+              "name": "Identify parallelograms",
+              "minutes": "1 min",
+              "session": "Dec 17, 6:05–6:55 p.m."
+            }
+          ]
+        },
+        "Josiah": {
+          "count": 2,
+          "skills": [
+            {
+              "name": "Find equivalent fractions using area models: two models",
+              "minutes": "4 min",
+              "session": "Dec 17, 3:49–4:11 p.m."
+            },
+            {
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "minutes": "4 min",
+              "session": "Dec 17, 3:49–4:11 p.m."
+            }
+          ]
+        },
+        "Luis": {
+          "count": 1,
+          "skills": [
+            {
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "minutes": "19 min",
+              "session": "Dec 17, 5:56–6:46 p.m."
+            }
+          ]
+        }
+      },
       "4C": {
         "Adriana": {
           "count": 2,
