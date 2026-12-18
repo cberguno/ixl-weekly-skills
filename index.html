@@ -97,6 +97,7 @@ function simpleRender(){if(!data&&!recessData)return;for(const [id,c] of [['simp
 async function pollRecess(){if(simpleView.hidden||recessFetching)return;recessFetching=true;try{const response=await fetch('data.json?v=20261218-recess-093338b&t='+Date.now(),{cache:'no-store'});if(!response.ok)throw Error('HTTP '+response.status);const next=await response.json();if(!next.classes?.['4B']||!next.classes?.['4C'])throw Error('Invalid recess data');if(simpleView.hidden)return;const y=window.scrollY,x=window.scrollX;recessData=next;data=next;simpleRender();window.scrollTo(x,y)}catch(err){if(!simpleView.hidden){$('simple-recess-note').textContent+=' · Refresh failed; showing previous snapshot.';}}finally{recessFetching=false}}setInterval(pollRecess,120000);
 simpleTab.onclick=()=>{select('recess');simpleView.hidden=false;simpleTab.setAttribute('aria-pressed','true');simpleRender()};$('simple-recess-b').onclick=()=>{simpleClass='4B';simpleRender()};$('simple-recess-c').onclick=()=>{simpleClass='4C';simpleRender()};
 
+const irAfterRecess=irTab.onclick;irTab.onclick=()=>{simpleView.hidden=true;simpleTab.setAttribute('aria-pressed','false');irAfterRecess()};
 // Preserve the last selected view and class in this browser, across tabs and reloads.
 const viewStateKey='ixl-board-view-state-v1';
 const navViews={'weekly-tab':'weekly','monthly-tab':'monthly','novbalance-tab':'novbalance','current-tab':'current','nov-tab':'nov','dec-tab':'dec','report-open':'report','roberts-open':'roberts','iready-tab':'iready','homework-tab':'homework','simple-recess-tab':'recess'};
