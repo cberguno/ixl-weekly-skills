@@ -11130,6 +11130,30 @@
               "session": "Dec 18, 8:14–8:27 a.m."
             }
           ]
+        },
+        "Alia": {
+          "count": 1,
+          "skills": [
+            {
+              "name": "Decompose fractions into unit fractions using models",
+              "code": "QG2",
+              "minutes": "24 min",
+              "session": "Dec 18, 8:14–8:45 a.m."
+            }
+          ],
+          "note": "Observed minimum; session may continue."
+        },
+        "Ariel": {
+          "count": 1,
+          "skills": [
+            {
+              "name": "Write a fraction as a sum of unit fractions",
+              "code": "5WM",
+              "minutes": "13 min",
+              "session": "Dec 18, 8:14–8:46 a.m."
+            }
+          ],
+          "note": "Observed minimum; session may continue."
         }
       }
     }
