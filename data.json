@@ -7197,1177 +7197,5662 @@
   },
   "monthly_skills": {
     "start": "December 1, 2026",
-    "through": "December 16, 2026: sequential reads 2:04–2:08 p.m. Central",
+    "through": "December 18, 2026; sequential reads 9:07–9:09 a.m. Central",
     "classes": {
       "4C": {
         "Deyverson": {
-          "mastery_observed_unclassified": 59,
+          "mastery_observed_unclassified": 71,
           "session_marker_counts": {
-            "S": 42,
+            "S": 54,
             "F": 2,
             "U": 13,
             "SF": 2
           },
-          "practice_questions": 1398,
-          "practice_minutes": 465,
           "unmarked_skills": [
             {
               "code": "AWM",
               "name": "Name angles",
-              "grade": "4th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "JHE",
               "name": "Make halves, thirds, fourths, sixths, and eighths",
-              "grade": "3rd (FF.4)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "GSJ",
               "name": "Measure angles with a protractor",
-              "grade": "5th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "7ZP",
               "name": "Benchmark percents with strip models: multiples of 10, 20, 25, 33, and 50",
-              "grade": "5th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "NCM",
               "name": "Identify trapezoids",
-              "grade": "8th (Q.3)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "NSE",
               "name": "Identify and classify polygons",
-              "grade": "8th (Q.1)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "3D5",
               "name": "Properties of polygons",
-              "grade": "5th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "DK2",
               "name": "Identify trapezoids",
-              "grade": "6th (EE.4)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "RGV",
               "name": "Graph and compare fractions on number lines",
-              "grade": "5th (K.1)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "AJV",
               "name": "Parallel sides in quadrilaterals",
-              "grade": "5th (QQ.1)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "ZBD",
               "name": "Coordinate planes as maps",
-              "grade": "5th (LL.8)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "MKA",
               "name": "Equivalent fractions",
-              "grade": "5th (J.2)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "NTR",
               "name": "Objects on a coordinate plane",
-              "grade": "5th (LL.2)"
+              "grade": "?",
+              "category": "U"
             }
-          ]
-        },
-        "Javier": {
-          "mastery_observed_unclassified": 51,
-          "session_marker_counts": {
-            "S": 33,
-            "F": 4,
-            "U": 14,
-            "SF": 0
-          },
-          "practice_questions": 1590,
-          "practice_minutes": 527,
-          "unmarked_skills": [
+          ],
+          "qualified_skills": [
             {
-              "code": "8K7",
-              "name": "Multiply 2-digit numbers by 2-digit numbers using area models",
-              "grade": "4th (K.7)"
+              "code": "YUA",
+              "name": "Angle measures: word problems",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "DW9",
-              "name": "Identify equations",
-              "grade": "3rd (EE.1)"
+              "code": "GMP",
+              "name": "Describe relationships among quadrilaterals",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "R5K",
-              "name": "Acute, right, obtuse, and straight angles",
-              "grade": "4th (NN.1)"
+              "code": "Q68",
+              "name": "Use fractions to find the measure of an angle",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "BSJ",
-              "name": "Acute, right, obtuse, straight, and reflex angles",
-              "grade": "4th (NN.2)"
+              "code": "VJY",
+              "name": "Adjacent angles",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "NTR",
-              "name": "Objects on a coordinate plane",
-              "grade": "5th (LL.2)"
+              "code": "MWS",
+              "name": "Count lines of symmetry",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "5P2",
-              "name": "Use a rule to complete a number pattern",
-              "grade": "4th (R.1)"
-            },
-            {
-              "code": "HZX",
-              "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
-              "grade": "4th (J.7)"
-            },
-            {
-              "code": "5ZU",
-              "name": "Comparing: with addition and subtraction",
-              "grade": "3rd"
-            },
-            {
-              "code": "E83",
-              "name": "Add two numbers up to three digits",
-              "grade": "3rd (G.6)"
-            },
-            {
-              "code": "W6T",
-              "name": "Classify quadrilaterals I",
-              "grade": "7th"
-            },
-            {
-              "code": "8VQ",
-              "name": "Parallel, perpendicular, and intersecting lines",
-              "grade": "4th (MM.2)"
-            },
-            {
-              "code": "7XG",
-              "name": "Draw and measure angles with a protractor",
-              "grade": "4th"
-            },
-            {
-              "code": "HTH",
-              "name": "Measure and classify angles",
-              "grade": "6th (DD.2)"
-            },
-            {
-              "code": "HLW",
-              "name": "Perimeter of polygons",
-              "grade": "4th (JJ.1)"
-            }
-          ]
-        },
-        "David": {
-          "mastery_observed_unclassified": 48,
-          "session_marker_counts": {
-            "S": 32,
-            "F": 4,
-            "U": 11,
-            "SF": 1
-          },
-          "practice_questions": 1186,
-          "practice_minutes": 285,
-          "unmarked_skills": [
-            {
-              "code": "XHG",
-              "name": "Decompose fractions into unit fractions",
-              "grade": "4th (W.2)"
-            },
-            {
-              "code": "AAP",
-              "name": "Find the mean",
-              "grade": "5th (OO.2)"
-            },
-            {
-              "code": "HB9",
-              "name": "Line symmetry",
-              "grade": "4th"
-            },
-            {
-              "code": "TUH",
-              "name": "Elapsed time",
-              "grade": "4th (FF.4)"
-            },
-            {
-              "code": "ZEU",
-              "name": "Add decimal numbers",
-              "grade": "4th (DD.3)"
-            },
-            {
-              "code": "YXT",
-              "name": "Measure angles with a protractor I",
-              "grade": "4th"
-            },
-            {
-              "code": "GCG",
-              "name": "Elapsed time",
-              "grade": "3rd"
-            },
-            {
-              "code": "59D",
-              "name": "Measuring angles: review",
-              "grade": "4th"
-            },
-            {
-              "code": "29F",
-              "name": "Create picture graphs",
-              "grade": "5th"
-            },
-            {
-              "code": "NRF",
-              "name": "Multiply a 2-digit number by a 2-digit number",
-              "grade": "4th"
-            },
-            {
-              "code": "5ZQ",
-              "name": "Read clocks and write times",
-              "grade": "3rd (UU.3)"
-            }
-          ]
-        },
-        "Anthony": {
-          "mastery_observed_unclassified": 47,
-          "session_marker_counts": {
-            "S": 24,
-            "F": 8,
-            "U": 14,
-            "SF": 1
-          },
-          "practice_questions": 1807,
-          "practice_minutes": 808,
-          "unmarked_skills": [
-            {
-              "code": "T7L",
-              "name": "Purchases - do you have enough money - up to $10",
-              "grade": "3rd (ZZ.3)"
-            },
-            {
-              "code": "J93",
-              "name": "Area of figures on grids",
-              "grade": "3rd"
-            },
-            {
-              "code": "2RR",
-              "name": "Classify quadrilaterals",
-              "grade": "5th"
-            },
-            {
-              "code": "AJB",
-              "name": "Identify parallelograms",
-              "grade": "5th (QQ.2)"
-            },
-            {
-              "code": "HB9",
-              "name": "Line symmetry",
-              "grade": "4th"
-            },
-            {
-              "code": "7XG",
-              "name": "Draw and measure angles with a protractor",
-              "grade": "4th"
-            },
-            {
-              "code": "JHE",
-              "name": "Make halves, thirds, fourths, sixths, and eighths",
-              "grade": "3rd (FF.4)"
-            },
-            {
-              "code": "XA9",
-              "name": "Draw lines of symmetry in polygons",
-              "grade": "4th"
-            },
-            {
-              "code": "UM2",
-              "name": "Identify parallelograms, rhombuses, and rectangles",
-              "grade": "5th"
-            },
-            {
-              "code": "EKK",
-              "name": "Tile a rectangle and find the area",
-              "grade": "3rd (OO.5)"
-            },
-            {
-              "code": "XAE",
+              "code": "GHH",
               "name": "Identify rectangles",
-              "grade": "5th (QQ.4)"
-            },
-            {
-              "code": "TRN",
-              "name": "Parallel and intersecting lines",
-              "grade": "4th"
-            },
-            {
-              "code": "A6V",
-              "name": "Classify quadrilaterals",
-              "grade": "4th (PP.7)"
-            },
-            {
-              "code": "HLW",
-              "name": "Perimeter of polygons",
-              "grade": "4th (JJ.1)"
-            }
-          ]
-        },
-        "Jorge": {
-          "mastery_observed_unclassified": 39,
-          "session_marker_counts": {
-            "S": 16,
-            "F": 2,
-            "U": 19,
-            "SF": 2
-          },
-          "practice_questions": 1170,
-          "practice_minutes": 227,
-          "unmarked_skills": [
-            {
-              "code": "KUU",
-              "name": "Identify rhombuses",
-              "grade": "4th (PP.6)"
-            },
-            {
-              "code": "XAE",
-              "name": "Identify rectangles",
-              "grade": "5th (QQ.4)"
+              "grade": "?",
+              "category": "S"
             },
             {
               "code": "DJ9",
               "name": "Identify parallelograms",
-              "grade": "4th (PP.3)"
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "KYH",
-              "name": "Match analog clocks and times: to five minutes",
-              "grade": "1st"
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "BBR",
-              "name": "Match fraction words to models: denominators up to 10",
-              "grade": "3rd"
+              "code": "PTK",
+              "name": "Sides and angles of quadrilaterals",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "7TR",
-              "name": "Names of quadrilaterals",
-              "grade": "5th"
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "8XD",
-              "name": "Match fractions in word form to models",
-              "grade": "3rd"
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "MJ2",
-              "name": "Compare fractions using models",
-              "grade": "3rd (MM.1)"
+              "code": "WNG",
+              "name": "Fractions of a turn",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "CZ2",
-              "name": "Identify a half, a fourth, and an eighth",
-              "grade": "2nd (LL.17)"
+              "code": "RRM",
+              "name": "Draw quadrilaterals",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "LVT",
-              "name": "Match unit fractions in word form to models",
-              "grade": "3rd"
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "JHE",
-              "name": "Make halves, thirds, fourths, sixths, and eighths",
-              "grade": "3rd (FF.4)"
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "UM2",
-              "name": "Identify parallelograms, rhombuses, and rectangles",
-              "grade": "5th"
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "8PL",
-              "name": "Prime and composite numbers",
-              "grade": "5th (F.3)"
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "63H",
-              "name": "Read clocks and write times: to the hour",
-              "grade": "1st"
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "5FJ",
-              "name": "Match analog clocks and times: to the half hour",
-              "grade": "1st (FF.5)"
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "HB9",
-              "name": "Line symmetry",
-              "grade": "4th"
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "RLY",
-              "name": "Which shape shows the fraction? - halves and fourths",
-              "grade": "2nd"
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "SA9",
-              "name": "Identify halves, fourths, and eighths",
-              "grade": "2nd (LL.7)"
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "V5Q",
-              "name": "Identify fourths",
-              "grade": "2nd (LL.4)"
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FFT",
+              "name": "Divide larger numbers by 1-digit numbers: word problems without remainders",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "J8D",
+              "name": "Divide larger numbers by 1-digit numbers: interpret remainders",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PF8",
+              "name": "Describe the coordinate plane",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "DKK",
+              "name": "Divide larger numbers by 1-digit numbers: word problems",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "8K7",
+              "name": "Multiply 2-digit numbers by 2-digit numbers using area models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "6UL",
+              "name": "Divide 3-digit numbers by 1-digit numbers using area models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GE8",
+              "name": "Divide larger numbers by 1-digit numbers",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "URU",
+              "name": "Multiply 2-digit numbers by 2-digit numbers using the distributive property",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "XTL",
+              "name": "Missing angles in circles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "YJH",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5CZ",
+              "name": "Solve problems involving the area and perimeter of rectangles",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "XQ8",
+              "name": "Multiply a 2-digit number by a 2-digit number: complete the missing steps",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "G8Z",
+              "name": "Use strip diagrams to represent and solve multi-step word problems",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "CRD",
+              "name": "Estimate sums, differences, products, and quotients: word problems",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "Z2F",
+              "name": "Find measures of complementary, supplementary, and adjacent angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SQF",
+              "name": "Draw lines of symmetry",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "RK8",
+              "name": "Measure angles on a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "KVR",
+              "name": "Convert between place values",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DSU",
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "Y7Q",
+              "name": "Place value names",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
             }
           ]
         },
-        "Aaron": {
-          "mastery_observed_unclassified": 31,
+        "Javier": {
+          "mastery_observed_unclassified": 56,
           "session_marker_counts": {
-            "S": 16,
+            "S": 37,
             "F": 4,
-            "U": 11,
-            "SF": 0
+            "U": 14,
+            "SF": 1
           },
-          "practice_questions": 1706,
-          "practice_minutes": 346,
           "unmarked_skills": [
             {
-              "code": "BSJ",
-              "name": "Acute, right, obtuse, straight, and reflex angles",
-              "grade": "4th (NN.2)"
+              "code": "8K7",
+              "name": "Multiply 2-digit numbers by 2-digit numbers using area models",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "DW9",
+              "name": "Identify equations",
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "R5K",
               "name": "Acute, right, obtuse, and straight angles",
-              "grade": "4th (NN.1)"
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "94E",
-              "name": "Order numbers up to one million",
-              "grade": "4th (B.4)"
+              "code": "BSJ",
+              "name": "Acute, right, obtuse, straight, and reflex angles",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "6Y2",
-              "name": "Compare numbers up to one million",
-              "grade": "4th (B.1)"
+              "code": "NTR",
+              "name": "Objects on a coordinate plane",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "L6A",
-              "name": "Which figure is being described?",
-              "grade": "4th"
+              "code": "5P2",
+              "name": "Use a rule to complete a number pattern",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "8HS",
-              "name": "Understanding powers of ten",
-              "grade": "5th (C.1)"
+              "code": "HZX",
+              "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "MLG",
-              "name": "Order numbers up to one billion",
-              "grade": "5th"
+              "code": "5ZU",
+              "name": "Comparing: with addition and subtraction",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "RWK",
-              "name": "Writing numbers up to one billion: convert between words and digits",
-              "grade": "4th (A.9)"
+              "code": "E83",
+              "name": "Add two numbers up to three digits",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "8ZQ",
-              "name": "Compare numbers up to one billion",
-              "grade": "4th (B.2)"
+              "code": "W6T",
+              "name": "Classify quadrilaterals I",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "U59",
-              "name": "Classify triangles",
-              "grade": "4th (OO.3)"
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "U"
             },
-            {
-              "code": "TRN",
-              "name": "Parallel and intersecting lines",
-              "grade": "4th"
-            }
-          ]
-        },
-        "Genesis": {
-          "mastery_observed_unclassified": 33,
-          "session_marker_counts": {
-            "S": 25,
-            "F": 4,
-            "U": 1,
-            "SF": 3
-          },
-          "practice_questions": 1524,
-          "practice_minutes": 576,
-          "unmarked_skills": [
             {
               "code": "7XG",
               "name": "Draw and measure angles with a protractor",
-              "grade": "4th"
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HTH",
+              "name": "Measure and classify angles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HLW",
+              "name": "Perimeter of polygons",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "WNG",
+              "name": "Fractions of a turn",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "VJY",
+              "name": "Adjacent angles",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "Z2F",
+              "name": "Find measures of complementary, supplementary, and adjacent angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "ME9",
+              "name": "Subtract money up to $1: word problems",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "GE8",
+              "name": "Divide larger numbers by 1-digit numbers",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "URU",
+              "name": "Multiply 2-digit numbers by 2-digit numbers using the distributive property",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GZG",
+              "name": "Multiply a 2-digit number by a 2-digit number: word problems",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "YJH",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "KVR",
+              "name": "Convert between place values",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MGS",
+              "name": "Match unit fractions to models",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "H5J",
+              "name": "Create line plots",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "DGK",
+              "name": "Count money up to $1",
+              "grade": "?",
+              "category": "F"
             }
           ]
         },
-        "Mario": {
-          "mastery_observed_unclassified": 36,
+        "David": {
+          "mastery_observed_unclassified": 56,
           "session_marker_counts": {
-            "S": 24,
-            "F": 1,
-            "U": 10,
-            "SF": 1
+            "S": 38,
+            "F": 5,
+            "U": 11,
+            "SF": 2
           },
-          "practice_questions": 1156,
-          "practice_minutes": 424,
           "unmarked_skills": [
             {
-              "code": "QKG",
-              "name": "Inequalities with money",
-              "grade": "3rd (ZZ.7)"
+              "code": "XHG",
+              "name": "Decompose fractions into unit fractions",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "TRN",
-              "name": "Parallel and intersecting lines",
-              "grade": "4th"
+              "code": "AAP",
+              "name": "Find the mean",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "GY5",
-              "name": "Estimate angle measurements",
-              "grade": "6th (DD.3)"
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "TY6",
-              "name": "Purchases up to $50 - do you have enough money",
-              "grade": "3rd"
+              "code": "TUH",
+              "name": "Elapsed time",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "T7L",
-              "name": "Purchases - do you have enough money - up to $10",
-              "grade": "3rd (ZZ.3)"
+              "code": "ZEU",
+              "name": "Add decimal numbers",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "JL7",
-              "name": "Parallel, perpendicular, and intersecting lines",
-              "grade": "4th"
+              "code": "YXT",
+              "name": "Measure angles with a protractor I",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "GCG",
+              "name": "Elapsed time",
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "59D",
               "name": "Measuring angles: review",
-              "grade": "4th"
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "29F",
+              "name": "Create picture graphs",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "NRF",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "5ZQ",
+              "name": "Read clocks and write times",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "82T",
+              "name": "Area",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "WNG",
+              "name": "Fractions of a turn",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MWS",
+              "name": "Count lines of symmetry",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "SQF",
+              "name": "Draw lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "99U",
+              "name": "Compare fractions",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "GE8",
+              "name": "Divide larger numbers by 1-digit numbers",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "4W9",
+              "name": "Which metric unit of mass is appropriate?",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "B9R",
+              "name": "Read a table",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "URU",
+              "name": "Multiply 2-digit numbers by 2-digit numbers using the distributive property",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FFT",
+              "name": "Divide larger numbers by 1-digit numbers: word problems without remainders",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DKK",
+              "name": "Divide larger numbers by 1-digit numbers: word problems",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "YJH",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "XQ8",
+              "name": "Multiply a 2-digit number by a 2-digit number: complete the missing steps",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "KVR",
+              "name": "Convert between place values",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DSU",
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "JJN",
+              "name": "Identify pentagons",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Anthony": {
+          "mastery_observed_unclassified": 51,
+          "session_marker_counts": {
+            "S": 27,
+            "F": 8,
+            "U": 14,
+            "SF": 2
+          },
+          "unmarked_skills": [
+            {
+              "code": "T7L",
+              "name": "Purchases - do you have enough money - up to $10",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "J93",
+              "name": "Area of figures on grids",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "2RR",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "AJB",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "HB9",
               "name": "Line symmetry",
-              "grade": "4th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "7XG",
               "name": "Draw and measure angles with a protractor",
-              "grade": "4th"
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "8VQ",
-              "name": "Parallel, perpendicular, and intersecting lines",
-              "grade": "4th (MM.2)"
-            }
-          ]
-        },
-        "Wilber": {
-          "mastery_observed_unclassified": 27,
-          "session_marker_counts": {
-            "S": 15,
-            "F": 6,
-            "U": 5,
-            "SF": 1
-          },
-          "practice_questions": 1417,
-          "practice_minutes": 318,
-          "unmarked_skills": [
-            {
-              "code": "CPK",
-              "name": "Match unit fractions to models",
-              "grade": "3rd (FF.11)"
+              "code": "JHE",
+              "name": "Make halves, thirds, fourths, sixths, and eighths",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "U59",
-              "name": "Classify triangles",
-              "grade": "4th (OO.3)"
+              "code": "XA9",
+              "name": "Draw lines of symmetry in polygons",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "CV2",
-              "name": "Match analog and digital clocks",
-              "grade": "K (XX.2)"
-            },
-            {
-              "code": "TRV",
-              "name": "Match analog clocks and times",
-              "grade": "K (XX.1)"
-            },
-            {
-              "code": "GDT",
-              "name": "Compare size, weight, and capacity",
-              "grade": "PK (T.6)"
-            }
-          ]
-        },
-        "Ailyn": {
-          "mastery_observed_unclassified": 24,
-          "session_marker_counts": {
-            "S": 19,
-            "F": 1,
-            "U": 3,
-            "SF": 1
-          },
-          "practice_questions": 831,
-          "practice_minutes": 321,
-          "unmarked_skills": [
-            {
-              "code": "9FD",
-              "name": "Identify lines of symmetry",
-              "grade": "4th (QQ.1)"
-            },
-            {
-              "code": "GY5",
-              "name": "Estimate angle measurements",
-              "grade": "6th (DD.3)"
-            },
-            {
-              "code": "8VQ",
-              "name": "Parallel, perpendicular, and intersecting lines",
-              "grade": "4th (MM.2)"
-            }
-          ]
-        },
-        "Samara": {
-          "mastery_observed_unclassified": 23,
-          "session_marker_counts": {
-            "S": 17,
-            "F": 4,
-            "U": 0,
-            "SF": 2
-          },
-          "practice_questions": 913,
-          "practice_minutes": 375,
-          "unmarked_skills": []
-        },
-        "Ariel": {
-          "mastery_observed_unclassified": 20,
-          "session_marker_counts": {
-            "S": 13,
-            "F": 6,
-            "U": 1,
-            "SF": 0
-          },
-          "practice_questions": 1045,
-          "practice_minutes": 312,
-          "unmarked_skills": [
-            {
-              "code": "HB9",
-              "name": "Line symmetry",
-              "grade": "4th"
-            }
-          ]
-        },
-        "Dulce": {
-          "mastery_observed_unclassified": 17,
-          "session_marker_counts": {
-            "S": 12,
-            "F": 3,
-            "U": 2,
-            "SF": 0
-          },
-          "practice_questions": 612,
-          "practice_minutes": 255,
-          "unmarked_skills": [
-            {
-              "code": "GHE",
-              "name": "Wide and narrow",
-              "grade": "1st (EE.4)"
-            },
-            {
-              "code": "HB9",
-              "name": "Line symmetry",
-              "grade": "4th"
-            }
-          ]
-        },
-        "Adriana": {
-          "mastery_observed_unclassified": 19,
-          "session_marker_counts": {
-            "S": 12,
-            "F": 3,
-            "U": 3,
-            "SF": 1
-          },
-          "practice_questions": 660,
-          "practice_minutes": 347,
-          "unmarked_skills": [
-            {
-              "code": "RG2",
-              "name": "Add two multi-digit numbers",
-              "grade": "4th (D.3)"
-            },
-            {
-              "code": "HV8",
-              "name": "Count on frames - up to 3",
-              "grade": "K (B.5)"
+              "code": "UM2",
+              "name": "Identify parallelograms, rhombuses, and rectangles",
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "EKK",
               "name": "Tile a rectangle and find the area",
-              "grade": "3rd (OO.5)"
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "XAE",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "A6V",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HLW",
+              "name": "Perimeter of polygons",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "VJY",
+              "name": "Adjacent angles",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "WNG",
+              "name": "Fractions of a turn",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SQF",
+              "name": "Draw lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SUJ",
+              "name": "Multiplication facts up to 10: sorting",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "Y5D",
+              "name": "Interpret scaled picture graphs",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "H5J",
+              "name": "Create line plots",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "C66",
+              "name": "Identify rhombuses",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "HTH",
+              "name": "Measure and classify angles",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "L9R",
+              "name": "Prime and composite: up to 100",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "5R3",
+              "name": "Measure using an inch ruler: nearest 1/4 inch",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "4W9",
+              "name": "Which metric unit of mass is appropriate?",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "DSU",
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "KVR",
+              "name": "Convert between place values",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "YJH",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
             }
           ]
         },
-        "Alia": {
-          "mastery_observed_unclassified": 17,
+        "Jorge": {
+          "mastery_observed_unclassified": 50,
           "session_marker_counts": {
-            "S": 16,
-            "F": 1,
-            "U": 0,
-            "SF": 0
-          },
-          "practice_questions": 366,
-          "practice_minutes": 128,
-          "unmarked_skills": []
-        },
-        "Mia": {
-          "mastery_observed_unclassified": 18,
-          "session_marker_counts": {
-            "S": 8,
-            "F": 8,
-            "U": 0,
+            "S": 24,
+            "F": 2,
+            "U": 22,
             "SF": 2
           },
-          "practice_questions": 950,
-          "practice_minutes": 280,
-          "unmarked_skills": []
-        },
-        "Richard": {
-          "mastery_observed_unclassified": 12,
-          "session_marker_counts": {
-            "S": 9,
-            "F": 0,
-            "U": 2,
-            "SF": 1
-          },
-          "practice_questions": 467,
-          "practice_minutes": 237,
           "unmarked_skills": [
+            {
+              "code": "T7L",
+              "name": "Purchases - do you have enough money - up to $10",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HTH",
+              "name": "Measure and classify angles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "JL7",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "KUU",
+              "name": "Identify rhombuses",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "XAE",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "KYH",
+              "name": "Match analog clocks and times: to five minutes",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "BBR",
+              "name": "Match fraction words to models: denominators up to 10",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "7TR",
+              "name": "Names of quadrilaterals",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "8XD",
+              "name": "Match fractions in word form to models",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "MJ2",
+              "name": "Compare fractions using models",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "CZ2",
+              "name": "Identify a half, a fourth, and an eighth",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "LVT",
+              "name": "Match unit fractions in word form to models",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "JHE",
+              "name": "Make halves, thirds, fourths, sixths, and eighths",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "UM2",
+              "name": "Identify parallelograms, rhombuses, and rectangles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "8PL",
+              "name": "Prime and composite numbers",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "63H",
+              "name": "Read clocks and write times: to the hour",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "5FJ",
+              "name": "Match analog clocks and times: to the half hour",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "RLY",
+              "name": "Which shape shows the fraction? - halves and fourths",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "SA9",
+              "name": "Identify halves, fourths, and eighths",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "V5Q",
+              "name": "Identify fourths",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "VJY",
+              "name": "Adjacent angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A46",
+              "name": "Count halves, fourths, and eighths beyond one whole",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "ND5",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "KVR",
+              "name": "Convert between place values",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Aaron": {
+          "mastery_observed_unclassified": 41,
+          "session_marker_counts": {
+            "S": 23,
+            "F": 6,
+            "U": 12,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "2BX",
+              "name": "Interpret picture graphs, tally charts, and tables",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "BSJ",
+              "name": "Acute, right, obtuse, straight, and reflex angles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "R5K",
+              "name": "Acute, right, obtuse, and straight angles",
+              "grade": "?",
+              "category": "U"
+            },
             {
               "code": "8ZQ",
               "name": "Compare numbers up to one billion",
-              "grade": "4th (B.2)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "6Y2",
               "name": "Compare numbers up to one million",
-              "grade": "4th (B.1)"
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "94E",
+              "name": "Order numbers up to one million",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "L6A",
+              "name": "Which figure is being described?",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "8HS",
+              "name": "Understanding powers of ten",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "MLG",
+              "name": "Order numbers up to one billion",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "RWK",
+              "name": "Writing numbers up to one billion: convert between words and digits",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "U59",
+              "name": "Classify triangles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "WNG",
+              "name": "Fractions of a turn",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SQF",
+              "name": "Draw lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A5Y",
+              "name": "Integers on number lines",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "LBV",
+              "name": "Interpret tally charts",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "8F5",
+              "name": "Create picture graphs",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "YHL",
+              "name": "Match fractions to models",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "MGS",
+              "name": "Match unit fractions to models",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FHY",
+              "name": "Identify equal parts",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Genesis": {
+          "mastery_observed_unclassified": 41,
+          "session_marker_counts": {
+            "S": 33,
+            "F": 4,
+            "U": 1,
+            "SF": 3
+          },
+          "unmarked_skills": [
+            {
+              "code": "7XG",
+              "name": "Draw and measure angles with a protractor",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "MWS",
+              "name": "Count lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "VJY",
+              "name": "Adjacent angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "WNG",
+              "name": "Fractions of a turn",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QM",
+              "name": "Graph fractions on number lines",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "URU",
+              "name": "Multiply 2-digit numbers by 2-digit numbers using the distributive property",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "XQ8",
+              "name": "Multiply a 2-digit number by a 2-digit number: complete the missing steps",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5ZQ",
+              "name": "Read clocks and write times",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "JVC",
+              "name": "Identify unit fractions on number lines",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "TBX",
+              "name": "Fractions of number lines: unit fractions",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "KVR",
+              "name": "Convert between place values",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "YJH",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DSU",
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Mario": {
+          "mastery_observed_unclassified": 41,
+          "session_marker_counts": {
+            "S": 28,
+            "F": 1,
+            "U": 10,
+            "SF": 2
+          },
+          "unmarked_skills": [
+            {
+              "code": "QKG",
+              "name": "Inequalities with money",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "GY5",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "TY6",
+              "name": "Purchases up to $50 - do you have enough money",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "T7L",
+              "name": "Purchases - do you have enough money - up to $10",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "JL7",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "59D",
+              "name": "Measuring angles: review",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "7XG",
+              "name": "Draw and measure angles with a protractor",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SQF",
+              "name": "Draw lines of symmetry",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "6UL",
+              "name": "Divide 3-digit numbers by 1-digit numbers using area models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "YJH",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NLU",
+              "name": "Multiplication facts to 10: find the missing factor",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Wilber": {
+          "mastery_observed_unclassified": 34,
+          "session_marker_counts": {
+            "S": 20,
+            "F": 6,
+            "U": 7,
+            "SF": 1
+          },
+          "unmarked_skills": [
+            {
+              "code": "KUU",
+              "name": "Identify rhombuses",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "YHL",
+              "name": "Match fractions to models",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "CPK",
+              "name": "Match unit fractions to models",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "U59",
+              "name": "Classify triangles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "CV2",
+              "name": "Match analog and digital clocks",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "TRV",
+              "name": "Match analog clocks and times",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "GDT",
+              "name": "Compare size, weight, and capacity",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "Z62",
+              "name": "Compare two numbers - up to 10",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "AL7",
+              "name": "Same",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "FZT",
+              "name": "Equal parts - 2, 3, and 4 equal parts",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "96V",
+              "name": "Wide and narrow",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "9T7",
+              "name": "Long and short",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "GYF",
+              "name": "Fewer",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Ailyn": {
+          "mastery_observed_unclassified": 28,
+          "session_marker_counts": {
+            "S": 23,
+            "F": 1,
+            "U": 3,
+            "SF": 1
+          },
+          "unmarked_skills": [
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "GY5",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "XQ8",
+              "name": "Multiply a 2-digit number by a 2-digit number: complete the missing steps",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "YSG",
+              "name": "Square corners",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Samara": {
+          "mastery_observed_unclassified": 27,
+          "session_marker_counts": {
+            "S": 21,
+            "F": 4,
+            "U": 0,
+            "SF": 2
+          },
+          "unmarked_skills": [],
+          "qualified_skills": [
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "CPK",
+              "name": "Match unit fractions to models",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "2GD",
+              "name": "Lines, line segments, and rays",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "H5J",
+              "name": "Create line plots",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "KVR",
+              "name": "Convert between place values",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Ariel": {
+          "mastery_observed_unclassified": 23,
+          "session_marker_counts": {
+            "S": 14,
+            "F": 6,
+            "U": 3,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "8ZQ",
+              "name": "Compare numbers up to one billion",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "VQG",
+              "name": "Interpret picture graphs - how many in a row or in all",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "XR6",
+              "name": "Select figures with a given area",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "KVR",
+              "name": "Convert between place values",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EN6",
+              "name": "Addition word problems - sums to 20",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "K7F",
+              "name": "Read clocks and write times",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UJM",
+              "name": "Read clocks and write times",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "NM5",
+              "name": "Create picture graphs",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Dulce": {
+          "mastery_observed_unclassified": 23,
+          "session_marker_counts": {
+            "S": 17,
+            "F": 3,
+            "U": 3,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "R5K",
+              "name": "Acute, right, obtuse, and straight angles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "GHE",
+              "name": "Wide and narrow",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HB9",
+              "name": "Line symmetry",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FFT",
+              "name": "Divide larger numbers by 1-digit numbers: word problems without remainders",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MGS",
+              "name": "Match unit fractions to models",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "D7U",
+              "name": "Compare objects: length and height",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Adriana": {
+          "mastery_observed_unclassified": 21,
+          "session_marker_counts": {
+            "S": 14,
+            "F": 3,
+            "U": 3,
+            "SF": 1
+          },
+          "unmarked_skills": [
+            {
+              "code": "RG2",
+              "name": "Add two multi-digit numbers",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HV8",
+              "name": "Count on frames - up to 3",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "EKK",
+              "name": "Tile a rectangle and find the area",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "GMP",
+              "name": "Describe relationships among quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "HQK",
+              "name": "Make arrays to model multiplication",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "VFV",
+              "name": "Understanding exponents",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "8F5",
+              "name": "Create picture graphs",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "LBV",
+              "name": "Interpret tally charts",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Alia": {
+          "mastery_observed_unclassified": 28,
+          "session_marker_counts": {
+            "S": 27,
+            "F": 1,
+            "U": 0,
+            "SF": 0
+          },
+          "unmarked_skills": [],
+          "qualified_skills": [
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "WNG",
+              "name": "Fractions of a turn",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MWS",
+              "name": "Count lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "XTL",
+              "name": "Missing angles in circles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "78D",
+              "name": "Compare fractions",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Mia": {
+          "mastery_observed_unclassified": 19,
+          "session_marker_counts": {
+            "S": 8,
+            "F": 8,
+            "U": 0,
+            "SF": 3
+          },
+          "unmarked_skills": [],
+          "qualified_skills": [
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "99A",
+              "name": "Decompose fractions into unit fractions",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "YHL",
+              "name": "Match fractions to models",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TR2",
+              "name": "Which customary unit of length is appropriate?",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "CPK",
+              "name": "Match unit fractions to models",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "AQW",
+              "name": "Read clocks and write times: hour and half hour",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "V98",
+              "name": "Write multiplication sentences for equal groups",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "VSF",
+              "name": "Addition sentences for word problems - sums to 20",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "N8D",
+              "name": "Classify, sort, and count",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Richard": {
+          "mastery_observed_unclassified": 14,
+          "session_marker_counts": {
+            "S": 11,
+            "F": 0,
+            "U": 2,
+            "SF": 1
+          },
+          "unmarked_skills": [
+            {
+              "code": "8ZQ",
+              "name": "Compare numbers up to one billion",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "6Y2",
+              "name": "Compare numbers up to one million",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2AH",
+              "name": "Write an improper fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "2TW",
+              "name": "Divide 3-digit and 4-digit numbers by 1-digit numbers with zeros in the quotient",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "SF"
             }
           ]
         }
       },
       "4B": {
         "Logan": {
-          "mastery_observed_unclassified": 25,
+          "mastery_observed_unclassified": 30,
           "session_marker_counts": {
-            "S": 15,
+            "S": 20,
             "F": 0,
             "U": 10,
             "SF": 0
           },
-          "practice_questions": 737,
-          "practice_minutes": 157,
           "unmarked_skills": [
             {
               "code": "XAE",
               "name": "Identify rectangles",
-              "grade": "5th (QQ.4)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "A5G",
               "name": "Use a protractor to measure angles",
-              "grade": "4th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "59D",
               "name": "Measuring angles: review",
-              "grade": "4th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "VQV",
               "name": "Parallel, perpendicular, and intersecting lines",
-              "grade": "6th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "7XG",
               "name": "Draw and measure angles with a protractor",
-              "grade": "4th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "HB9",
               "name": "Line symmetry",
-              "grade": "4th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "UTK",
               "name": "Divisibility rules",
-              "grade": "4th (F.1)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "UYR",
               "name": "Parts of a circle",
-              "grade": "6th"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "2GD",
               "name": "Lines, line segments, and rays",
-              "grade": "6th (DD.1)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "YLJ",
               "name": "Parallel, perpendicular, and intersecting lines",
-              "grade": "5th"
+              "grade": "?",
+              "category": "U"
             }
-          ]
-        },
-        "Luis": {
-          "mastery_observed_unclassified": 17,
-          "session_marker_counts": {
-            "S": 16,
-            "F": 0,
-            "U": 1,
-            "SF": 0
-          },
-          "practice_questions": 489,
-          "practice_minutes": 135,
-          "unmarked_skills": [
-            {
-              "code": "TRN",
-              "name": "Parallel and intersecting lines",
-              "grade": "4th"
-            }
-          ]
-        },
-        "Christopher": {
-          "mastery_observed_unclassified": 11,
-          "session_marker_counts": {
-            "S": 8,
-            "F": 0,
-            "U": 3,
-            "SF": 0
-          },
-          "practice_questions": 578,
-          "practice_minutes": 108,
-          "unmarked_skills": [
-            {
-              "code": "CSD",
-              "name": "Multiply by a multiple of ten",
-              "grade": "4th"
-            },
+          ],
+          "qualified_skills": [
             {
               "code": "GDW",
               "name": "Multiply 1-digit numbers by 2-digit numbers",
-              "grade": "4th (J.9)"
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "MS6",
-              "name": "Multiply by a multiple of ten",
-              "grade": "3rd (U.2)"
-            }
-          ]
-        },
-        "Cesar": {
-          "mastery_observed_unclassified": 10,
-          "session_marker_counts": {
-            "S": 2,
-            "F": 2,
-            "U": 6,
-            "SF": 0
-          },
-          "practice_questions": 618,
-          "practice_minutes": 132,
-          "unmarked_skills": [
-            {
-              "code": "FPM",
-              "name": "Which metric unit is appropriate?",
-              "grade": "4th (HH.1)"
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "UHZ",
-              "name": "Multiplication facts to 10",
-              "grade": "4th (G.1)"
-            },
-            {
-              "code": "YFU",
-              "name": "Division facts to 10",
-              "grade": "4th (H.1)"
-            },
-            {
-              "code": "JEJ",
-              "name": "Multiply a 1-digit number by a multiple of 10",
-              "grade": "5th"
-            },
-            {
-              "code": "52Y",
-              "name": "Place value models for decimal numbers",
-              "grade": "4th (CC.1)"
-            },
-            {
-              "code": "M67",
-              "name": "Count coins and bills - up to $20 bill",
-              "grade": "4th (Q.1)"
-            }
-          ]
-        },
-        "Joshua": {
-          "mastery_observed_unclassified": 11,
-          "session_marker_counts": {
-            "S": 8,
-            "F": 0,
-            "U": 3,
-            "SF": 0
-          },
-          "practice_questions": 427,
-          "practice_minutes": 60,
-          "unmarked_skills": [
-            {
-              "code": "JL7",
-              "name": "Parallel, perpendicular, and intersecting lines",
-              "grade": "4th"
-            },
-            {
-              "code": "LUJ",
-              "name": "Estimate angle measurements",
-              "grade": "4th (NN.9)"
-            },
-            {
-              "code": "8VQ",
-              "name": "Parallel, perpendicular, and intersecting lines",
-              "grade": "4th (MM.2)"
-            }
-          ]
-        },
-        "Nicole": {
-          "mastery_observed_unclassified": 10,
-          "session_marker_counts": {
-            "S": 10,
-            "F": 0,
-            "U": 0,
-            "SF": 0
-          },
-          "practice_questions": 445,
-          "practice_minutes": 71,
-          "unmarked_skills": []
-        },
-        "Anyelin": {
-          "mastery_observed_unclassified": 9,
-          "session_marker_counts": {
-            "S": 5,
-            "F": 0,
-            "U": 4,
-            "SF": 0
-          },
-          "practice_questions": 495,
-          "practice_minutes": 205,
-          "unmarked_skills": [
-            {
-              "code": "RG2",
-              "name": "Add two multi-digit numbers",
-              "grade": "4th (D.3)"
-            },
-            {
-              "code": "9ZN",
-              "name": "Multiply a two-digit number by a multiple of ten II",
-              "grade": "4th"
-            },
-            {
-              "code": "MS6",
-              "name": "Multiply by a multiple of ten",
-              "grade": "3rd (U.2)"
-            },
-            {
-              "code": "GDW",
-              "name": "Multiply 1-digit numbers by 2-digit numbers",
-              "grade": "4th (J.9)"
-            }
-          ]
-        },
-        "Arturo": {
-          "mastery_observed_unclassified": 7,
-          "session_marker_counts": {
-            "S": 7,
-            "F": 0,
-            "U": 0,
-            "SF": 0
-          },
-          "practice_questions": 334,
-          "practice_minutes": 75,
-          "unmarked_skills": []
-        },
-        "Josiah": {
-          "mastery_observed_unclassified": 9,
-          "session_marker_counts": {
-            "S": 7,
-            "F": 0,
-            "U": 2,
-            "SF": 0
-          },
-          "practice_questions": 365,
-          "practice_minutes": 198,
-          "unmarked_skills": [
-            {
-              "code": "58M",
-              "name": "Parallel sides in quadrilaterals",
-              "grade": "4th (PP.1)"
-            },
-            {
-              "code": "8VQ",
-              "name": "Parallel, perpendicular, and intersecting lines",
-              "grade": "4th (MM.2)"
-            }
-          ]
-        },
-        "Cruz": {
-          "mastery_observed_unclassified": 6,
-          "session_marker_counts": {
-            "S": 5,
-            "F": 1,
-            "U": 0,
-            "SF": 0
-          },
-          "practice_questions": 449,
-          "practice_minutes": 73,
-          "unmarked_skills": []
-        },
-        "Melina": {
-          "mastery_observed_unclassified": 7,
-          "session_marker_counts": {
-            "S": 2,
-            "F": 0,
-            "U": 5,
-            "SF": 0
-          },
-          "practice_questions": 222,
-          "practice_minutes": 131,
-          "unmarked_skills": [
-            {
-              "code": "CNC",
-              "name": "Add, subtract, multiply, and divide",
-              "grade": "4th (I.3)"
-            },
-            {
-              "code": "EHT",
-              "name": "Subtract numbers up to three digits",
-              "grade": "3rd (H.6)"
-            },
-            {
-              "code": "MLC",
-              "name": "Multiply a 2-digit number by a 2-digit number",
-              "grade": "4th (K.10)"
+              "code": "DSU",
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "S"
             },
             {
               "code": "FW9",
               "name": "Multiplication facts to 12",
-              "grade": "4th (G.3)"
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "UHZ",
-              "name": "Multiplication facts to 10",
-              "grade": "4th (G.1)"
+              "code": "CKN",
+              "name": "Pick all the names for a quadrilateral",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SQF",
+              "name": "Draw lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
             }
           ]
         },
-        "Andres Castillo": {
-          "mastery_observed_unclassified": 7,
+        "Luis": {
+          "mastery_observed_unclassified": 26,
           "session_marker_counts": {
-            "S": 3,
+            "S": 20,
             "F": 0,
-            "U": 4,
+            "U": 6,
             "SF": 0
           },
-          "practice_questions": 194,
-          "practice_minutes": 94,
           "unmarked_skills": [
             {
-              "code": "XLR",
-              "name": "Multiply a two-digit number by a multiple of ten",
-              "grade": "4th"
+              "code": "KVR",
+              "name": "Convert between place values",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "S7Y",
-              "name": "Compare area and perimeter of rectangles and squares",
-              "grade": "4th (LL.1)"
+              "code": "Z2H",
+              "name": "Create figures with a given area",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "HLW",
-              "name": "Perimeter of polygons",
-              "grade": "4th (JJ.1)"
+              "code": "HTH",
+              "name": "Measure and classify angles",
+              "grade": "?",
+              "category": "U"
             },
             {
-              "code": "GDW",
-              "name": "Multiply 1-digit numbers by 2-digit numbers",
-              "grade": "4th (J.9)"
+              "code": "N77",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "VLH",
+              "name": "Classify angles",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "DSU",
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "VJY",
+              "name": "Adjacent angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SQF",
+              "name": "Draw lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "CRD",
+              "name": "Estimate sums, differences, products, and quotients: word problems",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "RK8",
+              "name": "Measure angles on a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "?",
+              "category": "S"
             }
           ]
         },
-        "Allison": {
-          "mastery_observed_unclassified": 4,
+        "Christopher": {
+          "mastery_observed_unclassified": 16,
           "session_marker_counts": {
-            "S": 2,
-            "F": 2,
-            "U": 0,
-            "SF": 0
-          },
-          "practice_questions": 249,
-          "practice_minutes": 82,
-          "unmarked_skills": []
-        },
-        "Scarlett": {
-          "mastery_observed_unclassified": 5,
-          "session_marker_counts": {
-            "S": 2,
+            "S": 13,
             "F": 0,
             "U": 3,
             "SF": 0
           },
-          "practice_questions": 168,
-          "practice_minutes": 140,
           "unmarked_skills": [
             {
-              "code": "R95",
-              "name": "Division facts to 12",
-              "grade": "4th (H.4)"
+              "code": "CSD",
+              "name": "Multiply by a multiple of ten",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "MS6",
+              "name": "Multiply by a multiple of ten",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9EU",
+              "name": "Write an improper fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "CRD",
+              "name": "Estimate sums, differences, products, and quotients: word problems",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Cesar": {
+          "mastery_observed_unclassified": 19,
+          "session_marker_counts": {
+            "S": 3,
+            "F": 5,
+            "U": 9,
+            "SF": 2
+          },
+          "unmarked_skills": [
+            {
+              "code": "A5X",
+              "name": "Multiply 1-digit numbers by 2-digit numbers without regrouping",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "EAL",
+              "name": "Compare money amounts",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "5C6",
+              "name": "Add one-digit numbers - sums to 20",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "FPM",
+              "name": "Which metric unit is appropriate?",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "UHZ",
+              "name": "Multiplication facts to 10",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "YFU",
+              "name": "Division facts to 10",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "JEJ",
+              "name": "Multiply a 1-digit number by a multiple of 10",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "52Y",
+              "name": "Place value models for decimal numbers",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "M67",
+              "name": "Count coins and bills - up to $20 bill",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "VNU",
+              "name": "Convert time units",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "MWS",
+              "name": "Count lines of symmetry",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "?",
+              "category": "SF"
+            },
+            {
+              "code": "Z2H",
+              "name": "Create figures with a given area",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "YYA",
+              "name": "Which customary unit is appropriate?",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "NLU",
+              "name": "Multiplication facts to 10: find the missing factor",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SQF",
+              "name": "Draw lines of symmetry",
+              "grade": "?",
+              "category": "F"
+            }
+          ]
+        },
+        "Joshua": {
+          "mastery_observed_unclassified": 15,
+          "session_marker_counts": {
+            "S": 11,
+            "F": 0,
+            "U": 4,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "TRN",
+              "name": "Parallel and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "JL7",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Nicole": {
+          "mastery_observed_unclassified": 14,
+          "session_marker_counts": {
+            "S": 13,
+            "F": 0,
+            "U": 1,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "MRF",
+              "name": "Name the two-dimensional shape",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "A5G",
+              "name": "Use a protractor to measure angles",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Anyelin": {
+          "mastery_observed_unclassified": 13,
+          "session_marker_counts": {
+            "S": 9,
+            "F": 0,
+            "U": 4,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "RG2",
+              "name": "Add two multi-digit numbers",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "MS6",
+              "name": "Multiply by a multiple of ten",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Arturo": {
+          "mastery_observed_unclassified": 22,
+          "session_marker_counts": {
+            "S": 22,
+            "F": 0,
+            "U": 0,
+            "SF": 0
+          },
+          "unmarked_skills": [],
+          "qualified_skills": [
+            {
+              "code": "DSU",
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MHU",
+              "name": "Angles greater than, less than, or equal to a right angle",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "R9K",
+              "name": "Draw angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UQV",
+              "name": "Angles of 90, 180, 270, and 360 degrees",
+              "grade": "?",
+              "category": "S"
             },
             {
               "code": "MLC",
               "name": "Multiply a 2-digit number by a 2-digit number",
-              "grade": "4th (K.10)"
+              "grade": "?",
+              "category": "S"
             },
             {
-              "code": "WBM",
-              "name": "Review: Multiply a 2-digit number by a 2-digit number",
-              "grade": "4th"
+              "code": "82N",
+              "name": "Identify the equivalent fraction",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
             }
           ]
         },
-        "Yareli": {
-          "mastery_observed_unclassified": 6,
+        "Josiah": {
+          "mastery_observed_unclassified": 16,
           "session_marker_counts": {
-            "S": 4,
+            "S": 14,
             "F": 0,
             "U": 2,
             "SF": 0
           },
-          "practice_questions": 353,
-          "practice_minutes": 95,
           "unmarked_skills": [
+            {
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "8VQ",
+              "name": "Parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EAH",
+              "name": "Write a fraction as a sum of fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5WM",
+              "name": "Write a fraction as a sum of unit fractions",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UEW",
+              "name": "Decompose fractions multiple ways",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "YJH",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DSU",
+              "name": "Identify parallel, perpendicular, and intersecting lines",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Cruz": {
+          "mastery_observed_unclassified": 11,
+          "session_marker_counts": {
+            "S": 10,
+            "F": 1,
+            "U": 0,
+            "SF": 0
+          },
+          "unmarked_skills": [],
+          "qualified_skills": [
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "WHV",
+              "name": "Spheres",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "NCN",
+              "name": "Measure angles with a protractor",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Melina": {
+          "mastery_observed_unclassified": 8,
+          "session_marker_counts": {
+            "S": 3,
+            "F": 0,
+            "U": 5,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "CNC",
+              "name": "Add, subtract, multiply, and divide",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "EHT",
+              "name": "Subtract numbers up to three digits",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "UHZ",
+              "name": "Multiplication facts to 10",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "YJH",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Andres Castillo": {
+          "mastery_observed_unclassified": 27,
+          "session_marker_counts": {
+            "S": 19,
+            "F": 0,
+            "U": 8,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "PZ9",
+              "name": "Squares up to 12 x 12",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "E66",
+              "name": "Multiply three or more numbers",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "CNC",
+              "name": "Add, subtract, multiply, and divide",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "A5X",
+              "name": "Multiply 1-digit numbers by 2-digit numbers without regrouping",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "XLR",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "S7Y",
+              "name": "Compare area and perimeter of rectangles and squares",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "HLW",
+              "name": "Perimeter of polygons",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "58M",
+              "name": "Parallel sides in quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "WNG",
+              "name": "Fractions of a turn",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9FD",
+              "name": "Identify lines of symmetry",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "HZX",
+              "name": "Multiply 1-digit numbers by 2-digit numbers using area models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "UGT",
+              "name": "Identify trapezoids",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "EMG",
+              "name": "Classify quadrilaterals",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PCS",
+              "name": "Find equivalent fractions using multiplication",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Allison": {
+          "mastery_observed_unclassified": 10,
+          "session_marker_counts": {
+            "S": 8,
+            "F": 2,
+            "U": 0,
+            "SF": 0
+          },
+          "unmarked_skills": [],
+          "qualified_skills": [
+            {
+              "code": "DJ9",
+              "name": "Identify parallelograms",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "GHH",
+              "name": "Identify rectangles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "5JY",
+              "name": "Beside and next to",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "VCR",
+              "name": "Complete a pattern",
+              "grade": "?",
+              "category": "F"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "7QK",
+              "name": "Acute, obtuse, and right triangles",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Scarlett": {
+          "mastery_observed_unclassified": 11,
+          "session_marker_counts": {
+            "S": 4,
+            "F": 0,
+            "U": 7,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "LKC",
+              "name": "One less with pictures - up to 5",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "7TS",
+              "name": "Multiply three numbers up to 2 digits each",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "9M3",
+              "name": "Multiply 1-digit numbers by larger numbers",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "CNC",
+              "name": "Add, subtract, multiply, and divide",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "R95",
+              "name": "Division facts to 12",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "MLC",
+              "name": "Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "U"
+            },
+            {
+              "code": "WBM",
+              "name": "Review: Multiply a 2-digit number by a 2-digit number",
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "GDW",
+              "name": "Multiply 1-digit numbers by 2-digit numbers",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "FW9",
+              "name": "Multiplication facts to 12",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9ZN",
+              "name": "Multiply a two-digit number by a multiple of ten II",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "YJH",
+              "name": "Multiply a two-digit number by a multiple of ten",
+              "grade": "?",
+              "category": "S"
+            }
+          ]
+        },
+        "Yareli": {
+          "mastery_observed_unclassified": 12,
+          "session_marker_counts": {
+            "S": 9,
+            "F": 0,
+            "U": 3,
+            "SF": 0
+          },
+          "unmarked_skills": [
+            {
+              "code": "RG2",
+              "name": "Add two multi-digit numbers",
+              "grade": "?",
+              "category": "U"
+            },
             {
               "code": "WCE",
               "name": "Volume of irregular figures made of unit cubes",
-              "grade": "5th (UU.1)"
+              "grade": "?",
+              "category": "U"
             },
             {
               "code": "LMJ",
               "name": "Volume of rectangular prisms made of unit cubes I",
-              "grade": "5th"
+              "grade": "?",
+              "category": "U"
+            }
+          ],
+          "qualified_skills": [
+            {
+              "code": "SDQ",
+              "name": "Identify parallel lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "W6Z",
+              "name": "Acute, right, and obtuse angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "QG2",
+              "name": "Decompose fractions into unit fractions using models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "PMT",
+              "name": "Identify perpendicular lines",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "9MK",
+              "name": "Points, lines, line segments, rays, and angles",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "BXV",
+              "name": "Find equivalent fractions using area models: two models",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "TQR",
+              "name": "Find equivalent fractions using area models: one model",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "LUJ",
+              "name": "Estimate angle measurements",
+              "grade": "?",
+              "category": "S"
+            },
+            {
+              "code": "N72",
+              "name": "Angles as fractions of a circle",
+              "grade": "?",
+              "category": "S"
             }
           ]
         },
@@ -8379,9 +12864,8 @@
             "U": 0,
             "SF": 0
           },
-          "practice_questions": 254,
-          "practice_minutes": 56,
-          "unmarked_skills": []
+          "unmarked_skills": [],
+          "qualified_skills": []
         }
       }
     }
