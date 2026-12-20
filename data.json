@@ -1,7 +1,7 @@
 {
   "refreshed_at": "2026-12-19T10:12:13-06:00",
   "start": "December 18, 2026 at 3:30 p.m. Central",
-  "end": "December 20, 2026 at 7:00 a.m. Central",
+  "end": "December 20, 2026 at 10:06:40 a.m. Central",
   "classes": {
     "4B": {
       "Allison": {
@@ -2802,7 +2802,7 @@
   },
   "monthly_skills": {
     "start": "December 1, 2026",
-    "through": "December 20, 2026, pass opened 7:00 a.m. Central",
+    "through": "December 20, 2026, pass opened 10:06:40 a.m. Central",
     "classes": {
       "4C": {
         "Deyverson": {
@@ -3845,7 +3845,7 @@
     "4B": [],
     "4C": []
   },
-  "weekly_notes": "Student Usage read sequentially December 18. Session times are IXL-displayed; timezone unverified. Sessions assigned by start; cutoff approximate. Quickview labels current at read time, not necessarily at mastery. Unavailable values are not zero. Mastery counts are observed minimums.",
+  "weekly_notes": "Earlier 7 a.m. pass: individual Usage reports opened, some truncated. December 19–20 Quickview checked after 10:06:40 a.m. Central; current icons do not prove historical eligibility. IXL clock zone and exact mastery times unverified. Unavailable is not zero.",
   "recess": {
     "classes": {
       "4B": {
@@ -5675,7 +5675,7 @@
   },
   "homework": {
     "windowStart": "2026-12-19T14:30:00-06:00",
-    "windowEnd": "2026-12-20T07:00:00-06:00",
+    "windowEnd": "2026-12-20T10:06:40-06:00",
     "classes": {
       "4B": {
         "Allison": {
@@ -5694,7 +5694,7 @@
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Exact-window mastery not verified; IXL report time zone unknown."
+          "note": "IXL shows N72 at 100, 2 minutes, in a December 20 session 10:04–10:06 AM (IXL clock; zone unknown). Exact mastery time, cutoff inclusion and historical eligibility unverified; not counted."
         },
         "Luis": {
           "count": null,
@@ -5880,7 +5880,7 @@
         }
       }
     },
-    "readRange": "December 19–20 date-only Quickview; exact cutoff not verified because IXL report time zone is unknown."
+    "readRange": "December 19–20 date-only Quickview, checked after pass opened; exact cutoff unverified because IXL report time zone is unknown."
   },
   "recess_usage": {
     "4B": {
@@ -6122,5 +6122,5 @@
   "weekly_refreshed_at": "2026-12-19T10:12:13-06:00",
   "refreshed_at_note": "IXL reads 10:09–10:12 a.m. Central, pass opened 10:08:22; student counts unavailable where timing or eligibility cannot be established.",
   "iready_status": "not connected",
-  "student_usage_check": "Individual reports opened December 20 for all 33 board students; December 1–Today date range. Some long reports truncated; historical eligibility and exact mastery time not established. IXL clock zone unverified. Reports read after pass opening may include later activity."
+  "student_usage_check": "Earlier 7 a.m. pass: individual reports opened for all 33 board students, some truncated. At the 10 a.m. pass, date-only Quickview checked and Josiah N72 Questions Log opened; cutoff, historical eligibility and IXL clock zone unverified."
 }
