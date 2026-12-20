@@ -79,7 +79,7 @@ function renderHomework(){
  const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
  const part=k=>Number(parts.find(x=>x.type===k).value), prev=new Date(Date.UTC(part('year'),part('month')-1,part('day')-1)).toISOString().slice(0,10);
  const hw=data.homework, matches=hw?.windowStart?.slice(0,16)===prev+'T14:30';
- $('homework-note').textContent=matches?'IXL read Dec 19 10:09–10:12 a.m. Central; pass opened 10:08 a.m. Session times as IXL displays, time zone unverified. Candidates are not counted; mastery time and eligibility at mastery unavailable.':'';
+ $('homework-note').textContent=matches?'December 19 at 2:30 p.m. Central to December 20 at 7:00 a.m. Central. Date-only Quickview checked; exact-window mastery unavailable because the IXL report time zone is unverified.':'';
  $('homework-grid').replaceChildren(...roster[hwClass].map(name=>{
  const card=document.createElement('article');card.className='tile';card.style.cssText='height:auto;min-height:100px;padding:.8rem;border:2px solid #a83560';
  const title=document.createElement('div');title.className='name';title.textContent=displayName(name);card.append(title);

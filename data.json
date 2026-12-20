@@ -5608,693 +5608,213 @@
     "label_read_at": "2026-12-17T20:06:28.011Z"
   },
   "homework": {
-    "windowStart": "2026-12-18T14:30:00-06:00",
-    "windowEnd": "2026-12-19T10:08:22-06:00",
+    "windowStart": "2026-12-19T14:30:00-06:00",
+    "windowEnd": "2026-12-20T07:00:00-06:00",
     "classes": {
       "4B": {
         "Allison": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Arturo": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "LS8",
-              "name": "Identify perpendicular lines",
-              "minutes": "<1 min",
-              "session": "Friday, December 18, 2026 | 5:35 - 5:55 PM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "GZ9",
-              "name": "Measure angles with a protractor",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 4:54 - 5:34 PM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "PCS",
-              "name": "Find equivalent fractions using multiplication",
-              "minutes": "15 min",
-              "session": "Friday, December 18, 2026 | 4:19 - 4:53 PM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Josiah": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Luis": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Andres Castillo": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Cesar": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Anyelin": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Cruz": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Joshua": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Scarlett": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Deyberson": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Melina": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Yareli": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Christopher": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Logan": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Nicole": {
           "count": null,
           "label": "Unavailable",
           "skills": [],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         }
       },
       "4C": {
         "Adriana": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "PMT",
-              "name": "Identify perpendicular lines",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:47 - 10:00 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "GSY",
-              "name": "Add three numbers up to three digits each",
-              "minutes": "13 min",
-              "session": "Friday, December 18, 2026 | 8:47 - 10:00 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "M9W",
-              "name": "Count sides and corners",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:47 - 10:00 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "QNV",
-              "name": "Subtract two numbers up to six digits without regrouping",
-              "minutes": "16 min",
-              "session": "Friday, December 18, 2026 | 8:47 - 10:00 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "David": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "RPP",
-              "name": "Use a rule to complete a number pattern",
-              "minutes": "12 min",
-              "session": "Friday, December 18, 2026 | 9:19 - 10:08 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Deyverson": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "ZBG",
-              "name": "Regular and irregular polygons",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "J9M",
-              "name": "Classify triangles",
-              "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "R94",
-              "name": "Scalene, isosceles, and equilateral triangles",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "8HS",
-              "name": "Understanding powers of ten",
-              "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "XFF",
-              "name": "Evaluate powers",
-              "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "6P7",
-              "name": "Convert fractions and mixed numbers to decimals - denominators of 10 and 100",
-              "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "L6A",
-              "name": "Which figure is being described?",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "BMV",
-              "name": "Create rectangles with a given area",
-              "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "9RJ",
-              "name": "Add fractions: denominators 10 and 100",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "CKN",
-              "name": "Pick all the names for a quadrilateral",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "YUA",
-              "name": "Angle measures: word problems",
-              "minutes": "10 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "GMP",
-              "name": "Describe relationships among quadrilaterals",
-              "minutes": "9 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 10:22 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Genesis": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "CKN",
-              "name": "Pick all the names for a quadrilateral",
-              "minutes": "9 min",
-              "session": "Friday, December 18, 2026 | 9:30 - 9:59 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "MWS",
-              "name": "Count lines of symmetry",
-              "minutes": "8 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 8:[credential:Greater Texas Credit Union] AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Ailyn": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "CKN",
-              "name": "Pick all the names for a quadrilateral",
-              "minutes": "25 min",
-              "session": "Friday, December 18, 2026 | 9:46 - 10:13 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "N72",
-              "name": "Angles as fractions of a circle",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:15 - 9:21 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions",
-              "minutes": "<1 min",
-              "session": "Friday, December 18, 2026 | 8:15 - 9:21 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Mario": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "58M",
-              "name": "Parallel sides in quadrilaterals",
-              "minutes": "6 min",
-              "session": "Friday, December 18, 2026 | 8:13 - 8:25 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Samara": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "UQV",
-              "name": "Angles of 90, 180, 270, and 360 degrees",
-              "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "EMG",
-              "name": "Classify quadrilaterals",
-              "minutes": "16 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "58M",
-              "name": "Parallel sides in quadrilaterals",
-              "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:37 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Alia": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "2AH",
-              "name": "Write an improper fraction as a sum of unit fractions",
-              "minutes": "8 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "RK8",
-              "name": "Measure angles on a circle",
-              "minutes": "16 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "UQV",
-              "name": "Angles of 90, 180, 270, and 360 degrees",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models",
-              "minutes": "24 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 9:43 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Ariel": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "GHH",
-              "name": "Identify rectangles",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:57 - 10:04 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models",
-              "minutes": "31 min",
-              "session": "Friday, December 18, 2026 | 8:57 - 10:04 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "5WM",
-              "name": "Write a fraction as a sum of unit fractions",
-              "minutes": "13 min",
-              "session": "Friday, December 18, 2026 | 8:14 - 8:52 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Aaron": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms",
-              "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:[credential:Greater Texas Credit Union] AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "QG2",
-              "name": "Decompose fractions into unit fractions using models",
-              "minutes": "14 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:[credential:Greater Texas Credit Union] AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "2BX",
-              "name": "Interpret picture graphs, tally charts, and tables",
-              "minutes": "7 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:[credential:Greater Texas Credit Union] AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "WNG",
-              "name": "Fractions of a turn",
-              "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:16 - 9:[credential:Greater Texas Credit Union] AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Anthony": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "R94",
-              "name": "Scalene, isosceles, and equilateral triangles",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 10:05 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "8HS",
-              "name": "Understanding powers of ten",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 10:05 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "GHH",
-              "name": "Identify rectangles",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 10:05 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 10:05 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "VJY",
-              "name": "Adjacent angles",
-              "minutes": "12 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 10:05 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Dulce": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:59 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "KUU",
-              "name": "Identify rhombuses",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:59 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "PMT",
-              "name": "Identify perpendicular lines",
-              "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:59 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "9EU",
-              "name": "Write an improper fraction as a sum of fractions",
-              "minutes": "8 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:59 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "EAH",
-              "name": "Write a fraction as a sum of fractions",
-              "minutes": "12 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:59 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "TQR",
-              "name": "Find equivalent fractions using area models: one model",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:44 - 9:59 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Javier": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "GZ9",
-              "name": "Measure angles with a protractor",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "EMG",
-              "name": "Classify quadrilaterals",
-              "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "WNG",
-              "name": "Fractions of a turn",
-              "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:33 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Mia": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "MHU",
-              "name": "Angles greater than, less than, or equal to a right angle",
-              "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 9:37 - 10:10 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "TDE",
-              "name": "Compare fractions with like denominators using models",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 9:37 - 10:10 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "DJ9",
-              "name": "Identify parallelograms",
-              "minutes": "2 min",
-              "session": "Friday, December 18, 2026 | 8:58 - 9:25 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Richard": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "EMG",
-              "name": "Classify quadrilaterals",
-              "minutes": "6 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 10:08 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "SQF",
-              "name": "Draw lines of symmetry",
-              "minutes": "18 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 10:08 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "NLE",
-              "name": "Show fractions: area models",
-              "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 10:08 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "UEW",
-              "name": "Decompose fractions multiple ways",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:52 - 10:08 AM",
-              "flag": "boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Jorge": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "T7L",
-              "name": "Purchases - do you have enough money - up to $10",
-              "minutes": "3 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:10 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            },
-            {
-              "code": "HTH",
-              "name": "Measure and classify angles",
-              "minutes": "4 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:10 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         },
         "Wilber": {
           "count": null,
           "label": "Unavailable",
-          "skills": [
-            {
-              "code": "58M",
-              "name": "Parallel sides in quadrilaterals",
-              "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:51 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "EMG",
-              "name": "Classify quadrilaterals",
-              "minutes": "5 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:51 AM",
-              "flag": "boundary / eligibility unavailable"
-            },
-            {
-              "code": "KUU",
-              "name": "Identify rhombuses",
-              "minutes": "1 min",
-              "session": "Friday, December 18, 2026 | 8:41 - 9:51 AM",
-              "flag": "? / boundary / eligibility unavailable"
-            }
-          ],
-          "note": "Candidates ending at 100 only. IXL session time zone and time of mastery are unverified; eligibility at mastery is unavailable. Not counted."
+          "skills": [],
+          "note": "Exact-window mastery not verified; IXL report time zone unknown."
         }
       }
     },
-    "readRange": "December 19, 10:09–10:12 a.m. Central"
+    "readRange": "December 19–20 date-only Quickview; exact cutoff not verified because IXL report time zone is unknown."
   },
   "recess_usage": {
     "4B": {
