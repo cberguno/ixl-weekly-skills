@@ -1,7 +1,7 @@
 {
   "refreshed_at": "2026-12-19T10:12:13-06:00",
   "start": "December 18, 2026 at 3:30 p.m. Central",
-  "end": "December 21, 2026 at 2:11:55 PM Central",
+  "end": "December 21, 2026 at 2:10 p.m. Central",
   "classes": {
     "4B": {
       "Allison": {
@@ -2802,7 +2802,7 @@
   },
   "monthly_skills": {
     "start": "December 1, 2026",
-    "through": "December 21, 2026 at 2:11:55 PM Central",
+    "through": "December 21, 2026, pass opened approximately 2:10 p.m. Central",
     "classes": {
       "4C": {
         "Deyverson": {
@@ -5675,7 +5675,7 @@
   },
   "homework": {
     "windowStart": "2026-12-20T14:30:00-06:00",
-    "windowEnd": "2026-12-21T14:11:55-06:00",
+    "windowEnd": "2026-12-21T14:10:00-06:00",
     "classes": {
       "4B": {
         "Allison": {
