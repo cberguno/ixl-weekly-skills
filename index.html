@@ -79,11 +79,11 @@ function renderHomework(){
  const parts=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Chicago',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
  const part=k=>Number(parts.find(x=>x.type===k).value), prev=new Date(Date.UTC(part('year'),part('month')-1,part('day')-1)).toISOString().slice(0,10);
  const hw=data.homework, matches=hw?.windowStart?.slice(0,16)===prev+'T14:30';
- $('homework-note').textContent=matches?'December 20 at 2:30 p.m. Central through '+data.homework.windowEnd+'. Date-only Quickview and selected Questions Logs checked; exact mastery, eligibility and IXL clock zone unverified.':'';
+ $('homework-note').textContent=matches?'Window starts '+data.homework.windowStart+' through '+data.homework.windowEnd+'. Date-only Quickview checked; Joshua Usage checked. Exact mastery, eligibility and IXL clock zone unverified.':'';
  $('homework-grid').replaceChildren(...roster[hwClass].map(name=>{
  const card=document.createElement('article');card.className='tile';card.style.cssText='height:auto;min-height:100px;padding:.8rem;border:2px solid #a83560';
  const title=document.createElement('div');title.className='name';title.textContent=displayName(name);card.append(title);
- const entry=matches?hw.classes?.[hwClass]?.[name]:null; const certain=entry && Number.isFinite(entry.count) && entry.count>=2 && !/boundary|unresolved|unread|unavailable/i.test((entry.label||'')+' '+(entry.note||'')); if(certain){card.style.background='#d5efbf';card.style.borderColor='#478328'}else{card.style.background='#fff';card.style.borderColor='#999'}
+ const entry=matches?hw.classes?.[hwClass]?.[name]:null; const certain=entry && Number.isFinite(entry.count) && entry.count>=2 && !/boundary|unresolved|unread|unavailable/i.test((entry.label||'')+' '+(entry.note||'')); if(certain){card.style.background='#d5efbf';card.style.borderColor='#478328'}else{card.style.background='#fff';card.style.borderColor='#a83560'}
  const p=document.createElement('p');p.textContent=entry ? (entry.label || entry.count+' mastered minimum') : 'Unavailable';card.append(p);
  if(entry && Array.isArray(entry.skills) && entry.skills.length){const list=document.createElement('ul');list.className='homework-skills';for(const skill of entry.skills){const li=document.createElement('li');li.textContent=(skill.flag?skill.flag+' ':'')+skill.name+' · '+skill.minutes+' · session '+skill.session;list.append(li)}card.append(list)} if(entry?.note){const n=document.createElement('p');n.textContent=entry.note;card.append(n)}
  return card}));
