@@ -1,11 +1,11 @@
 {
   "refreshed_at": "2026-12-19T10:12:13-06:00",
-  "start": "December 18, 2026 at 3:30 p.m. Central",
-  "end": "December 22, 2026 at 7:05 a.m. Central",
+  "start": "December 25, 2026 at 3:30 p.m. Central",
+  "end": "December 26, 2026 at approximately 7:02 a.m. Central",
   "classes": {
     "4B": {
       "Allison": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -15,10 +15,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Andres Castillo": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -28,10 +34,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Anyelin": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -41,10 +53,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Arturo": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -54,10 +72,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Cesar": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -67,10 +91,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Christopher": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -80,10 +110,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Cruz": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -93,10 +129,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Deyberson": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -106,10 +148,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Joshua": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -119,10 +167,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Josiah": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -132,10 +186,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Logan": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -145,10 +205,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Luis": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -158,10 +224,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Melina": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -171,10 +243,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Nicole": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -184,10 +262,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Scarlett": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -197,10 +281,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Yareli": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -210,12 +300,18 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       }
     },
     "4C": {
       "Aaron": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -225,10 +321,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Adriana": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -238,10 +340,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Ailyn": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -251,10 +359,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Alia": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -264,10 +378,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Anthony": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -277,10 +397,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Ariel": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -290,10 +416,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "David": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -303,10 +435,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Deyverson": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -316,10 +454,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Dulce": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -329,10 +473,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Genesis": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -342,10 +492,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Javier": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -355,10 +511,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Jorge": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -368,10 +530,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Mario": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -381,10 +549,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Richard": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -394,10 +568,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Samara": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -407,10 +587,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Wilber": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -420,10 +606,16 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       },
       "Mia": {
-        "unavailable": true,
+        "unavailable": false,
         "session_marker_counts": {
           "S": 0,
           "F": 0,
@@ -433,7 +625,13 @@
         "qualified_skills": [],
         "unmarked_skills": [],
         "boundary_skills": 0,
-        "unavailable_reason": "Complete weekly source and historical eligibility unverified; IXL report time zone unknown."
+        "unavailable_reason": "",
+        "practice_questions": 0,
+        "practice_minutes": 0,
+        "practice_under_minute_sessions": null,
+        "diagnostic_questions": null,
+        "diagnostic_minutes": null,
+        "diagnostic_under_minute_sessions": null
       }
     }
   },
@@ -2802,7 +3000,7 @@
   },
   "monthly_skills": {
     "start": "December 1, 2026",
-    "through": "December 16, 2026 snapshot; current complete counts unavailable",
+    "through": "December 26, 2026; complete eligible mastery counts unavailable",
     "classes": {
       "4C": {
         "Deyverson": {
@@ -2816,7 +3014,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Javier": {
           "unavailable": true,
@@ -2829,7 +3027,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "David": {
           "unavailable": true,
@@ -2842,7 +3040,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Anthony": {
           "unavailable": true,
@@ -2855,7 +3053,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Jorge": {
           "unavailable": true,
@@ -2868,7 +3066,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Aaron": {
           "unavailable": true,
@@ -2881,7 +3079,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Genesis": {
           "unavailable": true,
@@ -2894,7 +3092,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Mario": {
           "unavailable": true,
@@ -2907,7 +3105,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Wilber": {
           "unavailable": true,
@@ -2920,7 +3118,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Ailyn": {
           "unavailable": true,
@@ -2933,7 +3131,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Samara": {
           "unavailable": true,
@@ -2946,7 +3144,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Ariel": {
           "unavailable": true,
@@ -2959,7 +3157,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Dulce": {
           "unavailable": true,
@@ -2972,7 +3170,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Adriana": {
           "unavailable": true,
@@ -2985,7 +3183,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Alia": {
           "unavailable": true,
@@ -2998,7 +3196,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Mia": {
           "unavailable": true,
@@ -3011,7 +3209,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Richard": {
           "unavailable": true,
@@ -3024,7 +3222,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         }
       },
       "4B": {
@@ -3039,7 +3237,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Luis": {
           "unavailable": true,
@@ -3052,7 +3250,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Christopher": {
           "unavailable": true,
@@ -3065,7 +3263,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Cesar": {
           "unavailable": true,
@@ -3078,7 +3276,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Joshua": {
           "unavailable": true,
@@ -3091,7 +3289,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Nicole": {
           "unavailable": true,
@@ -3104,7 +3302,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Anyelin": {
           "unavailable": true,
@@ -3117,7 +3315,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Arturo": {
           "unavailable": true,
@@ -3130,7 +3328,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Josiah": {
           "unavailable": true,
@@ -3143,7 +3341,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Cruz": {
           "unavailable": true,
@@ -3156,7 +3354,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Melina": {
           "unavailable": true,
@@ -3169,7 +3367,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Andres Castillo": {
           "unavailable": true,
@@ -3182,7 +3380,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Allison": {
           "unavailable": true,
@@ -3195,7 +3393,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Scarlett": {
           "unavailable": true,
@@ -3208,7 +3406,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Yareli": {
           "unavailable": true,
@@ -3221,7 +3419,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         },
         "Deyberson": {
           "unavailable": true,
@@ -3234,7 +3432,7 @@
           "qualified_skills": [],
           "unmarked_skills": [],
           "boundary_skills": 0,
-          "unavailable_reason": "Complete monthly sessions and historical eligibility not established; December 16 is the last earlier snapshot."
+          "unavailable_reason": "December Usage reports opened; complete skill details and eligibility not verified."
         }
       }
     }
@@ -3845,7 +4043,7 @@
     "4B": [],
     "4C": []
   },
-  "weekly_notes": "December 23 pass: complete weekly session reads and historical eligibility unavailable. IXL report clock zone unverified.",
+  "weekly_notes": "Individual Usage reports checked December 25–26. No practice reported for board roster.",
   "recess": {
     "classes": {
       "4B": {
@@ -5674,453 +5872,452 @@
     "label_read_at": "2026-12-17T20:06:28.011Z"
   },
   "homework": {
-    "windowStart": "2026-12-22T14:30:00-06:00",
-    "windowEnd": "2026-12-23T07:09:16-06:00",
+    "windowStart": "2026-12-25T14:30:00-06:00",
+    "windowEnd": "2026-12-26T07:02:00-06:00",
     "classes": {
       "4B": {
         "Allison": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Arturo": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Josiah": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Luis": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Andres Castillo": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Cesar": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Anyelin": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
         },
-        "Cruz": {
-          "count": null,
-          "label": "Unavailable",
+        "Arturo": {
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
         },
-        "Joshua": {
-          "count": null,
-          "label": "Unavailable",
+        "Cesar": {
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Scarlett": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Deyberson": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Melina": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Yareli": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Christopher": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Cruz": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Deyberson": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Joshua": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Josiah": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Logan": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Luis": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Melina": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Nicole": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Scarlett": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Yareli": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
         }
       },
       "4C": {
+        "Aaron": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
         "Adriana": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "David": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Deyverson": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Genesis": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Ailyn": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Mario": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Samara": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Alia": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Ariel": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Aaron": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Anthony": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Ariel": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "David": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Deyverson": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Dulce": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Genesis": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Javier": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Mia": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
-        },
-        "Richard": {
-          "count": null,
-          "label": "Unavailable",
-          "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Jorge": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Mario": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Richard": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Samara": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
         },
         "Wilber": {
-          "count": null,
-          "label": "Unavailable",
+          "count": 0,
+          "label": "0 mastered",
           "skills": [],
-          "note": "Date-only Quickview checked; exact window and student identity coverage not verified. IXL report clock zone unverified."
+          "note": "Individual Usage report: no practice December 25–26."
+        },
+        "Mia": {
+          "count": 0,
+          "label": "0 mastered",
+          "skills": [],
+          "note": "Individual Usage report: no practice December 25–26."
         }
       }
-    },
-    "readRange": "December 23 pass: December 22–23 date-only Quickview for all-students group and 4B; individual Usage sessions not read for the window; IXL report clock zone unverified."
+    }
   },
   "recess_usage": {
     "4B": {
       "Yareli": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Andres Castillo": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Cesar": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Scarlett": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Christopher": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Cruz": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Anyelin": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Logan": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Arturo": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Josiah": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Deyberson": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Nicole": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Joshua": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Melina": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Allison": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Luis": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       }
     },
     "4C": {
       "Aaron": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Adriana": {
         "count": null,
         "unavailable": true,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "Unavailable: Dec 24 session 7:13–7:14 AM; ending scores 17 and 0 do not rule out mastery reached then lost.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Ailyn": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Alia": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Anthony": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Ariel": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "David": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Deyverson": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Dulce": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Genesis": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Javier": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Jorge": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Mario": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Mia": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Richard": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Samara": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       },
       "Wilber": {
-        "count": null,
-        "unavailable": true,
+        "count": 0,
+        "unavailable": false,
         "skills": [],
-        "card_read_label": "Unavailable: complete recess-window sessions and historical eligibility unverified; IXL time zone unknown.",
+        "card_read_label": "No practice reported December 23–26; snapshot through pass opening.",
         "unavailable_reason": "Individual December 1–20 Usage report opened; historical eligibility and exact mastery time not established. Some report details were truncated; IXL time zone unverified."
       }
     }
   },
-  "weekly_refreshed_at": "2026-12-19T10:12:13-06:00",
+  "weekly_refreshed_at": "2026-12-26T07:02:00-06:00",
   "refreshed_at_note": "IXL reads 10:09–10:12 a.m. Central, pass opened 10:08:22; student counts unavailable where timing or eligibility cannot be established.",
   "iready_status": "not connected",
-  "student_usage_check": "December 23 7:09 a.m. Central pass: date-only Quickview December 22–23 checked for all-students first group and 4B. Complete individual Usage sessions not reread. IXL report clock zone unverified."
+  "student_usage_check": "Individual Usage reports checked for all 34 IXL accounts. Gerardo Padron Romano is in IXL but not the 33-name board roster. December 23–26 reports show one session for Adriana on Dec 24, 7:13–7:14 AM; ending scores 17 and 0. Others reported no practice or not started. December 1–26 reports opened, but full monthly skill details and eligibility remain unverified."
 }
